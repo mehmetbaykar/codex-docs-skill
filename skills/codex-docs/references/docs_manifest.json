@@ -491,8 +491,8 @@
       "title": "Annotations Extensibility"
     },
     "app-server.md": {
-      "hash": "66c9e8d67bd03e319723dd6dbf156f717ea754c2a04c0497ceaed0b273a8d240",
-      "last_updated": "2026-11-24T18:23:55+00:00",
+      "hash": "000910d0d03d5fe5b5620040cccc4b89d014a4f21cbb93d7d49ca238cb0fb1a3",
+      "last_updated": "2026-11-30T03:28:03+00:00",
       "original_url": "https://learn.chatgpt.com/docs/app-server",
       "path": "/docs/app-server",
       "section": "docs",
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "58d86e384953746718b8ef204f339376bcbe436c8acc9f76c58bc898c1797686",
-      "last_updated": "2026-11-27T18:24:20+00:00",
+      "hash": "1be556d5f406a07249eec141058c0b7619aa76a69dc699c3be320cb01055a558",
+      "last_updated": "2026-11-30T03:28:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-11-27T18:25:29+00:00",
+  "last_updated": "2026-11-30T03:29:11+00:00",
   "skipped": [
     {
       "path": "/docs",
