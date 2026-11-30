@@ -1691,8 +1691,8 @@
       "title": "Build an AI tour guide"
     },
     "use-cases__code-migrations.md": {
-      "hash": "b63af36a2760aa833f8b7ebe08a031a3cf197cf1aa0778d3e34e1c821f33b341",
-      "last_updated": "2026-11-17T18:25:29+00:00",
+      "hash": "13cbadf56ee45f93dee74f3e8f8ed4e245a633785cac0018c32474d3711a7862",
+      "last_updated": "2026-11-30T15:23:15+00:00",
       "original_url": "https://learn.chatgpt.com/use-cases/code-migrations",
       "path": "/use-cases/code-migrations",
       "section": "use-cases",
@@ -1801,8 +1801,8 @@
       "title": "Deploy an app or website"
     },
     "use-cases__discover-protein-folding-architectures.md": {
-      "hash": "0de7a42c751fe5025a58c669f885843eed0f670cebe05d063c55715b78535eee",
-      "last_updated": "2026-11-16T00:47:39+00:00",
+      "hash": "5007fb2f5358bba290e1ada3e2e162f0a8b9840bf1a365e2839dcbe3187a03b3",
+      "last_updated": "2026-11-30T15:23:23+00:00",
       "original_url": "https://learn.chatgpt.com/use-cases/discover-protein-folding-architectures",
       "path": "/use-cases/discover-protein-folding-architectures",
       "section": "use-cases",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-11-30T03:29:11+00:00",
+  "last_updated": "2026-11-30T15:23:45+00:00",
   "skipped": [
     {
       "path": "/docs",
