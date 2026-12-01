@@ -734,12 +734,6 @@ ChatGPT for iOS
 
 0.144.3
 
-## Codex CLI Release: 0.144.2 (2026-07-13)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-352930553
-
-0.144.2
-
 ## Codex joins the ChatGPT desktop app (2026-07-09)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-07-09-app
