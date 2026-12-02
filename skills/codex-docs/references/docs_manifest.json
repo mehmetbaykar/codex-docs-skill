@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "be1247ec90142e59e78e2a27cd6826bc46316013700b97f649834e4a3366daf7",
-      "last_updated": "2026-12-01T15:27:55+00:00",
+      "hash": "d567fe02e9b6b668f6abc7d91787cbf56be1d8406830487efc9b3166e47e351d",
+      "last_updated": "2026-12-02T06:43:10+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-01T21:28:51+00:00",
+  "last_updated": "2026-12-02T06:44:33+00:00",
   "skipped": [
     {
       "path": "/docs",
