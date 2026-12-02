@@ -8,6 +8,12 @@ path: /docs/changelog
 
 > Rendered from the changelog RSS feed: https://learn.chatgpt.com/docs/changelog/rss.xml
 
+## Codex CLI Release: 0.173.0 (2026-12-02)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-465721177
+
+0.173.0
+
 ## Codex CLI Release: 0.172.0 (2026-11-24)
 
 - Source: https://developers.openai.com/codex/changelog/#github-release-456141969
@@ -715,12 +721,6 @@ ChatGPT for iOS
 - Source: https://developers.openai.com/codex/changelog/#github-release-354839089
 
 0.144.5
-
-## Codex CLI Release: 0.144.4 (2026-07-14)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-353578290
-
-0.144.4
 
 ## ChatGPT for iOS (2026-07-13)
 
