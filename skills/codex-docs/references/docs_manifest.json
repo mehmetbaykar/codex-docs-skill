@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "2d9db9436c169c6f39e35d78c151bd3ab51c1843c373ba12d46ec6bff9d37735",
-      "last_updated": "2026-12-03T03:32:29+00:00",
+      "hash": "344711fa682e563d2af85c8cbb5963d6a82af2a484239b7e6c94e7603e11e312",
+      "last_updated": "2026-12-03T18:31:19+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1101,8 +1101,8 @@
       "title": "Model selection"
     },
     "models.md": {
-      "hash": "7f029d894011e1d96b769475c52b5a7334913a7d0f37ba6a16d2be6efe5a542e",
-      "last_updated": "2026-11-18T12:27:44+00:00",
+      "hash": "6de3971f83077c11e21f83d7f0eee2413ac780d1d27a097bbb233c6d3f98a51e",
+      "last_updated": "2026-12-03T18:31:31+00:00",
       "original_url": "https://learn.chatgpt.com/docs/models",
       "path": "/docs/models",
       "section": "docs",
@@ -1171,8 +1171,8 @@
       "title": "Plugins"
     },
     "pricing.md": {
-      "hash": "579d6f91e347723ebccdb24f5381a83b264bfd56d1874020c5f58d454aaf0afe",
-      "last_updated": "2026-11-25T00:42:45+00:00",
+      "hash": "01bee0d01bf2104b2d4a270bf392f98e9408a9f479267d0aea412f812b4a364a",
+      "last_updated": "2026-12-03T18:31:33+00:00",
       "original_url": "https://learn.chatgpt.com/docs/pricing",
       "path": "/docs/pricing",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-03T03:33:32+00:00",
+  "last_updated": "2026-12-03T18:32:23+00:00",
   "skipped": [
     {
       "path": "/docs",
