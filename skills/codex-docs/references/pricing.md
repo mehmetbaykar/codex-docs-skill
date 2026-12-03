@@ -216,9 +216,8 @@ tokens](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-c
 Codex credit billing has no separate cache-write charge. API-key usage follows
 [API pricing](https://developers.openai.com/api/docs/pricing).
 
-GPT-5.6 Sol, Terra, and Luna rates remain unchanged. Credit prices alone don't determine
-included subscription usage; check your
-[usage dashboard](#where-can-i-see-my-current-usage-limits) for current limits.
+Check your [usage dashboard](#where-can-i-see-my-current-usage-limits) for your
+plan's current limits.
 
 A small subset of Enterprise customers should continue using the legacy rate
 card until we migrate you to the new token-based pricing. For more information,
@@ -234,8 +233,8 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
 | GPT-6.1 Terra | 25 credits | 1.25 credits | 125 credits |
 | GPT-6 Sol | 50 credits | 5 credits | 250 credits |
 | GPT-6 Luna | 2.5 credits | 0.25 credits | 12.5 credits |
-| GPT-5.6 Sol | 100 credits | 10 credits | 500 credits |
-| Daybreak Blue | 100 credits | 10 credits | 500 credits |
+| GPT-5.6 Sol | 125 credits | 12.5 credits | 750 credits |
+| Daybreak Blue | 125 credits | 12.5 credits | 750 credits |
 | Daybreak Red | 312.5 credits | 31.25 credits | 1875 credits |
 | GPT-5.6 Terra | 50 credits | 5 credits | 300 credits |
 | GPT-5.6 Luna | 5 credits | 0.5 credits | 30 credits |
@@ -244,13 +243,15 @@ sales](https://chatgpt.com/contact-sales?utm_internal_source=openai_developers_c
 | GPT-5.5 Rosalind Discovery | 125 credits | 12.5 credits | 625 credits |
 | GPT-Image-2 (image) | 200 credits | 50 credits | 750 credits |
 | GPT-Image-2 (text) | 125 credits | 31.25 credits | 250 credits |
-| A typical GPT-5.6 Sol task may use 2-15 credits. |  |  |  |
+| A typical Codex task with GPT-6.2 Sol may use 2–15 credits. |  |  |  |
 | For USD usage-based billing, GPT-6.2 Astra at Standard speed costs $8 per million input tokens, $0.40 per million cached input tokens, and $40 per million output tokens. GPT-6.2 Sol costs $2, $0.10, and $10 per million input, cached input, and output tokens, respectively. See [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) for availability and billing details. |  |  |  |
 | Daybreak access requires [Trusted Access for Cyber](https://learn.chatgpt.com/docs/cyber-safety#trusted-access-for-cyber) approval. Daybreak Blue uses GPT-5.6 Sol credit rates. Daybreak Red requires separate approval and provisioning. |  |  |  |
 
 \* GPT‑6 Rosalind Research promotional pricing is available at least through December 31, 2026.
 
-_GPT-5.6 Sol’s promotional pricing is available at least through November 21, 2026._
+The GPT-5.6 Sol promotion for purchased credits ran at least through
+November 21, 2026, and has now ended. For past usage, the rates in effect at
+the time still apply.
 
 [Learn more about credits in ChatGPT Plus and
 Pro.](https://help.openai.com/en/articles/12642688)
