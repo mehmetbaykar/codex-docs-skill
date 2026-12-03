@@ -30,8 +30,7 @@ ChatGPT Work and Codex share pricing, credits, and usage limits.
   Plus plan
 
 - Plans at $100, $200, or $500 USD per month
-- [Ultrafast mode](https://learn.chatgpt.com/docs/agent-configuration/speed#ultrafast-mode)
-  access on Pro $500
+- [Ultrafast](https://learn.chatgpt.com/docs/agent-configuration/speed#ultrafast-mode) (on eligible tiers)
 - Other [ChatGPT features](https://chatgpt.com/pricing) as part of the
   Pro plan
 

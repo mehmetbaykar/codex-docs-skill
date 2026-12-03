@@ -451,8 +451,8 @@
       "title": "Rules"
     },
     "agent-configuration__speed.md": {
-      "hash": "9b4fe0b79953a2e8ff8213b94cb692f1cbb7367fa17c8d361f76fe2eff6cfa3a",
-      "last_updated": "2026-11-17T18:24:42+00:00",
+      "hash": "cc61df7fb254c73c2141fd9564bedcac8552cce827269a28d23824ca5550a676",
+      "last_updated": "2026-12-03T21:25:41+00:00",
       "original_url": "https://learn.chatgpt.com/docs/agent-configuration/speed",
       "path": "/docs/agent-configuration/speed",
       "section": "docs",
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "344711fa682e563d2af85c8cbb5963d6a82af2a484239b7e6c94e7603e11e312",
-      "last_updated": "2026-12-03T18:31:19+00:00",
+      "hash": "15577d59526b5cdf1e82215796b7c5dceb65072e449b384d6583cbb0126c7fbd",
+      "last_updated": "2026-12-03T21:25:43+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1171,8 +1171,8 @@
       "title": "Plugins"
     },
     "pricing.md": {
-      "hash": "01bee0d01bf2104b2d4a270bf392f98e9408a9f479267d0aea412f812b4a364a",
-      "last_updated": "2026-12-03T18:31:33+00:00",
+      "hash": "4559a33f3a510683d6664a114bbb39ae9d4c752cd2b8a654b8736364c4fa4440",
+      "last_updated": "2026-12-03T21:25:57+00:00",
       "original_url": "https://learn.chatgpt.com/docs/pricing",
       "path": "/docs/pricing",
       "section": "docs",
@@ -1291,8 +1291,8 @@
       "title": "Codex Security"
     },
     "security__cli.md": {
-      "hash": "057bc1b876396ce086b0795c847a037fcccce6b6a72e87648eee694f76653fa0",
-      "last_updated": "2026-11-16T21:22:22+00:00",
+      "hash": "dbbcf64f5710c76bb0154aa0ec0036fbea78b2b763785f7394922e36170414fe",
+      "last_updated": "2026-12-03T21:26:00+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/cli",
       "path": "/docs/security/cli",
       "section": "docs",
@@ -1311,8 +1311,8 @@
       "title": "Run bulk security scans"
     },
     "security__cli__ci.md": {
-      "hash": "bf2cf28fa3662da484956d9c66c7a379140131f67b618364d04f164f9832b933",
-      "last_updated": "2026-11-16T21:22:23+00:00",
+      "hash": "15c7f8158dc00fc1ef1c37165bb359f146e5ab3328b9ca45c5a48bc972b32228",
+      "last_updated": "2026-12-03T21:26:01+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/cli/ci",
       "path": "/docs/security/cli/ci",
       "section": "docs",
@@ -1321,8 +1321,8 @@
       "title": "Codex Security CI/CD overview"
     },
     "security__cli__ci__github.md": {
-      "hash": "984384a43d8a5208401c0da1d0b562f35b554f3dffdb21fe0ae31bee5daa849c",
-      "last_updated": "2026-11-11T18:23:19+00:00",
+      "hash": "d74ae21c7eea1ca6f9da27814b38a1697787ab1f0ec69f039896a15dbe46f22f",
+      "last_updated": "2026-12-03T21:26:01+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/cli/ci/github",
       "path": "/docs/security/cli/ci/github",
       "section": "docs",
@@ -1351,8 +1351,8 @@
       "title": "Codex Security CLI FAQ"
     },
     "security__cli__reference.md": {
-      "hash": "ef2a8e146d311fa623171235adbbbf3ff08a44ad320df82f36ec36b9575b9d77",
-      "last_updated": "2026-11-18T21:22:21+00:00",
+      "hash": "64e1ea04151a931b216e08768ab592f747fa77adaafa58e590c5656dfdfcda11",
+      "last_updated": "2026-12-03T21:26:02+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/cli/reference",
       "path": "/docs/security/cli/reference",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-03T18:32:23+00:00",
+  "last_updated": "2026-12-03T21:26:47+00:00",
   "skipped": [
     {
       "path": "/docs",
