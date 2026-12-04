@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "d3e25ef17674919ddc29fed6891f7a3ba002136fe24b3a4f097592b6d541025f",
-      "last_updated": "2026-12-04T12:28:34+00:00",
+      "hash": "05d6ccf50c738db9645dc88a7084fd8dfc1461b3c3132c1b5ee884ad75371e5b",
+      "last_updated": "2026-12-04T15:22:04+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1071,8 +1071,8 @@
       "title": "Codex MCP server removal"
     },
     "migrate-custom-gpts.md": {
-      "hash": "a217f674e4fe9b8b46255ed9c0964e216840ea87472d86f1f9d23e0bc4acc2a0",
-      "last_updated": "2026-11-09T03:25:44+00:00",
+      "hash": "0e387ad41286770b7daa2bba5c794b1228a3ded727040352c15b71befd566a43",
+      "last_updated": "2026-12-04T15:22:16+00:00",
       "original_url": "https://learn.chatgpt.com/docs/migrate-custom-gpts",
       "path": "/docs/migrate-custom-gpts",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-04T12:29:39+00:00",
+  "last_updated": "2026-12-04T15:23:14+00:00",
   "skipped": [
     {
       "path": "/docs",
