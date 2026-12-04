@@ -530,12 +530,6 @@ Codex app
 
 Codex app
 
-## Codex CLI Release: 0.150.1 (2026-08-27)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-377521340
-
-0.150.1
-
 ## ChatGPT for iOS (2026-08-26)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-25-mobile
@@ -565,12 +559,6 @@ Run ChatGPT scheduled tasks from supported app activity instead of polling.
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-24
 
 Codex MCP server command deprecated
-
-## Codex CLI Release: 0.149.1 (2026-08-24)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-375371090
-
-0.149.1
 
 ## Codex and ChatGPT updates (2026-08-20)
 
