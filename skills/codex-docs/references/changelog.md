@@ -8,6 +8,12 @@ path: /docs/changelog
 
 > Rendered from the changelog RSS feed: https://learn.chatgpt.com/docs/changelog/rss.xml
 
+## Codex CLI Release: 0.174.0 (2026-12-04)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-468588976
+
+0.174.0
+
 ## Retiring GPT-5.6 Sol and Terra in Codex (2026-12-02)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement
