@@ -541,8 +541,8 @@
       "title": "Browser"
     },
     "build-plugins.md": {
-      "hash": "576dce249fed30ed85483d009e05c33cf82edbbbeea564b794b0acffe2037295",
-      "last_updated": "2026-11-03T18:07:31+00:00",
+      "hash": "8e32b1082437a70b9a21e36e44a648bdba90c779c8d4ae0d8ed084f94b48445f",
+      "last_updated": "2026-12-04T01:10:18+00:00",
       "original_url": "https://learn.chatgpt.com/docs/build-plugins",
       "path": "/docs/build-plugins",
       "section": "docs",
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "15577d59526b5cdf1e82215796b7c5dceb65072e449b384d6583cbb0126c7fbd",
-      "last_updated": "2026-12-03T21:25:43+00:00",
+      "hash": "c8e55aaca5a8ac809dfa9cadc61114e9f388cddd0396e4beb33d270cd06ebc39",
+      "last_updated": "2026-12-04T01:10:19+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -871,8 +871,8 @@
       "title": "Run Codex with an NFS home directory"
     },
     "extend__mcp.md": {
-      "hash": "6e1cd22917d5ff87da53c2e1d8d4289c20cca168ae9758bcc4156e41504f3472",
-      "last_updated": "2026-11-24T18:24:08+00:00",
+      "hash": "baf7c695dccb09433526b2fab90e199c5078200d027034cc2c2bd5adf9c77468",
+      "last_updated": "2026-12-04T01:10:29+00:00",
       "original_url": "https://learn.chatgpt.com/docs/extend/mcp",
       "path": "/docs/extend/mcp",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-03T21:26:47+00:00",
+  "last_updated": "2026-12-04T01:11:41+00:00",
   "skipped": [
     {
       "path": "/docs",
