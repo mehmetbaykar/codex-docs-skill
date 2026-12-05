@@ -692,12 +692,6 @@ Browse faster, review changes across repositories, and refine generated images i
 
 Sign in with ChatGPT (beta)
 
-## Codex CLI Release: 0.146.0 (2026-07-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-361463950
-
-0.146.0
-
 ## ChatGPT for iOS (2026-07-27)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-07-27-mobile
