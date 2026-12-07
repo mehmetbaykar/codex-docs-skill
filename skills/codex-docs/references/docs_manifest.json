@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "71d2b535283994135b4862a365c12d42df508aef960fb53e1933105b802994bd",
-      "last_updated": "2026-12-07T18:25:56+00:00",
+      "hash": "70a5ab057495aba9a8b6fd1fa9827a32579170c70a73eff06abebeeca1acb83a",
+      "last_updated": "2026-12-07T21:21:57+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -611,8 +611,8 @@
       "title": "Codex Cloud (Legacy): internet access"
     },
     "code-review.md": {
-      "hash": "b8e35e3176815cfacf572d876ff8f53d20a0ac871ba3bcbc9be13270be4f513f",
-      "last_updated": "2026-11-03T18:07:33+00:00",
+      "hash": "c43e1379dbd297c75ce60dd5b2603c2cd1801a09a3440e4b034952d5b4a1b51b",
+      "last_updated": "2026-12-07T21:21:58+00:00",
       "original_url": "https://learn.chatgpt.com/docs/code-review",
       "path": "/docs/code-review",
       "section": "docs",
@@ -821,8 +821,8 @@
       "title": "Codex Cloud (Legacy)"
     },
     "environments__cloud-environments.md": {
-      "hash": "5b7ff7c78a59296de6f2117c30309763dc7e781f0f7663e3142f7a6871f65b65",
-      "last_updated": "2026-11-24T03:24:55+00:00",
+      "hash": "c34ce5d3c139408453c6e756d5b4023012087728543533df1198d43e9f1637d6",
+      "last_updated": "2026-12-07T21:22:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
       "path": "/docs/environments/cloud-environments",
       "section": "docs",
@@ -1161,8 +1161,8 @@
       "title": "Permissions"
     },
     "plugins.md": {
-      "hash": "4d5e79731a71defe17df79652e46676720c7aacee9399e71310ea4dc3a518a67",
-      "last_updated": "2026-11-17T18:25:01+00:00",
+      "hash": "b96819266a30a661a644191eaaae9f26d1d651b8e210b97fea740320451f6c7e",
+      "last_updated": "2026-12-07T21:22:14+00:00",
       "original_url": "https://learn.chatgpt.com/docs/plugins",
       "path": "/docs/plugins",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-07T18:27:09+00:00",
+  "last_updated": "2026-12-07T21:23:21+00:00",
   "skipped": [
     {
       "path": "/docs",
