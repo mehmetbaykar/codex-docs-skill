@@ -61,6 +61,7 @@ Manage app installation, updates, runtime settings, remote connections, and work
 
 Configure a direct cloud connection or an organization gateway, then choose which models your users can access.
 
+- [Advanced deployments](https://learn.chatgpt.com/docs/enterprise/self-managed-overview): Choose how local Codex clients authenticate and where model requests go.
 - [Amazon Bedrock](https://learn.chatgpt.com/docs/amazon-bedrock): Configure supported local clients to use models available through Bedrock.
 - [Google Cloud](https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai): Configure Codex CLI for the Vertex AI preview using your Google Cloud project and credentials.
 - [GovCloud deployment](https://learn.chatgpt.com/docs/enterprise/govcloud-configuration): Configure local Codex workflows with Amazon Bedrock in AWS GovCloud.
