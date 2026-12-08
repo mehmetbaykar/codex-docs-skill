@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "2aa2014e47d160990be17a25c117a0c70adb2cf6a99597a592f4e27e83c752e1",
-      "last_updated": "2026-12-08T12:28:18+00:00",
+      "hash": "70a5ab057495aba9a8b6fd1fa9827a32579170c70a73eff06abebeeca1acb83a",
+      "last_updated": "2026-12-08T18:25:46+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1501,8 +1501,8 @@
       "title": "Use the Codex Security workbench"
     },
     "security__scanner-imports.md": {
-      "hash": "57357acc9c451eee69488128b9a21854c3fe36d88453b86ddde40b24df24c55c",
-      "last_updated": "2026-11-18T21:22:26+00:00",
+      "hash": "b4ea86963031329e8eb7f89454a2210b42607b3548788175996803129c0bdb58",
+      "last_updated": "2026-12-08T18:26:15+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/scanner-imports",
       "path": "/docs/security/scanner-imports",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-08T12:29:29+00:00",
+  "last_updated": "2026-12-08T18:27:10+00:00",
   "skipped": [
     {
       "path": "/docs",
