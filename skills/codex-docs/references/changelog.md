@@ -566,23 +566,11 @@ Run ChatGPT scheduled tasks from supported app activity instead of polling.
 
 Codex MCP server command deprecated
 
-## Codex CLI Release: 0.149.1 (2026-08-24)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-375371090
-
-0.149.1
-
 ## Codex and ChatGPT updates (2026-08-20)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-20-app
 
 New ways to work with Codex and ChatGPT.
-
-## Codex CLI Release: 0.149.0 (2026-08-20)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-374028976
-
-0.149.0
 
 ## Codex app (2026-08-19)
 
@@ -601,12 +589,6 @@ Connect a GitLab project to Codex cloud, delegate tasks, and review merge reques
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-17-mobile
 
 ChatGPT for iOS
-
-## Codex CLI Release: 0.148.0 (2026-08-18)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-372686337
-
-0.148.0
 
 ## Public plugin catalog CSV export (2026-08-17)
 
