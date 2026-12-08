@@ -458,36 +458,6 @@ ChatGPT for iOS
 
 Codex MCP server removed
 
-## Codex CLI Release: 0.153.4 (2026-09-04)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-383061770
-
-0.153.4
-
-## Codex CLI Release: 0.153.3 (2026-09-04)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-382954374
-
-0.153.3
-
-## Codex CLI Release: 0.153.2 (2026-09-03)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-382394608
-
-0.153.2
-
-## Codex CLI Release: 0.153.1 (2026-09-03)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-382330424
-
-0.153.1
-
-## Codex CLI Release: 0.153.0 (2026-09-03)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-381669913
-
-0.153.0
-
 ## Codex app (2026-09-02)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-09-02-app
@@ -500,41 +470,17 @@ Codex app
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.152.1 (2026-09-01)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-380862087
-
-0.152.1
-
-## Codex CLI Release: 0.152.0 (2026-09-01)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-380164108
-
-0.152.0
-
 ## Codex app (2026-08-31)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-31-app
 
 Codex app
 
-## Codex CLI Release: 0.151.0 (2026-08-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-378941035
-
-0.151.0
-
 ## Codex app (2026-08-27)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-27-app
 
 Codex app
-
-## Codex CLI Release: 0.150.1 (2026-08-27)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-377521340
-
-0.150.1
 
 ## ChatGPT for iOS (2026-08-26)
 
