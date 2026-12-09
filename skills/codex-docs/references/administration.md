@@ -8,9 +8,9 @@ path: /docs/administration
 
 Set access and policy boundaries for ChatGPT, Codex developer tools, APIs, plugins, and connected systems.
 
-Start with workspace identity and access. Then configure local runtime policy for supported capabilities in the ChatGPT desktop app, Codex CLI, and IDE extension; Codex cloud eligibility; Platform API access; plugins and connectors; and permissions in connected systems.
+Start with the rollout guide, then set up identity and access. Use Configuration for app installation, updates, and workspace policies. Use Advanced deployment to connect through a cloud provider or an organization gateway. Browse the sections for feature controls, usage, and security.
 
-[Explore authentication](https://learn.chatgpt.com/docs/auth?surface=app)
+[Start your rollout](https://learn.chatgpt.com/docs/enterprise/admin-setup)
 
 ## Getting started
 
@@ -43,24 +43,30 @@ Manage sign-in, provisioning, roles, and credentials.
 - [Personal access tokens](https://learn.chatgpt.com/docs/enterprise/access-tokens): Create and manage tokens for programmatic access.
 - [Service accounts](https://learn.chatgpt.com/docs/enterprise/service-accounts): Create and manage workspace identities for automated workflows.
 
-## Deployment and configuration
+## Configuration
 
-Deploy apps and configure updates, runtime settings, remote connections, and model access.
+Manage app installation, updates, runtime settings, remote connections, and workspace model availability.
 
 - [Windows app and CLI deployment](https://learn.chatgpt.com/docs/enterprise/windows-deployment): Deploy the Windows app and Codex CLI on managed Windows devices.
 - [Run Codex with an NFS home directory](https://learn.chatgpt.com/docs/environments/network-file-systems): Migrate a shared Linux home, verify cross-host resume, or keep independent jobs on local scratch.
 - [Manage app updates](https://learn.chatgpt.com/docs/enterprise/manage-app-updates): Control desktop app updates and deploy approved versions through your device management platform.
 - [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration): Review the global baseline in Agent Security, policy precedence for this feature, and supported runtime requirements.
+- [Desktop browser policies](https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies): Deploy supported Chrome policies to the built-in desktop browser with device management tools.
 - [Self-host Codex configuration for your team](https://learn.chatgpt.com/docs/enterprise/configuration-server): Serve Codex defaults and required settings from your own HTTPS endpoint.
 - [Codex security cookbook](https://learn.chatgpt.com/docs/enterprise/security-cookbook): Configure and verify enterprise security controls, then combine them for common security goals.
 - [Remote connections](https://learn.chatgpt.com/docs/remote-connections): Start and control work on connected computers.
 - [Workspace model availability](https://learn.chatgpt.com/docs/enterprise/workspace-model-availability): Separate model access for ChatGPT, Codex in the ChatGPT desktop app, Codex CLI, the IDE extension, Codex cloud, and the Platform API.
+
+## Advanced deployment
+
+Configure a direct cloud connection or an organization gateway, then choose which models your users can access.
+
+- [Advanced deployments](https://learn.chatgpt.com/docs/enterprise/self-managed-overview): Choose how local Codex clients authenticate and where model requests go.
 - [Amazon Bedrock](https://learn.chatgpt.com/docs/amazon-bedrock): Configure supported local clients to use models available through Bedrock.
-- [Bedrock GovCloud configuration](https://learn.chatgpt.com/docs/enterprise/govcloud-configuration): Configure local Codex workflows with Amazon Bedrock in AWS GovCloud.
+- [Google Cloud](https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai): Configure Codex CLI for the Vertex AI preview using your Google Cloud project and credentials.
+- [GovCloud deployment](https://learn.chatgpt.com/docs/enterprise/govcloud-configuration): Configure local Codex workflows with Amazon Bedrock in AWS GovCloud.
 - [Connect to a gateway](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway): Connect to your organization's model gateway with or without ChatGPT sign-in.
 - [Roll out a gateway](https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway): Configure model routes, issue credentials, and deploy Codex through your organization’s gateway.
-- [Gateway compatibility](https://learn.chatgpt.com/docs/enterprise/gateway-compatibility): Check the Responses API behavior required for model requests, streaming, and tool calls.
-- [Bedrock through LiteLLM](https://learn.chatgpt.com/docs/enterprise/bedrock-through-litellm): Configure a LiteLLM gateway to route Codex model requests to Amazon Bedrock.
 
 ## ChatGPT EDU
 
@@ -108,6 +114,7 @@ Review workspace security policies, governance, and audit controls.
 
 - [Governance](https://learn.chatgpt.com/docs/enterprise/governance): Choose the right analytics, spend, and audit surface for each question.
 - [Agent security](https://learn.chatgpt.com/docs/enterprise/agent-security): Manage the Global policy baseline and supported Local and Codex Cloud environment settings.
+- [Safety and security in dots](https://learn.chatgpt.com/docs/enterprise/dots-security): Review dots security controls, data handling, and audit and offboarding considerations.
 - [Prisma AIRS](https://learn.chatgpt.com/docs/enterprise/prisma-airs): Apply workspace-wide security policies to Codex prompts.
 - [HIPAA configuration](https://learn.chatgpt.com/docs/hipaa-configuration): Configure local runtime safeguards for workflows that may handle protected health information.
 - [Compliance API and audit events](https://learn.chatgpt.com/docs/enterprise/compliance-api): Export activity records for audit and investigation workflows.

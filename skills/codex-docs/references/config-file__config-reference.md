@@ -100,7 +100,7 @@ Remove the setting or choose a supported policy. Project entries with
 for examples and approval tradeoffs.
 
 Set `model` to one available to your signed-in account or workspace. See
-[GPT-6.1 Sol availability](https://learn.chatgpt.com/docs/models#gpt-6.1-sol) before using the example value.
+[model availability by plan](https://learn.chatgpt.com/docs/pricing#feature-availability) before using the example value.
 
 - model: Model to use (e.g., `gpt-6.1-sol`). (Type: string)
 - review_model: Optional model override used by `/review` (defaults to the current session model). (Type: string)
@@ -119,8 +119,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - approval_policy.granular.request_permissions: When `true`, prompts from the `request_permissions` tool are allowed to surface. (Type: boolean)
 - approval_policy.granular.skill_approval: When `true`, skill-script approval prompts are allowed to surface. (Type: boolean)
 - approvals_reviewer: Who reviews eligible approval prompts under `on-request` or granular approval policies. Defaults to `user`; `auto_review` uses the reviewer subagent. This setting doesn't change sandboxing or review actions already allowed inside the sandbox. (Type: user | auto_review)
-- auto_review.policy: Local Markdown policy instructions for automatic review. Managed `guardian_policy_config` takes precedence. Blank values are ignored. (Type: string)
-- auto_review.extra_policy: Additional local Markdown policy for automatic review, included alongside the main policy. Managed `guardian_extra_policy` takes precedence. Blank values are ignored. (Type: string)
+- auto_review.policy: Markdown text that replaces the default Auto-review policy. Managed `guardian_policy_config` takes precedence. Blank values are ignored. (Type: string)
 - allow_login_shell: Allow shell-based tools to use login-shell semantics. Defaults to `true`; when `false`, `login = true` requests are rejected and omitted `login` defaults to non-login shells. (Type: boolean)
 - allow_symlinked_codex_home: On macOS, allow writable sandbox roots at or under `$CODEX_HOME` to follow symlinks. Codex reads this only from the execution host's `$CODEX_HOME/config.toml` at startup. Enabling it trusts targets outside that directory and targets that change between commands. It grants no additional writable roots. Defaults to `false`. (Type: boolean)
 - sandbox_mode: Sandbox policy for filesystem and network access during command execution. (Type: read-only | workspace-write | danger-full-access)
@@ -171,6 +170,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - apps.<id>.omit_tools_from: Omit this app's tools from the `direct`, `deferred`, or `code_mode` surfaces. App and MCP server omissions apply together. (Type: array<string>)
 - apps.<id>.tools.<tool>.enabled: Per-tool enabled override for an app tool (for example `repos/list`). (Type: boolean)
 - apps.<id>.tools.<tool>.approval_mode: Per-tool approval behavior override for a single app tool. (Type: auto | prompt | writes | approve)
+- apps.<id>.tools.<tool>.approvals_reviewer: Choose who reviews approval prompts for this tool. Overrides the app's reviewer, subject to managed requirements. (Type: user | auto_review)
 - tool_suggest.discoverables: Allow tool suggestions for additional discoverable connectors or plugins. Each entry uses `type = "connector"` or `"plugin"` and an `id`. (Type: array<table>)
 - tool_suggest.disabled_tools: Disable suggestions for specific discoverable connectors or plugins. Each entry uses `type = "connector"` or `"plugin"` and an `id`. (Type: array<table>)
 - features.apps: Enable app (connector) integrations (stable; on by default). App and connector traffic is not controlled by the sandboxed-command network proxy or its domain allowlist. (Type: boolean)
@@ -209,7 +209,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - mcp_servers.<id>.env_http_headers: HTTP headers populated from environment variables for an MCP HTTP server. (Type: map<string,string>)
 - mcp_servers.<id>.enabled: Disable an MCP server without removing its configuration. (Type: boolean)
 - mcp_servers.<id>.required: Require this enabled server to be ready at startup. With `startup_readiness = "catalog"`, a valid cached catalog can satisfy that requirement. (Type: boolean)
-- mcp_servers.<id>.startup_readiness: Use a live connection to establish startup readiness (`connection`, the default), or let a valid cached tool catalog satisfy startup while the connection opens (`catalog`). Calling a tool still requires a live connection. (Type: connection | catalog)
+- mcp_servers.<id>.startup_readiness: Use a live connection to establish startup readiness (`connection`, the default) or accept a valid cached tool catalog (`catalog`). Tool calls still require a live connection. (Type: connection | catalog)
 - mcp_servers.<id>.startup_timeout_sec: Override the default 10s startup timeout for an MCP server. (Type: number)
 - mcp_servers.<id>.startup_timeout_ms: Alias for `startup_timeout_sec` in milliseconds. (Type: number)
 - mcp_servers.<id>.tool_timeout_sec: Override the default 60s per-tool timeout for an MCP server. (Type: number)
@@ -250,6 +250,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - features.prefer_mxc: Prefer MXC for local Windows execution when native capabilities and policy allow it; otherwise retain the configured legacy sandbox and setup. Disabled by default in the standalone CLI; the desktop app can enable it through rollout configuration. Command failures don't trigger fallback. (Type: boolean)
 - features.unified_exec: Use resumable command execution (stable; enabled on all platforms). User opt-outs are ignored. Managed requirements can disable resumable processes and `write_stdin`, leaving one-shot `exec_command` available. (Type: boolean)
 - features.view_image: Enable the built-in `view_image` tool for opening local images. Defaults to `true`. (Type: boolean)
+- features.gateway_setup_wizard: Offer custom gateway setup during CLI sign-in when the user can choose a provider. Defaults to `false`. See [Connect to a gateway](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#configure-the-provider). (Type: boolean)
 - features.shell_snapshot: Snapshot shell environment to speed up repeated commands (stable; on by default). (Type: boolean)
 - features.multi_agent: Enable multi-agent collaboration tools (`spawn_agent`, `send_input`, `resume_agent`, `wait_agent`, and `close_agent`) (stable; on by default). (Type: boolean)
 - features.goals: Enable persisted goals and automatic continuation (stable; on by default). (Type: boolean)
@@ -273,6 +274,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - features.web_search_request: Deprecated legacy toggle. When `web_search` is unset, true maps to `web_search = "live"`. (Type: boolean)
 - features.shell_tool: Enable command execution tools (stable; on by default). (Type: boolean)
 - features.enable_request_compression: Compress streaming request bodies with zstd when supported (stable; on by default). (Type: boolean)
+- features.mcp_lazy_stdio_startup: Start eligible stdio MCP servers on the first tool call when their tool list is cached. Defaults to `true`. Set to `false` to start them when the thread starts. (Type: boolean)
 - features.skill_mcp_dependency_install: Allow prompting and installing missing MCP dependencies for skills (stable; on by default). (Type: boolean)
 - features.fast_mode: Enable Fast mode controls advertised by the active model (stable; on by default), independently of `features.ultrafast_mode`. Availability still depends on the model and account. (Type: boolean)
 - features.ultrafast_mode: Enable Ultrafast mode controls (stable; on by default), independently of `features.fast_mode`. Availability still depends on the model and account. (Type: boolean)
@@ -281,13 +283,15 @@ Set `model` to one available to your signed-in account or workspace. See
 - model_providers.<id>: Custom provider definition. Built-in provider IDs (`openai`, `ollama`, and `lmstudio`) are reserved and cannot be overridden. (Type: table)
 - model_providers.<id>.name: Display name for a custom model provider. (Type: string)
 - model_providers.<id>.base_url: API base URL for the model provider. (Type: string)
-- model_providers.<id>.model_catalog_url: Full URL for a Codex-native model catalog. Omit to keep the provider's default model discovery. (Type: string)
+- model_providers.<id>.model_catalog_url: Full URL for a Codex-native model catalog. Codex can fetch it with existing gateway OAuth credentials when the URL has the same scheme, host, and port as `base_url`. Omit to keep the provider's default model discovery. (Type: string)
 - model_providers.<id>.capabilities.external_web_access: Whether the provider's hosted web search can access the live web. Omit to keep provider defaults; model and turn settings may restrict access further. (Type: boolean)
 - model_providers.<id>.capabilities.remote_compaction: Provider compaction protocol. `unsupported` uses local compaction; `v2` sends compaction triggers through Responses. Omit to keep provider defaults; model and turn settings may restrict support further. (Type: unsupported | v2)
 - model_providers.<id>.env_key: Environment variable supplying the provider API key. (Type: string)
 - model_providers.<id>.env_key_instructions: Optional setup guidance for the provider API key. (Type: string)
 - model_providers.<id>.experimental_bearer_token: Direct bearer token for the provider (discouraged; use `env_key`). (Type: string)
 - model_providers.<id>.requires_openai_auth: The provider uses OpenAI authentication (defaults to false). (Type: boolean)
+- model_providers.<id>.gateway_oauth.device_authorization_url: Optional device authorization endpoint for signing in to the gateway over SSH or from a terminal without a browser. (Type: string)
+- model_providers.<id>.gateway_oauth.credential_export: Use a command as the gateway credential source. Set `command` to an executable that prints one access token. Optional fields are `args` and `timeout_ms` (default `30000`). Omit the OAuth client ID and endpoint settings when using this table. (Type: table)
 - model_providers.<id>.wire_api: Protocol used by the provider. `responses` is the only supported value, and it is the default when omitted. (Type: responses)
 - model_providers.<id>.query_params: Extra query parameters appended to provider requests. (Type: map<string,string>)
 - model_providers.<id>.http_headers: Static HTTP headers added to provider requests. (Type: map<string,string>)
@@ -333,6 +337,9 @@ Set `model` to one available to your signed-in account or workspace. See
 - otel.exporter: Select the OpenTelemetry exporter and provide any endpoint metadata. (Type: none | otlp-http | otlp-grpc)
 - otel.trace_exporter: Select the OpenTelemetry trace exporter and provide any endpoint metadata. (Type: none | otlp-http | otlp-grpc)
 - otel.metrics_exporter: Select the OpenTelemetry metrics exporter. The default, `statsig`, follows `analytics.enabled`. Explicit OTLP exporters work independently of that setting. Set to `none` to disable metrics export. (Type: none | statsig | otlp-http | otlp-grpc)
+- otel.headers_helper: Command that returns OTLP/HTTP headers as JSON. Project settings and managed exporters can't use this user setting. (Type: string)
+- otel.headers_helper_refresh_interval_ms: Header helper refresh interval in milliseconds. Defaults to 1740000 (29 minutes). (Type: integer (positive))
+- otel.log_sse_deltas: Log successful server-sent events whose names end in `.delta`. Defaults to `true`. Set to `false` to skip those log entries. Codex still records errors, completion events, and metrics. (Type: boolean)
 - otel.log_user_prompt: Opt in to exporting raw user prompts with OpenTelemetry logs. (Type: boolean)
 - otel.log_agent_responses: Export final response text from the main agent and spawned subagents to the configured OTLP log exporter. Defaults to `false`. Response text can contain sensitive data and is capped at 64 KiB per response. (Type: boolean)
 - otel.log_guardian_assessments: Export completed automatic approval reviews to the configured OTLP log exporter. Defaults to `false`. Review rationales can contain sensitive data and are capped at 64 KiB each. (Type: boolean)
@@ -365,6 +372,8 @@ Set `model` to one available to your signed-in account or workspace. See
 - tui.animations: Enable terminal animations (welcome screen, shimmer, spinner) (default: true). (Type: boolean)
 - tui.disable_paste_burst: Disable burst-paste detection in the TUI (default: false). Takes precedence over the legacy top-level `disable_paste_burst` setting. (Type: boolean)
 - tui.alternate_screen: Control alternate screen usage for the TUI (default: auto; auto skips it in Zellij to preserve scrollback). (Type: auto | always | never)
+- tui.collapse_turn_details: Summarize tool calls and fold completed activity beneath each prompt in the full-screen transcript. Answers stay visible. Defaults to `false`. (Type: boolean)
+- tui.max_conversation_width: Maximum width of the conversation and prompt box in terminal columns. If unset, Codex will use the full terminal width. With raw scrollback enabled, inline output still wraps at the terminal width. (Type: integer (20–65535))
 - tui.resume_cwd: Working directory to use when resuming or forking a session. When unset, Codex asks you to choose if your current directory differs from the session's saved directory. (Type: current | session)
 - tui.vim_mode_default: Start the composer in Vim normal mode instead of insert mode (default: false). You can still toggle it per session with `/vim`. (Type: boolean)
 - tui.raw_output_mode: Start the TUI in raw scrollback mode for copy-friendly terminal selection (default: false). You can toggle it with `/raw` or the default `alt-r` key binding. (Type: boolean)
@@ -460,10 +469,6 @@ Some managed requirements enforce an exact configuration value instead of an
 allowlist. Users can't override an enforced path, update preference, login-shell
 policy, or feedback setting.
 
-Managed permission-profile allowlists require Codex 0.138.0 or later. Codex
-0.137.0 and earlier ignore `allowed_permission_profiles` and managed
-`default_permissions`.
-
 Use `allowed_sandbox_modes` with `sandbox_mode`. For permission-profile
 deployments, use `allowed_permission_profiles` with managed
 `default_permissions`.
@@ -515,8 +520,7 @@ from either one wins.
 - feedback.enabled: Enforce whether users can submit feedback across Codex clients. (Type: boolean)
 - allowed_approval_policies: Allowed approval policies, such as `on-request`, `never`, and `granular`. Include `untrusted` to permit the stricter policy derived from an untrusted project; it cannot be selected directly with `approval_policy`. (Type: array<string>)
 - allowed_approvals_reviewers: Allowed values for `approvals_reviewer`, such as `user` and `auto_review`. (Type: array<string>)
-- guardian_policy_config: Managed Markdown policy instructions for automatic review. This takes precedence over local `[auto_review].policy`. Blank values are ignored. (Type: string)
-- guardian_extra_policy: Additional managed Markdown policy for automatic review, included alongside the main policy. This takes precedence over local `[auto_review].extra_policy`. Blank values are ignored. (Type: string)
+- guardian_policy_config: Managed Markdown text that replaces the default Auto-review policy. This takes precedence over local `[auto_review].policy`. Blank values are ignored. (Type: string)
 - additional_developer_instructions: Managed developer instructions added as a separate developer message. Codex rejects instructions that exceed a limit of 10,000 estimated tokens, including context markers. (Type: string)
 - auto_review: Managed automatic-review requirements. (Type: table)
 - auto_review.required_on_models: Model slugs that must use automatic review. Slugs must be non-empty, omit provider namespaces, and have no surrounding whitespace. Lists from multiple requirements sources are combined. (Type: array<string>)
@@ -630,6 +634,9 @@ from either one wins.
 - otel.exporter: Enforce the log exporter, including its endpoint, headers, and TLS settings. (Type: none | otlp-http | otlp-grpc)
 - otel.trace_exporter: Enforce the trace exporter, including its endpoint, headers, and TLS settings. (Type: none | otlp-http | otlp-grpc)
 - otel.metrics_exporter: Enforce the metrics exporter. The Statsig exporter follows `analytics.enabled`. Explicit OTLP metrics exporters run independently of that setting. (Type: none | statsig | otlp-http | otlp-grpc)
+- otel.headers_helper: Absolute path to an OTLP/HTTP header helper in system requirements or MDM. Configure its exporters in the same requirements layer. (Type: string)
+- otel.headers_helper_refresh_interval_ms: Managed header helper refresh interval in milliseconds. Defaults to 1740000 (29 minutes). (Type: integer (positive))
+- otel.log_sse_deltas: Control whether logs include successful server-sent events whose names end in `.delta`. (Type: boolean)
 - otel.log_user_prompt: Control whether exported logs include user prompt text. (Type: boolean)
 - otel.log_agent_responses: Control whether OTLP logs include final response text from the main agent and spawned subagents. (Type: boolean)
 - otel.log_guardian_assessments: Control whether OTLP logs include completed automatic approval assessments and their rationales. (Type: boolean)
@@ -637,7 +644,7 @@ from either one wins.
 - otel.tool_result.max_bytes: Maximum UTF-8 bytes of tool-result text before the truncation notice in logs. Defaults to `2048` when the managed table is present. (Type: integer (nonnegative))
 - otel.span_attributes: Enforce individual string attributes on exported spans. Higher-priority requirements win for the same attribute. (Type: map<string,string>)
 - otel.tracestate: Enforce individual fields within W3C tracestate members. Higher-priority requirements win for the same member and field. (Type: map<string,map<string,string>>)
-- network_proxy: Administrator-managed network requirements for sandboxed local commands. Codex 0.166.0 accepts `[network_proxy]` and its alias `[experimental_network]`. Use one name per requirements layer. Keep the alias in published policies until every client and policy validator supports the new name. When enabled, these requirements can start the command network proxy without `features.network_proxy`. Browser tools separately check managed network denies and exclusive allowlists. These requirements do not route browser traffic through the proxy or control web search, apps, MCP servers, native-app traffic, or other capability-specific traffic. On supported managed Codex Cloud paths, these requirements constrain command networking alongside separate Cloud environment internet settings. Approved full sandbox escalation can bypass the command proxy where policy permits it. Work Cloud does not inherit these requirements. (Type: table)
+- network_proxy: Administrator-managed network requirements for sandboxed local commands. Codex accepts `[network_proxy]` and its alias `[experimental_network]`. Use one name per requirements layer. When enabled, these requirements can start the command network proxy without `features.network_proxy`. Browser tools separately check managed network denies and exclusive allowlists. These requirements do not route browser traffic through the proxy or control web search, apps, MCP servers, native-app traffic, or other capability-specific traffic. On supported managed Codex Cloud paths, these requirements constrain command networking alongside separate Cloud environment internet settings. Approved full sandbox escalation can bypass the command proxy where policy permits it. Work Cloud does not inherit these requirements. (Type: table)
 - network_proxy.enabled: Enable sandboxed networking requirements. This does not grant network access when the active sandbox keeps command networking off. (Type: boolean)
 - network_proxy.http_port: Loopback HTTP listener port to use for `[network_proxy]` requirements. (Type: integer)
 - network_proxy.socks_port: Loopback SOCKS5 listener port to use for `[network_proxy]` requirements. (Type: integer)

@@ -6,9 +6,8 @@ path: /docs/security/cli/ci
 
 # Codex Security CI/CD overview
 
-Run Codex Security in CI to review pull-request or merge-request changes, scan
-your default branch, and preserve findings and coverage. See your CI
-provider's guide for the workflow, report handling, and enforcement options.
+Run Codex Security in CI to review pull or merge requests, scan your default
+branch, and save findings and coverage reports.
 
 ## Prepare the workflow
 
@@ -24,8 +23,8 @@ deployment steps in separate jobs.
 
 For Daybreak Blue access through [Trusted Access for
 Cyber](https://learn.chatgpt.com/docs/cyber-safety#trusted-access-for-cyber), set the GitHub Action's
-`model` input to `gpt-6-sol` and `cyber-access-program` to
-`daybreak_blue`. For direct CLI scans, use `--model gpt-6-sol`
+`model` input to `gpt-5.6-sol` and `cyber-access-program` to
+`daybreak_blue`. For direct CLI scans, use `--model gpt-5.6-sol`
 and `--cyber-access-program daybreak_blue`.
 
 Use an API key from a project that has Daybreak Blue enabled and access to the
@@ -39,8 +38,7 @@ for the Action settings.
 
 Use the [GitHub Actions guide](https://learn.chatgpt.com/docs/security/cli/ci/github) for pull-request
 checks and scheduled repository scans. The Codex Security Action installs the CLI,
-saves reports, and adds a job summary and source annotations. The guide includes
-runner setup, optional Daybreak access, SARIF upload, and severity enforcement.
+saves reports, and adds a job summary and source annotations.
 
 ### Add the GitLab CI/CD pipeline
 
@@ -63,18 +61,9 @@ revisions, report formats, state and output directories, and retry behavior.
 Start with advisory results. Review representative findings, scan coverage,
 cost, and runtime before deciding which outcomes should block a merge.
 
-Evaluate both findings and scan completeness. The severity policy evaluates
-findings from the current scan at or above the configured threshold. Earlier
-open findings in the repository summary don't affect that policy. An
-incomplete scan can leave areas without a review even when it reports no
-findings.
-
-In the Action release `action-v0.3.0`, a completed scan means the configured analysis
-produced a valid result. Scope exclusions, deferred investigations, and other
-coverage notes do not bypass the severity policy. Scanner and required
-reporting errors fail the job. CLI `0.3.0` returns exit code `2` for input,
-execution, result-integrity, or required-output failures. Review `coverage.json` when assessing the result; completion does
-not certify that every vulnerability was found.
+The severity policy considers findings from the current scan at or above your
+threshold. Earlier open findings don't affect it. Check scan completeness
+separately, since an incomplete scan can report no findings.
 
 Configure enforcement in the [GitHub Actions
 guide](https://learn.chatgpt.com/docs/security/cli/ci/github#choose-a-severity-policy) or the [GitLab

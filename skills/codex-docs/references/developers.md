@@ -36,6 +36,7 @@ Choose where development work runs and how it is isolated.
 - [Environments](https://learn.chatgpt.com/docs/environments/modes): Compare local, cloud, and other ways to run a task.
 - [Local environments](https://learn.chatgpt.com/docs/environments/local-environment): Configure setup scripts and actions for projects and worktrees.
 - [Git worktrees](https://learn.chatgpt.com/docs/environments/git-worktrees): Isolate parallel changes in separate working trees.
+- [Dev box](https://learn.chatgpt.com/docs/environments/dev-box): Connect Codex to a private development host over SSH.
 
 ## Codex Cloud
 
@@ -49,7 +50,6 @@ Add Codex to products, systems, and automated workflows.
 
 - [Codex SDK](https://learn.chatgpt.com/docs/codex-sdk): Control Codex programmatically from your application.
 - [App Server](https://learn.chatgpt.com/docs/app-server): Integrate with the protocol that powers Codex clients.
-- [Model catalogs](https://learn.chatgpt.com/docs/model-catalogs): Serve current model defaults through a cloud or gateway integration.
 - [GitHub Action](https://learn.chatgpt.com/docs/github-action): Run Codex from GitHub Actions workflows.
 - [Non-interactive mode](https://learn.chatgpt.com/docs/non-interactive-mode): Run Codex from scripts and other automated systems.
 

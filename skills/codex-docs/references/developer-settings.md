@@ -92,12 +92,12 @@ Use a dedicated flag when one exists. Common examples include `--model`,
 `--sandbox`, `--ask-for-approval`, `--profile`, and `--search`. Use `-c` or
 `--config` to override any supported configuration key for one run.
 
-The model override below requires GPT-6.1 Sol access. If it isn't available to
+The model override below requires GPT-6.2 Sol access. If it isn't available to
 your account or workspace, omit `--model` or choose a model listed by `/model`.
-See [GPT-6.1 Sol availability by plan](https://learn.chatgpt.com/docs/models#gpt-6.1-sol).
+See [model availability by plan](https://learn.chatgpt.com/docs/pricing#feature-availability).
 
 ```bash
-codex --model gpt-6.1-sol
+codex --model gpt-6.2-sol
 codex --profile deep-review
 codex --config model_reasoning_effort='"medium"'
 ```
@@ -126,6 +126,11 @@ settings:
 | Configure optional tools  | `/experimental`, `/memories`                 | Feature-specific `config.toml` keys            |
 | Customize the terminal UI | `/keymap`, `/statusline`, `/title`, `/theme` | Keys under `[tui]`                             |
 | Set editing defaults      | `/vim`, `/raw`                               | `tui.vim_mode_default`, `tui.raw_output_mode`  |
+
+In the full-screen transcript, open `/config`, choose **Sessions**, and turn on
+**Collapse turn details** to fold completed activity under each prompt. Final
+answers stay visible, and transcript search includes folded output. The setting
+is off by default.
 
 Some commands apply only to the current session, while some pickers offer to
 save the choice. Set the related configuration key when you want a default for
