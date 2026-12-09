@@ -48,6 +48,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `developers` - [Developers](https://learn.chatgpt.com/docs/developers)
 - `environments__cloud-environment` - [Codex Cloud (Legacy)](https://learn.chatgpt.com/docs/environments/cloud-environment)
 - `environments__cloud-environments` - [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments)
+- `environments__dev-box` - [Set up a dev box](https://learn.chatgpt.com/docs/environments/dev-box)
 - `environments__git-worktrees` - [Worktrees](https://learn.chatgpt.com/docs/environments/git-worktrees)
 - `environments__local-environment` - [Local environments](https://learn.chatgpt.com/docs/environments/local-environment)
 - `environments__modes` - [Codex environments](https://learn.chatgpt.com/docs/environments/modes)
