@@ -402,12 +402,12 @@
     "fetch_tool_version": "3.0",
     "pages_excluded": 79,
     "pages_failed": 0,
-    "pages_fetched_successfully": 187,
+    "pages_fetched_successfully": 188,
     "pages_skipped": 4,
     "pages_stale": 0,
     "raw_fallback_pages": 0,
     "stale_pages": [],
-    "total_pages_discovered": 270
+    "total_pages_discovered": 271
   },
   "files": {
     "administration.md": {
@@ -801,8 +801,8 @@
       "title": "Developer settings"
     },
     "developers.md": {
-      "hash": "c4fd3796754ca737e6c62c26bf14917f04e203d58e7d6f7c10bf704d8847699c",
-      "last_updated": "2026-11-05T18:25:13+00:00",
+      "hash": "2229c7c9be35aa18ba0443e095dfa0e831d2e89589893f533dc7a568238fab3e",
+      "last_updated": "2026-12-09T18:27:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/developers",
       "path": "/docs/developers",
       "section": "docs",
@@ -829,6 +829,16 @@
       "source_url": "https://learn.chatgpt.com/docs/environments/cloud-environments.md",
       "status": "live",
       "title": "Cloud environments"
+    },
+    "environments__dev-box.md": {
+      "hash": "842c35c841ca2c4cf000518a53057e4821620ad7397d2fd51c7f7819930bcbce",
+      "last_updated": "2026-12-09T18:27:05+00:00",
+      "original_url": "https://learn.chatgpt.com/docs/environments/dev-box",
+      "path": "/docs/environments/dev-box",
+      "section": "docs",
+      "source_url": "https://learn.chatgpt.com/docs/environments/dev-box.md",
+      "status": "live",
+      "title": "Set up a dev box"
     },
     "environments__git-worktrees.md": {
       "hash": "cb8f74e1eef3f56d0ffba2256cc8ae1a290359c2e66ea602ed891d13c115a45c",
@@ -1241,8 +1251,8 @@
       "title": "Troubleshooting"
     },
     "remote-connections.md": {
-      "hash": "69beaea79471a9ee7cd79cb849abe769472b97ba84022cadc8408f9351fe1168",
-      "last_updated": "2026-11-06T18:25:06+00:00",
+      "hash": "b7e835c9166681ffb0dc657a09287a62bb3996a364560acaeba5c98e63d70926",
+      "last_updated": "2026-12-09T18:27:16+00:00",
       "original_url": "https://learn.chatgpt.com/docs/remote-connections",
       "path": "/docs/remote-connections",
       "section": "docs",
@@ -2313,7 +2323,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-09T03:31:04+00:00",
+  "last_updated": "2026-12-09T18:28:10+00:00",
   "skipped": [
     {
       "path": "/docs",
