@@ -10,7 +10,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `agent-approvals-security` - [Agent approvals & security](https://learn.chatgpt.com/docs/agent-approvals-security)
 - `agent-configuration__agents-md` - [Custom instructions with AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 - `agent-configuration__rules` - [Rules](https://learn.chatgpt.com/docs/agent-configuration/rules)
-- `agent-configuration__speed` - [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed)
+- `agent-configuration__speed` - [Fast and Ultrafast modes](https://learn.chatgpt.com/docs/agent-configuration/speed)
 - `agent-configuration__subagents` - [Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 - `amazon-bedrock` - [Use ChatGPT Work and Codex with Amazon Bedrock](https://learn.chatgpt.com/docs/amazon-bedrock)
 - `annotations-extensibility` - [Annotations Extensibility](https://learn.chatgpt.com/docs/annotations-extensibility)
@@ -48,6 +48,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `developers` - [Developers](https://learn.chatgpt.com/docs/developers)
 - `environments__cloud-environment` - [Codex Cloud (Legacy)](https://learn.chatgpt.com/docs/environments/cloud-environment)
 - `environments__cloud-environments` - [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments)
+- `environments__dev-box` - [Set up a dev box](https://learn.chatgpt.com/docs/environments/dev-box)
 - `environments__git-worktrees` - [Worktrees](https://learn.chatgpt.com/docs/environments/git-worktrees)
 - `environments__local-environment` - [Local environments](https://learn.chatgpt.com/docs/environments/local-environment)
 - `environments__modes` - [Codex environments](https://learn.chatgpt.com/docs/environments/modes)
@@ -70,7 +71,6 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `mcp-server` - [Codex MCP server removal](https://learn.chatgpt.com/docs/mcp-server)
 - `migrate-custom-gpts` - [Moving your custom GPT workflows to plugins](https://learn.chatgpt.com/docs/migrate-custom-gpts)
 - `mobile` - [Codex on mobile](https://learn.chatgpt.com/docs/mobile)
-- `model-catalogs` - [Implementing model catalogs for gateways and clouds](https://learn.chatgpt.com/docs/model-catalogs)
 - `model-selection` - [Model selection](https://learn.chatgpt.com/docs/model-selection)
 - `models` - [Models](https://learn.chatgpt.com/docs/models)
 - `non-interactive-mode` - [Non-interactive mode](https://learn.chatgpt.com/docs/non-interactive-mode)
@@ -98,7 +98,9 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `security__cli__ci__gitlab` - [Run Codex Security in GitLab CI/CD](https://learn.chatgpt.com/docs/security/cli/ci/gitlab)
 - `security__cli__faq` - [Codex Security CLI FAQ](https://learn.chatgpt.com/docs/security/cli/faq)
 - `security__cli__reference` - [Codex Security CLI reference](https://learn.chatgpt.com/docs/security/cli/reference)
-- `security__faq` - [Codex Security Cloud FAQ](https://learn.chatgpt.com/docs/security/faq)
+- `security__faq` - [Daybreak Defense Factory FAQ](https://learn.chatgpt.com/docs/security/faq)
+- `security__findings-and-fixes` - [Review findings and fixes in Daybreak](https://learn.chatgpt.com/docs/security/findings-and-fixes)
+- `security__notifications` - [Daybreak notifications](https://learn.chatgpt.com/docs/security/notifications)
 - `security__plugin` - [Codex Security plugin quickstart](https://learn.chatgpt.com/docs/security/plugin)
 - `security__plugin__changelog` - [Codex Security plugin changelog](https://learn.chatgpt.com/docs/security/plugin/changelog)
 - `security__plugin__code-changes` - [Review code changes for security](https://learn.chatgpt.com/docs/security/plugin/code-changes)
@@ -110,10 +112,11 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `security__plugin__triage-backlog` - [Triage a backlog](https://learn.chatgpt.com/docs/security/plugin/triage-backlog)
 - `security__plugin__vulnerability-reports` - [Write vulnerability reports](https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports)
 - `security__plugin__workbench` - [Use the Codex Security workbench](https://learn.chatgpt.com/docs/security/plugin/workbench)
+- `security__scanner-imports` - [Import scanner findings into Daybreak](https://learn.chatgpt.com/docs/security/scanner-imports)
 - `security__sdk` - [Codex Security TypeScript SDK](https://learn.chatgpt.com/docs/security/sdk)
 - `security__security-review` - [Security Review](https://learn.chatgpt.com/docs/security/security-review)
-- `security__setup` - [Codex Security Cloud setup](https://learn.chatgpt.com/docs/security/setup)
-- `security__threat-model` - [Improve the Cloud threat model](https://learn.chatgpt.com/docs/security/threat-model)
+- `security__setup` - [Set up Daybreak Defense Factory](https://learn.chatgpt.com/docs/security/setup)
+- `security__threat-model` - [Improve the repository threat model](https://learn.chatgpt.com/docs/security/threat-model)
 - `sign-in-with-chatgpt` - [Sign in with ChatGPT](https://learn.chatgpt.com/docs/sign-in-with-chatgpt)
 - `skills-and-plugins` - [Skills & Plugins](https://learn.chatgpt.com/docs/skills-and-plugins)
 - `third-party__github` - [Review GitHub pull requests with Codex](https://learn.chatgpt.com/docs/third-party/github)
@@ -124,12 +127,15 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `webmcp` - [Site tools](https://learn.chatgpt.com/docs/webmcp)
 - `whats-new` - [What's new](https://learn.chatgpt.com/docs/whats-new)
 - `whats-new__devday-2026` - [DevDay 2026](https://learn.chatgpt.com/docs/whats-new/devday-2026)
+- `whats-new__gpt-62-astra-sol` - [GPT-6.2](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
+- `whats-new__november-2-6-2026` - [November 2–6, 2026](https://learn.chatgpt.com/docs/whats-new/november-2-6-2026)
 - `whats-new__october-26-30-2026` - [October 26–30, 2026](https://learn.chatgpt.com/docs/whats-new/october-26-30-2026)
 - `whats-new__october-5-9-2026` - [October 5–9, 2026](https://learn.chatgpt.com/docs/whats-new/october-5-9-2026)
 - `whats-new__september-28-october-2-2026` - [September 28–October 2, 2026](https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026)
 - `windows__windows-app` - [ChatGPT desktop app for Windows](https://learn.chatgpt.com/docs/windows/windows-app)
 - `windows__windows-sandbox` - [Windows sandbox](https://learn.chatgpt.com/docs/windows/windows-sandbox)
 - `windows__wsl` - [WSL](https://learn.chatgpt.com/docs/windows/wsl)
+- `working-with-agents` - [Working with agents](https://learn.chatgpt.com/docs/working-with-agents)
 
 ## Recipes
 
@@ -158,7 +164,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 - `use-cases__fix-a-finding-from-your-security-scan` - [Fix a finding from your security scan](https://learn.chatgpt.com/use-cases/fix-a-finding-from-your-security-scan)
 - `use-cases__follow-goals` - [Follow a goal](https://learn.chatgpt.com/use-cases/follow-goals)
 - `use-cases__frontend-designs` - [Build responsive front-end designs](https://learn.chatgpt.com/use-cases/frontend-designs)
-- `use-cases__getting-started-with-daybreak-blue` - [Getting Started with Daybreak Blue.](https://learn.chatgpt.com/use-cases/getting-started-with-daybreak-blue)
+- `use-cases__getting-started-with-daybreak-blue` - [Getting Started with Daybreak Blue](https://learn.chatgpt.com/use-cases/getting-started-with-daybreak-blue)
 - `use-cases__github-code-reviews` - [Review GitHub pull requests](https://learn.chatgpt.com/use-cases/github-code-reviews)
 - `use-cases__idea-to-proof-of-concept` - [Get from idea to proof of concept](https://learn.chatgpt.com/use-cases/idea-to-proof-of-concept)
 - `use-cases__incident-to-tested-fix` - [Investigate an incident and test a fix](https://learn.chatgpt.com/use-cases/incident-to-tested-fix)
@@ -192,9 +198,12 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$
 
 - `guides__best-practices` - [Best practices](https://learn.chatgpt.com/guides/best-practices)
 - `guides__build-ai-native-engineering-team` - [Building an AI-Native Engineering Team](https://learn.chatgpt.com/guides/build-ai-native-engineering-team)
+- `guides__prompting-gpt-6-2-astra` - [Prompting GPT-6.2 in Codex](https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra)
+- `guides__svg-3d-design` - [From concept art to editable SVGs and 3D scenes](https://learn.chatgpt.com/guides/svg-3d-design)
 
 ## Skipped Pages
 
 - `/docs` - No .md endpoint
 - `/docs/screenshot-review` - No .md endpoint
+- `/use-cases/all` - No .md endpoint
 - `/use-cases/collections` - No .md endpoint

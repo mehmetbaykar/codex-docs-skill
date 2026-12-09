@@ -7,7 +7,7 @@ path: /docs/security/cli
 # Codex Security CLI quickstart
 
 Run a standard scan of a local repository with the standalone Codex Security
-CLI. This quickstart ends with a saved report you can review and revisit.
+CLI and save a report.
 For scans inside a Codex conversation, use the [Codex Security
 plugin](https://learn.chatgpt.com/docs/security/plugin).
 
@@ -33,8 +33,8 @@ npm install -g @openai/codex-security
 codex-security --version
 ```
 
-The package provides the `codex-security` command and its `cs` alias. Ensure
-npm's global executable directory is on your `PATH`.
+The package provides the `codex-security` command and its `cs` alias. Add
+npm's global executable directory to your `PATH` if needed.
 
 To run without a global installation, use `npx`:
 
@@ -70,8 +70,7 @@ sign-in or OpenAI API key.
 
 ## Prepare a scan
 
-Replace these paths with your repository and a new results directory outside
-its Git worktree:
+Choose your repository and a new results directory outside its Git worktree:
 
 ```bash
 REPOSITORY=/path/to/repository
@@ -100,6 +99,9 @@ Remove `--dry-run` to start the scan:
 npx @openai/codex-security scan "$REPOSITORY" \
   --auth chatgpt --output-dir "$SCAN_DIR"
 ```
+
+If you have Daybreak Blue access in your ChatGPT workspace, add
+`--model gpt-5.6-sol --cyber-access-program daybreak_blue` to the scan command.
 
 An interactive terminal shows a live dashboard. Non-interactive terminals show progress
 lines. Add `--headless` to use progress lines in an interactive terminal too.
