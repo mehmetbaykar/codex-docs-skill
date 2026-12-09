@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "70a5ab057495aba9a8b6fd1fa9827a32579170c70a73eff06abebeeca1acb83a",
-      "last_updated": "2026-12-08T18:25:46+00:00",
+      "hash": "2de154d17cd41c1a0129965299ff6551cc5247bc4822d5e0a146de3699822d2d",
+      "last_updated": "2026-12-09T03:29:59+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -591,8 +591,8 @@
       "title": "CLI customization"
     },
     "cloud.md": {
-      "hash": "04ca1106c52bb51fd2a1fe8276af0a1220bfb7b6a5d4a1e8c00f1d6c904c651a",
-      "last_updated": "2026-11-10T18:23:01+00:00",
+      "hash": "f2cc6e26c8fce13b7897107aa62857d2f1012e008f64280ac518fa4fa4bb3d0a",
+      "last_updated": "2026-12-09T03:29:59+00:00",
       "original_url": "https://learn.chatgpt.com/docs/cloud",
       "path": "/docs/cloud",
       "section": "docs",
@@ -631,8 +631,8 @@
       "title": "Codex SDK"
     },
     "codex__cli.md": {
-      "hash": "9dec4387f01da16810911b96bbd21a18ae1ff8efe2ef8791e5111cb20ba09aca",
-      "last_updated": "2026-11-03T18:07:34+00:00",
+      "hash": "d1ada2603ab1dc67d63a6cf3e665b498633a3c2a23f20eee0d027170ae112dcd",
+      "last_updated": "2026-12-09T03:30:00+00:00",
       "original_url": "https://learn.chatgpt.com/docs/codex/cli",
       "path": "/docs/codex/cli",
       "section": "docs",
@@ -781,8 +781,8 @@
       "title": "Recommended configuration"
     },
     "developer-commands.md": {
-      "hash": "12542924a872131975de17fafcec134eb1b84a3ceb5e6cbe5d0244598775e852",
-      "last_updated": "2026-11-24T18:24:05+00:00",
+      "hash": "eecc8864a7bc9fc7e70689509a9049c833a5c1ecfd10ce27f3ea11916b8d3ce6",
+      "last_updated": "2026-12-09T03:30:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/developer-commands",
       "path": "/docs/developer-commands",
       "section": "docs",
@@ -2313,7 +2313,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-08T18:27:10+00:00",
+  "last_updated": "2026-12-09T03:31:04+00:00",
   "skipped": [
     {
       "path": "/docs",
