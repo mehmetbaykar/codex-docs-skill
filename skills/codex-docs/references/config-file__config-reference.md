@@ -373,6 +373,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - tui.disable_paste_burst: Disable burst-paste detection in the TUI (default: false). Takes precedence over the legacy top-level `disable_paste_burst` setting. (Type: boolean)
 - tui.alternate_screen: Control alternate screen usage for the TUI (default: auto; auto skips it in Zellij to preserve scrollback). (Type: auto | always | never)
 - tui.collapse_turn_details: Summarize tool calls and fold completed activity beneath each prompt in the full-screen transcript. Answers stay visible. Defaults to `false`. (Type: boolean)
+- tui.max_conversation_width: Maximum width of the conversation and prompt box in terminal columns. If unset, Codex will use the full terminal width. With raw scrollback enabled, inline output still wraps at the terminal width. (Type: integer (20–65535))
 - tui.resume_cwd: Working directory to use when resuming or forking a session. When unset, Codex asks you to choose if your current directory differs from the session's saved directory. (Type: current | session)
 - tui.vim_mode_default: Start the composer in Vim normal mode instead of insert mode (default: false). You can still toggle it per session with `/vim`. (Type: boolean)
 - tui.raw_output_mode: Start the TUI in raw scrollback mode for copy-friendly terminal selection (default: false). You can toggle it with `/raw` or the default `alt-r` key binding. (Type: boolean)
