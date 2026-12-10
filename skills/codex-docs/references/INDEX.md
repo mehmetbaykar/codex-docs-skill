@@ -2,7 +2,7 @@
 
 Local mirror of the Codex documentation from https://learn.chatgpt.com/docs.
 
-Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Cursor, `$codex-docs hooks` in Codex.
+Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Grok Build, `$codex-docs hooks` in Codex.
 
 ## Documentation
 
