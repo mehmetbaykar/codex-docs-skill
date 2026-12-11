@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "5b2f511ba952edef82dcd34432b21013e61163662fcaac3476f428fdb1787e70",
-      "last_updated": "2026-12-10T23:34:24+00:00",
+      "hash": "d666055b0398bb39b376f3cd44cfeecb031e1f8d4d64c6b265945bddb8592137",
+      "last_updated": "2026-12-11T00:47:27+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1401,8 +1401,8 @@
       "title": "Daybreak notifications"
     },
     "security__plugin.md": {
-      "hash": "7991c94c3404da15cd65846be649fa581cc60ead8b7fccb0f1e3288146ea65d5",
-      "last_updated": "2026-11-11T21:23:52+00:00",
+      "hash": "3031d3dafd50ddb0a6d7e7d9f3c07533b9efd40544521bffcddff0b1b1a0abab",
+      "last_updated": "2026-12-11T00:47:49+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/plugin",
       "path": "/docs/security/plugin",
       "section": "docs",
@@ -2323,7 +2323,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-10T23:35:29+00:00",
+  "last_updated": "2026-12-11T00:48:35+00:00",
   "skipped": [
     {
       "path": "/docs",
