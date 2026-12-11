@@ -50,8 +50,8 @@ starterPrompt:
     - Call out any prompt, tool, or response-shape changes we need to review
     manually.
 relatedLinks:
-  - label: Using GPT-5.6
-    url: https://learn.chatgpt.com/api/docs/guides/latest-model?model=gpt-5.6
+  - label: Using GPT-6.3
+    url: https://learn.chatgpt.com/api/docs/guides/latest-model
   - label: OpenAI Docs MCP
     url: https://learn.chatgpt.com/learn/docs-mcp
   - label: Evals guide
@@ -61,7 +61,7 @@ relatedLinks:
 ## Introduction
 
 As we release new models and API features, we recommend upgrading your integration to benefit from the latest improvements.
-Changing from one model to another is often not as simple as just updating the model name.
+Switching models can require changes beyond updating the model name.
 
 There might be changes to the API–for example, for the GPT-5.4 model, we added a new `phase` parameter to the assistant message that is important to include in your integration–but most importantly, model behavior can be different and require changes to your existing prompts.
 
@@ -69,9 +69,9 @@ When migrating to a new model, you should make sure to not only make the necessa
 
 ## Leverage the OpenAI Docs skill
 
-The [Model guidance](https://developers.openai.com/api/docs/guides/latest-model) page combines API feature, model behavior, migration, and prompting guidance for each model generation.
+Start with [Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model) to compare GPT-6.3 Astra with GPT-6.2 Astra and decide which prompts to adjust.
 
-The OpenAI Docs skill also includes [specific guidance](https://github.com/openai/codex/blob/6323f0104d17d211029faab149231ba787f7da37/codex-rs/skills/src/assets/samples/openai-docs/references/upgrading-to-gpt-5p4.md) as a concrete migration reference. For the current upgrade target, use the [Model guidance](https://developers.openai.com/api/docs/guides/latest-model) page.
+The OpenAI Docs skill also includes [specific guidance](https://github.com/openai/codex/blob/6323f0104d17d211029faab149231ba787f7da37/codex-rs/skills/src/assets/samples/openai-docs/references/upgrading-to-gpt-5p4.md) as a concrete migration reference.
 
 Codex now automatically comes with the OpenAI Docs skill, so make sure to mention it in your prompt to access all the latest documentation and guidance when building with the OpenAI API.
 

@@ -102,7 +102,7 @@ for examples and approval tradeoffs.
 Set `model` to one available to your signed-in account or workspace. See
 [model availability by plan](https://learn.chatgpt.com/docs/pricing#feature-availability) before using the example value.
 
-- model: Model to use (e.g., `gpt-6.1-sol`). (Type: string)
+- model: Model to use (for example, `gpt-6.2-sol`). (Type: string)
 - review_model: Optional model override used by `/review` (defaults to the current session model). (Type: string)
 - model_provider: Provider id from `model_providers` (default: `openai`). (Type: string)
 - openai_base_url: Base URL override for the built-in `openai` model provider. (Type: string)
