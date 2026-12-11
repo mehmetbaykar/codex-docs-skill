@@ -65,7 +65,7 @@ starterPrompt:
     - If validation fails, fix it before continuing.
 
     - Start by mapping the migration surface and proposing the checkpoint plan.
-  suggestedModel: gpt-6.2-astra
+  suggestedModel: gpt-6.3-astra
   suggestedEffort: medium
 relatedLinks:
   - label: Modernizing your Codebase with Codex

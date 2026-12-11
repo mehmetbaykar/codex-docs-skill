@@ -72,7 +72,7 @@ starterPrompt:
 
     Do not claim generalization gains from smoke tests or single-chain overfit
     diagnostics. Prefer matched comparisons and preserve the evidence boundary.
-  suggestedModel: gpt-6.2-astra
+  suggestedModel: gpt-6.3-astra
   suggestedEffort: high
 relatedLinks:
   - label: Follow a goal

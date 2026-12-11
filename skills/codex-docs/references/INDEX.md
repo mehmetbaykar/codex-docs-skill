@@ -128,6 +128,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Grok Build
 - `whats-new` - [What's new](https://learn.chatgpt.com/docs/whats-new)
 - `whats-new__devday-2026` - [DevDay 2026](https://learn.chatgpt.com/docs/whats-new/devday-2026)
 - `whats-new__gpt-62-astra-sol` - [GPT-6.2](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
+- `whats-new__gpt-63-astra` - [GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
 - `whats-new__november-2-6-2026` - [November 2–6, 2026](https://learn.chatgpt.com/docs/whats-new/november-2-6-2026)
 - `whats-new__october-26-30-2026` - [October 26–30, 2026](https://learn.chatgpt.com/docs/whats-new/october-26-30-2026)
 - `whats-new__october-5-9-2026` - [October 5–9, 2026](https://learn.chatgpt.com/docs/whats-new/october-5-9-2026)
