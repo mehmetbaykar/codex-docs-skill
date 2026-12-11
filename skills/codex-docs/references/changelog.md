@@ -26,11 +26,35 @@ path: /docs/changelog
 
 0.177.0
 
+## Codex app (2026-12-10)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-12-10-app
+
+Codex app
+
+## ChatGPT for iOS (2026-12-10)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile
+
+ChatGPT for iOS
+
 ## Codex CLI Release: 0.175.0 (2026-12-09)
 
 - Source: https://developers.openai.com/codex/changelog/#github-release-474571381
 
 0.175.0
+
+## Codex app (2026-12-08)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-12-08-app
+
+Codex app
+
+## Codex app (2026-12-04)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-12-04-app
+
+Codex app
 
 ## Codex CLI Release: 0.174.0 (2026-12-04)
 
@@ -49,6 +73,24 @@ Retiring GPT-5.6 Sol and Terra in Codex
 - Source: https://developers.openai.com/codex/changelog/#github-release-465721177
 
 0.173.0
+
+## Codex app (2026-12-01)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-12-01-app
+
+Codex app
+
+## ChatGPT for iOS (2026-12-01)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-12-01-mobile
+
+ChatGPT for iOS
+
+## ChatGPT for iOS (2026-11-25)
+
+- Source: https://developers.openai.com/codex/changelog/#codex-2026-11-25-mobile
+
+ChatGPT for iOS
 
 ## Codex CLI Release: 0.172.0 (2026-11-24)
 
