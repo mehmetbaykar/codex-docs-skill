@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "713114f22f1c42a922cd8667d58d1eb4396d94192739484768dc51323ca8af1b",
-      "last_updated": "2026-12-11T06:38:33+00:00",
+      "hash": "e2b9decd637f0d7e12a21ff572960caaf387201b7247558ae4b726caf0c6c3b4",
+      "last_updated": "2026-12-11T12:32:59+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -681,8 +681,8 @@
       "title": "Config basics"
     },
     "config-file__config-reference.md": {
-      "hash": "91f922c44bf24b3d61f41b2551180b519bbe5a0b4168635540fa13b6bd6687b8",
-      "last_updated": "2026-12-09T21:23:36+00:00",
+      "hash": "489e60b81a8b28d24a81fb43bc8f71613c49bb49de2b3f724ac0bbd4757a5ebd",
+      "last_updated": "2026-12-11T12:33:03+00:00",
       "original_url": "https://learn.chatgpt.com/docs/config-file/config-reference",
       "path": "/docs/config-file/config-reference",
       "section": "docs",
@@ -2323,7 +2323,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-11T06:39:46+00:00",
+  "last_updated": "2026-12-11T12:34:18+00:00",
   "skipped": [
     {
       "path": "/docs",
