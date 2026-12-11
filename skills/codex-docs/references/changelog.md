@@ -8,6 +8,18 @@ path: /docs/changelog
 
 > Rendered from the changelog RSS feed: https://learn.chatgpt.com/docs/changelog/rss.xml
 
+## Codex CLI Release: 0.177.1 (2026-12-11)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-477730322
+
+0.177.1
+
+## Codex CLI Release: 0.176.1 (2026-12-11)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-477686533
+
+0.176.1
+
 ## Codex CLI Release: 0.177.0 (2026-12-11)
 
 - Source: https://developers.openai.com/codex/changelog/#github-release-477503919
