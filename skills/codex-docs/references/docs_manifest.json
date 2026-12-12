@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "c1450dc1973fd365a2ff2f9304570c7a23efaad85359f4e12247d72420d54ad4",
-      "last_updated": "2026-12-11T21:23:07+00:00",
+      "hash": "d4ae5b1da7d1587b2e54506ca4292ad439b54da3dd6769b989aaf4350d4b5e76",
+      "last_updated": "2026-12-12T00:47:42+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1061,8 +1061,8 @@
       "title": "ChatGPT desktop app for Linux"
     },
     "long-running-work.md": {
-      "hash": "cf013fe44648f7d98edd4f8d7eea26418572ae2156bcc2221284eb0a1f79d715",
-      "last_updated": "2026-12-11T21:23:23+00:00",
+      "hash": "ed04260ace5bd995884a6e7945bc27a38a8c3f1d31e4bc8d66a7bcd64de692b2",
+      "last_updated": "2026-12-12T00:47:54+00:00",
       "original_url": "https://learn.chatgpt.com/docs/long-running-work",
       "path": "/docs/long-running-work",
       "section": "docs",
@@ -2333,7 +2333,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-11T21:24:16+00:00",
+  "last_updated": "2026-12-12T00:48:42+00:00",
   "skipped": [
     {
       "path": "/docs",

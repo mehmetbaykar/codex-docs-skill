@@ -14,10 +14,10 @@ path: /docs/long-running-work
 
 ### Get started
 
-Persistent mode has a dedicated control beside the reasoning slider. Reasoning effort is fixed while it’s enabled.
+Persistent mode is off by default. In the ChatGPT desktop app, go to **Settings > General** and turn on **Persistent mode**. This adds the infinity button (∞) to the model picker.
 
-1. In the ChatGPT desktop app, open the model picker below the prompt and select **GPT-6.3 Astra**.
-2. Select the infinity button (∞) next to the reasoning slider. The picker shows **Persistent**.
+1. Return to your chat, open the model picker below the prompt, and select **GPT-6.3 Astra**.
+2. Select the infinity button next to the reasoning slider. The picker shows **Persistent**. Reasoning effort is fixed while Persistent mode is active.
 3. Describe what you want Codex to accomplish and then send your prompt.
 
 > Illustration: Select the infinity button beside the reasoning slider to turn on Persistent mode for GPT-6.3 Astra.
