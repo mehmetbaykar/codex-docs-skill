@@ -7,8 +7,8 @@ path: /docs/features/voice
 # ChatGPT Voice
 
 Powered by GPT-Live, ChatGPT Voice lets you talk through ideas and coordinate
-tasks in Chat, Work, and Codex in the ChatGPT desktop app. Start work, check
-progress, or change direction without switching back to typing.
+tasks in ChatGPT and Codex on desktop. Start work, check progress, or change
+direction without switching back to typing.
 
 ChatGPT Voice is available in the ChatGPT desktop app with ChatGPT Plus,
 Pro, Business, Edu, and Enterprise plans. Enterprise and Edu availability
@@ -67,7 +67,7 @@ then, “Take me back to the previous task.” The destination task must support
 voice and be available on a connected host.
 
 ChatGPT Voice follows the same [permissions](https://learn.chatgpt.com/docs/permission-modes) as
-the tasks it directs in Chat, Work, and Codex in the ChatGPT desktop app.
+the tasks it directs in ChatGPT and Codex on desktop.
 
 ## Show ChatGPT what you see
 

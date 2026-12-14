@@ -402,17 +402,17 @@
     "fetch_tool_version": "3.0",
     "pages_excluded": 79,
     "pages_failed": 0,
-    "pages_fetched_successfully": 189,
+    "pages_fetched_successfully": 192,
     "pages_skipped": 4,
     "pages_stale": 0,
     "raw_fallback_pages": 0,
     "stale_pages": [],
-    "total_pages_discovered": 272
+    "total_pages_discovered": 275
   },
   "files": {
     "administration.md": {
-      "hash": "485dec5cab3ca5e541014b5f18464a849875e6643f7969ff2ea8ee0f4a85ec41",
-      "last_updated": "2026-12-08T09:23:58+00:00",
+      "hash": "95f5bf3de1450d2e9d1cfb57ef73d67f791eb79cf0625c2cd5e72151ce876a0c",
+      "last_updated": "2026-12-14T18:27:49+00:00",
       "original_url": "https://learn.chatgpt.com/docs/administration",
       "path": "/docs/administration",
       "section": "docs",
@@ -421,8 +421,8 @@
       "title": "Administration"
     },
     "agent-approvals-security.md": {
-      "hash": "fccfd6a21d403371bf0bbbe0023e7c637b1448dcc5aa3015752d9d5812f13d1d",
-      "last_updated": "2026-11-17T18:24:41+00:00",
+      "hash": "a85de0c4e7b9069c0f2074ca0b5bcf58bab2354c666943eb287464117006819c",
+      "last_updated": "2026-12-14T18:27:49+00:00",
       "original_url": "https://learn.chatgpt.com/docs/agent-approvals-security",
       "path": "/docs/agent-approvals-security",
       "section": "docs",
@@ -451,8 +451,8 @@
       "title": "Rules"
     },
     "agent-configuration__speed.md": {
-      "hash": "d5995ae32c3165e4c169c2ac74befcfacb28d2953ea117de7dc6df4640df7d7b",
-      "last_updated": "2026-12-11T21:23:04+00:00",
+      "hash": "edd7886bf4924e2b51504de7b265cf075744ff9bfded84752da9c5d7b94eb16c",
+      "last_updated": "2026-12-14T18:27:50+00:00",
       "original_url": "https://learn.chatgpt.com/docs/agent-configuration/speed",
       "path": "/docs/agent-configuration/speed",
       "section": "docs",
@@ -461,8 +461,8 @@
       "title": "Fast and Ultrafast modes"
     },
     "agent-configuration__subagents.md": {
-      "hash": "82bdc52bf69f678249d7a0b49bb856d6953407e9517ebd2ff7010f466763c998",
-      "last_updated": "2026-12-11T21:23:04+00:00",
+      "hash": "0444606a7decda38054559178b9041a3f68a613d7e4ddab333a75202d94515c6",
+      "last_updated": "2026-12-14T18:27:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
       "path": "/docs/agent-configuration/subagents",
       "section": "docs",
@@ -471,18 +471,18 @@
       "title": "Subagents"
     },
     "amazon-bedrock.md": {
-      "hash": "5912c137544637712b2b3b9e413ab22626a42e09dea67db07223a838d46b9efa",
-      "last_updated": "2026-11-13T00:41:24+00:00",
+      "hash": "bd758acbc2b34182fed39b86d52044727e3fc6e7feda8c9e6f5f6a67ad586a62",
+      "last_updated": "2026-12-14T18:27:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/amazon-bedrock",
       "path": "/docs/amazon-bedrock",
       "section": "docs",
       "source_url": "https://learn.chatgpt.com/docs/amazon-bedrock.md",
       "status": "live",
-      "title": "Use ChatGPT Work and Codex with Amazon Bedrock"
+      "title": "Use ChatGPT and Codex with Amazon Bedrock"
     },
     "annotations-extensibility.md": {
-      "hash": "27121032a1acb0037b864134aa810aabde8aa108fcecc9d0ab991c267eb041d1",
-      "last_updated": "2026-11-13T00:41:24+00:00",
+      "hash": "7a0d6e467f2b46f373a6b9f0bd76e84700c2c2416fd106b282d6f56c6e4b520b",
+      "last_updated": "2026-12-14T18:27:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/annotations-extensibility",
       "path": "/docs/annotations-extensibility",
       "section": "docs",
@@ -501,8 +501,8 @@
       "title": "Codex App Server"
     },
     "app.md": {
-      "hash": "e5e6c971ed09364c61095f8c87962ee72495459b74079b63ea00d57367f48e44",
-      "last_updated": "2026-11-03T18:07:29+00:00",
+      "hash": "ec3b7174ab4bd8af49193ab60cbe22a1b69b18471325d85c74b9f0d775c9197b",
+      "last_updated": "2026-12-14T18:27:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/app",
       "path": "/docs/app",
       "section": "docs",
@@ -521,8 +521,8 @@
       "title": "Authentication"
     },
     "automations.md": {
-      "hash": "fd044559cfa439e31fb92324e3db9a8d68b11016eff7db89dc3243bcafd73b79",
-      "last_updated": "2026-12-11T21:23:06+00:00",
+      "hash": "e7d36dd2ce97c07fdb092172c0d2e29864367bae2b664223b8d00b431f9a603d",
+      "last_updated": "2026-12-14T18:27:52+00:00",
       "original_url": "https://learn.chatgpt.com/docs/automations",
       "path": "/docs/automations",
       "section": "docs",
@@ -531,8 +531,8 @@
       "title": "Scheduled tasks"
     },
     "browser.md": {
-      "hash": "dff90f1a88874d719e4b32ecb8e2014634abc586f77d650c667361020dc20ffc",
-      "last_updated": "2026-12-11T21:23:06+00:00",
+      "hash": "0f71d8d907e65994eee9a2af8754ecff1f6d5eb41cb2d6f7fcacaa85c20b4d75",
+      "last_updated": "2026-12-14T18:27:53+00:00",
       "original_url": "https://learn.chatgpt.com/docs/browser",
       "path": "/docs/browser",
       "section": "docs",
@@ -541,8 +541,8 @@
       "title": "Browser"
     },
     "build-plugins.md": {
-      "hash": "8e32b1082437a70b9a21e36e44a648bdba90c779c8d4ae0d8ed084f94b48445f",
-      "last_updated": "2026-12-04T01:10:18+00:00",
+      "hash": "dd5fdc8dda3e448cda24ed386097bacf81ea997d7eec8d098ac9b6689f8fdff4",
+      "last_updated": "2026-12-14T18:27:53+00:00",
       "original_url": "https://learn.chatgpt.com/docs/build-plugins",
       "path": "/docs/build-plugins",
       "section": "docs",
@@ -551,8 +551,8 @@
       "title": "Build plugins"
     },
     "build-skills.md": {
-      "hash": "5a6efc330ac3a3b7bf769192f4b296197c15957f245f494c4c27d803b6fc2b01",
-      "last_updated": "2026-11-03T18:07:31+00:00",
+      "hash": "a7a1e4074aeb122c753060e847ec2d492133ae65b26a6f6bd69fecaf7d564603",
+      "last_updated": "2026-12-14T18:27:53+00:00",
       "original_url": "https://learn.chatgpt.com/docs/build-skills",
       "path": "/docs/build-skills",
       "section": "docs",
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "b37d972270081668710b465c8041980a1a56d85252c630faa2af443d15beeda5",
-      "last_updated": "2026-12-14T12:34:28+00:00",
+      "hash": "636a43457e320daccbbfe443f31fb0fb9f6dcc4e3852454f2d44271e9807a7d0",
+      "last_updated": "2026-12-14T18:27:53+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -571,8 +571,8 @@
       "title": "Codex Changelog"
     },
     "chrome-extension.md": {
-      "hash": "e3e8c149c0c5d976b5bddfb543ca58a9158257763744685a6dd7351768a654eb",
-      "last_updated": "2026-11-03T18:07:32+00:00",
+      "hash": "b8252ec725bfb6d15e2aa32ae9fd7b762f64a28df187732a2b2c0dadbe405e08",
+      "last_updated": "2026-12-14T18:27:54+00:00",
       "original_url": "https://learn.chatgpt.com/docs/chrome-extension",
       "path": "/docs/chrome-extension",
       "section": "docs",
@@ -611,8 +611,8 @@
       "title": "Codex Cloud (Legacy): internet access"
     },
     "code-review.md": {
-      "hash": "c43e1379dbd297c75ce60dd5b2603c2cd1801a09a3440e4b034952d5b4a1b51b",
-      "last_updated": "2026-12-07T21:21:58+00:00",
+      "hash": "3aba4d4496d9510e20ac27f07505f1fbb349ea9436a4e581d505998a27315db0",
+      "last_updated": "2026-12-14T18:27:55+00:00",
       "original_url": "https://learn.chatgpt.com/docs/code-review",
       "path": "/docs/code-review",
       "section": "docs",
@@ -651,8 +651,8 @@
       "title": "Codex IDE extension"
     },
     "computer-use.md": {
-      "hash": "ba52bfdf2c44a51939bf61dd631ba89c2c90d47c2cfad6a99bbb57d7ef8c9e1b",
-      "last_updated": "2026-12-11T21:23:09+00:00",
+      "hash": "4ca314c239322b8a6a44fcff22aa7edb35f15220fa3a7cbbc48e18022c8e6c2a",
+      "last_updated": "2026-12-14T18:27:56+00:00",
       "original_url": "https://learn.chatgpt.com/docs/computer-use",
       "path": "/docs/computer-use",
       "section": "docs",
@@ -661,8 +661,8 @@
       "title": "Computer Use"
     },
     "config-file__config-advanced.md": {
-      "hash": "cbe6f42df32cf51a774a4b750d254df6118266c548a27d474e05f05a24f15de4",
-      "last_updated": "2026-12-09T21:23:35+00:00",
+      "hash": "d52c46761e5bbf3b5dfb11a93534157437bdf428f8523e9e822933987421ad7d",
+      "last_updated": "2026-12-14T18:27:56+00:00",
       "original_url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
       "path": "/docs/config-file/config-advanced",
       "section": "docs",
@@ -681,8 +681,8 @@
       "title": "Config basics"
     },
     "config-file__config-reference.md": {
-      "hash": "497a99b03fd10d4804ad8ffa8ca9724046b2a4ae0cafa641d98c07bc8b07fcf6",
-      "last_updated": "2026-12-11T21:23:11+00:00",
+      "hash": "70e0f5bfd77711dc318ad2be104cb67c321100ff5ff954b12c0e1f2bb8200325",
+      "last_updated": "2026-12-14T18:27:57+00:00",
       "original_url": "https://learn.chatgpt.com/docs/config-file/config-reference",
       "path": "/docs/config-file/config-reference",
       "section": "docs",
@@ -741,8 +741,8 @@
       "title": "Computer History"
     },
     "customization__memories.md": {
-      "hash": "d2c845137c19396f56ecf62f947c951cd13031727cdb51432a6c7e6f112e5fe9",
-      "last_updated": "2026-11-03T18:07:39+00:00",
+      "hash": "6aa98843fde6170c52d2834ec28283c652f8b7c97a4e885611bf56d340a03719",
+      "last_updated": "2026-12-14T18:27:58+00:00",
       "original_url": "https://learn.chatgpt.com/docs/customization/memories",
       "path": "/docs/customization/memories",
       "section": "docs",
@@ -791,8 +791,8 @@
       "title": "Developer commands"
     },
     "developer-settings.md": {
-      "hash": "58990eaa1805dec4e83039805fa529e0a80f1d0335c5094357278b94e103d32e",
-      "last_updated": "2026-11-17T18:24:52+00:00",
+      "hash": "3e557ffc59753592387391398df68d776d79140946cc7fd3b92f8db455765a60",
+      "last_updated": "2026-12-14T18:28:00+00:00",
       "original_url": "https://learn.chatgpt.com/docs/developer-settings",
       "path": "/docs/developer-settings",
       "section": "docs",
@@ -881,8 +881,8 @@
       "title": "Run Codex with an NFS home directory"
     },
     "extend__mcp.md": {
-      "hash": "baf7c695dccb09433526b2fab90e199c5078200d027034cc2c2bd5adf9c77468",
-      "last_updated": "2026-12-04T01:10:29+00:00",
+      "hash": "52ba5a2d83ecda350933780a8bccd08ca38bbce37c6113b83b080d893e815858",
+      "last_updated": "2026-12-14T18:28:02+00:00",
       "original_url": "https://learn.chatgpt.com/docs/extend/mcp",
       "path": "/docs/extend/mcp",
       "section": "docs",
@@ -891,8 +891,8 @@
       "title": "Model Context Protocol"
     },
     "extend__record-and-replay.md": {
-      "hash": "2190560e4952c14eb6f9b23e8d5b65b5c123eeb27861a212e05969f867bbd6f1",
-      "last_updated": "2026-11-03T18:07:45+00:00",
+      "hash": "f8e1ebc6a4dae818e6aca70d0c001e3b42831a557c3c915c7e278c4e9b78989d",
+      "last_updated": "2026-12-14T18:28:02+00:00",
       "original_url": "https://learn.chatgpt.com/docs/extend/record-and-replay",
       "path": "/docs/extend/record-and-replay",
       "section": "docs",
@@ -911,8 +911,8 @@
       "title": "Feature Maturity"
     },
     "features.md": {
-      "hash": "9b87c1fe1f97000cc3adf34ef96ab0ab6f4cb24161b4ebcda8bb1e7fec49bd0f",
-      "last_updated": "2026-11-23T21:22:33+00:00",
+      "hash": "c271a964f82c875831d75cc1b9e207116518f9d520233bbcaef349ee3129b04b",
+      "last_updated": "2026-12-14T18:28:03+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features",
       "path": "/docs/features",
       "section": "docs",
@@ -941,14 +941,24 @@
       "title": "Composer Predictions"
     },
     "features__voice.md": {
-      "hash": "4607aa25291adf7cbab6edae5ea26cf17710ede6d5eefeba6329c6e9bc27a8d4",
-      "last_updated": "2026-11-03T18:07:47+00:00",
+      "hash": "732ac1d1cc19b3a94c579314b9c3a408052a175e89425b19c6334b4512688721",
+      "last_updated": "2026-12-14T18:28:04+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features/voice",
       "path": "/docs/features/voice",
       "section": "docs",
       "source_url": "https://learn.chatgpt.com/docs/features/voice.md",
       "status": "live",
       "title": "ChatGPT Voice"
+    },
+    "get-started-with-chatgpt.md": {
+      "hash": "c7ab12cb44b0544c139583c824d9e9fc9ba327801e4abc157272259b3c8240ec",
+      "last_updated": "2026-12-14T18:28:04+00:00",
+      "original_url": "https://learn.chatgpt.com/docs/get-started-with-chatgpt",
+      "path": "/docs/get-started-with-chatgpt",
+      "section": "docs",
+      "source_url": "https://learn.chatgpt.com/docs/get-started-with-chatgpt.md",
+      "status": "live",
+      "title": "Get started with ChatGPT"
     },
     "github-action.md": {
       "hash": "1b58e74ba52e3d5dab57a6527fca2c54574d8a608137559ff0dec4b53be646b8",
@@ -961,8 +971,8 @@
       "title": "Codex GitHub Action"
     },
     "glossary.md": {
-      "hash": "2db2661f098fc56d17518636b15deb2e99bcc84ebfbc8b7d785a9f1b38a3dc6e",
-      "last_updated": "2026-11-03T18:07:47+00:00",
+      "hash": "fadaf15de0d8a6f19084d3cf76d2bdb21e149ffca730518b0f1ab29deaa66fc2",
+      "last_updated": "2026-12-14T18:28:04+00:00",
       "original_url": "https://learn.chatgpt.com/docs/glossary",
       "path": "/docs/glossary",
       "section": "docs",
@@ -1031,8 +1041,8 @@
       "title": "Image inputs"
     },
     "import.md": {
-      "hash": "e65516be030c651db39a062ce73cda2f889a6cefae5969bb9e1b5ba49c5c3c5d",
-      "last_updated": "2026-11-03T18:07:48+00:00",
+      "hash": "469367b6b8741920b91b88dd1e42a49a4cbbdba2798b4722d3d55ec4191deebe",
+      "last_updated": "2026-12-14T18:28:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/import",
       "path": "/docs/import",
       "section": "docs",
@@ -1061,8 +1071,8 @@
       "title": "ChatGPT desktop app for Linux"
     },
     "long-running-work.md": {
-      "hash": "ed04260ace5bd995884a6e7945bc27a38a8c3f1d31e4bc8d66a7bcd64de692b2",
-      "last_updated": "2026-12-12T00:47:54+00:00",
+      "hash": "ef5c4c6bb6d82410acd3d0ea26849e09ce0d353740a76e37cf70c59f08d4a7d9",
+      "last_updated": "2026-12-14T18:28:06+00:00",
       "original_url": "https://learn.chatgpt.com/docs/long-running-work",
       "path": "/docs/long-running-work",
       "section": "docs",
@@ -1081,8 +1091,8 @@
       "title": "Codex MCP server removal"
     },
     "migrate-custom-gpts.md": {
-      "hash": "0e387ad41286770b7daa2bba5c794b1228a3ded727040352c15b71befd566a43",
-      "last_updated": "2026-12-04T15:22:16+00:00",
+      "hash": "fac278b7a689d72000a6399dd5ed7a6f9a17d063416038f94c0e245b3ab54da4",
+      "last_updated": "2026-12-14T18:28:06+00:00",
       "original_url": "https://learn.chatgpt.com/docs/migrate-custom-gpts",
       "path": "/docs/migrate-custom-gpts",
       "section": "docs",
@@ -1091,8 +1101,8 @@
       "title": "Moving your custom GPT workflows to plugins"
     },
     "mobile.md": {
-      "hash": "0c97736309680cfd3a0b5ffab2bc17bfc04b0716bb1cacac6de343ce28f15fd7",
-      "last_updated": "2026-11-03T18:07:51+00:00",
+      "hash": "eebaf4c1a7f39664c644bc1f48d75b6c78f4e46715d7220a5b6953e5853ae78c",
+      "last_updated": "2026-12-14T18:28:07+00:00",
       "original_url": "https://learn.chatgpt.com/docs/mobile",
       "path": "/docs/mobile",
       "section": "docs",
@@ -1101,8 +1111,8 @@
       "title": "Codex on mobile"
     },
     "model-selection.md": {
-      "hash": "2f89ca50ba334bb33502b2442b89678500ac65afc41622e9e026961cb146f7ac",
-      "last_updated": "2026-12-11T21:23:24+00:00",
+      "hash": "bad213d13ebd0286f629ca9839e418839bc6e75ad8ccd6b9fffef8f13e2d5d2b",
+      "last_updated": "2026-12-14T18:28:07+00:00",
       "original_url": "https://learn.chatgpt.com/docs/model-selection",
       "path": "/docs/model-selection",
       "section": "docs",
@@ -1111,8 +1121,8 @@
       "title": "Model selection"
     },
     "models.md": {
-      "hash": "7725c2b3fd896032c68769b1d0bcf120760544426773d29e29e3263c4c6c99d3",
-      "last_updated": "2026-12-11T21:23:24+00:00",
+      "hash": "6567ade063da7379b54d0ae9eb5ba10696c0b68c3173fb81da6be773ae723534",
+      "last_updated": "2026-12-14T18:28:07+00:00",
       "original_url": "https://learn.chatgpt.com/docs/models",
       "path": "/docs/models",
       "section": "docs",
@@ -1171,8 +1181,8 @@
       "title": "Permissions"
     },
     "plugins.md": {
-      "hash": "b96819266a30a661a644191eaaae9f26d1d651b8e210b97fea740320451f6c7e",
-      "last_updated": "2026-12-07T21:22:14+00:00",
+      "hash": "b63a223f778832f046c01d307cffecfc65071d21f989d607445b0e41c74e3207",
+      "last_updated": "2026-12-14T18:28:09+00:00",
       "original_url": "https://learn.chatgpt.com/docs/plugins",
       "path": "/docs/plugins",
       "section": "docs",
@@ -1181,8 +1191,8 @@
       "title": "Plugins"
     },
     "pricing.md": {
-      "hash": "aa0ebd511747277e739b5b405bfbd46613a0f29aac2e546d6c2cb430b251d629",
-      "last_updated": "2026-12-11T21:23:26+00:00",
+      "hash": "c4498e2d3fb4c1b67647a7269dcc929197bebb6fa00681e32c5d9f666f56ebaf",
+      "last_updated": "2026-12-14T18:28:09+00:00",
       "original_url": "https://learn.chatgpt.com/docs/pricing",
       "path": "/docs/pricing",
       "section": "docs",
@@ -1191,8 +1201,8 @@
       "title": "Pricing"
     },
     "projects.md": {
-      "hash": "c527d3786db66bc203d2f68644e087ae67c98c498ae662f536fb33c555faab84",
-      "last_updated": "2026-11-16T18:25:35+00:00",
+      "hash": "f64b88469bf5adb4a1eeedc4cc3966c6799e393a87625d5ba69aa2b52d5dad19",
+      "last_updated": "2026-12-14T18:28:09+00:00",
       "original_url": "https://learn.chatgpt.com/docs/projects",
       "path": "/docs/projects",
       "section": "docs",
@@ -1201,8 +1211,8 @@
       "title": "Projects and chats"
     },
     "prompting.md": {
-      "hash": "979eec5b8a62ee1e904cbda0ba3d2a0d83ec53de346da4d7d6f3d27e7fefc013",
-      "last_updated": "2026-12-11T21:23:26+00:00",
+      "hash": "5964396441d8c84c5ab003f716d1b6e7962e7272764fc5123413438edda2314e",
+      "last_updated": "2026-12-14T18:28:09+00:00",
       "original_url": "https://learn.chatgpt.com/docs/prompting",
       "path": "/docs/prompting",
       "section": "docs",
@@ -1211,8 +1221,8 @@
       "title": "Prompting"
     },
     "quickstart.md": {
-      "hash": "2e4b12a455932b8af2345ca3ee93ffe21bbfb529362720708c8d47569083785a",
-      "last_updated": "2026-11-10T18:23:15+00:00",
+      "hash": "6be1a4a63179711dc2e121c168d40c43b2c110da68572500094b5847b718cee5",
+      "last_updated": "2026-12-14T18:28:10+00:00",
       "original_url": "https://learn.chatgpt.com/docs/quickstart",
       "path": "/docs/quickstart",
       "section": "docs",
@@ -1221,8 +1231,8 @@
       "title": "Quickstart"
     },
     "reference__commands.md": {
-      "hash": "5a1ccf087ed4a49779bd73f30b1746a52ac1a371659c51514e93666054412937",
-      "last_updated": "2026-11-03T18:07:56+00:00",
+      "hash": "4a91123aa9fcf386fe0814bcc50fca031ae2bb2fa159eac7bfcb786724976b65",
+      "last_updated": "2026-12-14T18:28:10+00:00",
       "original_url": "https://learn.chatgpt.com/docs/reference/commands",
       "path": "/docs/reference/commands",
       "section": "docs",
@@ -1241,8 +1251,8 @@
       "title": "Settings"
     },
     "reference__troubleshooting.md": {
-      "hash": "a28743406929ce377724af871291fbbae357fd2d61a98e90becd8f5ece468d60",
-      "last_updated": "2026-11-06T18:25:06+00:00",
+      "hash": "48914ff76acf907d9b5a270583ce239f09f6d5456e38581817401b8e421ba83e",
+      "last_updated": "2026-12-14T18:28:10+00:00",
       "original_url": "https://learn.chatgpt.com/docs/reference/troubleshooting",
       "path": "/docs/reference/troubleshooting",
       "section": "docs",
@@ -1251,8 +1261,8 @@
       "title": "Troubleshooting"
     },
     "remote-connections.md": {
-      "hash": "b7e835c9166681ffb0dc657a09287a62bb3996a364560acaeba5c98e63d70926",
-      "last_updated": "2026-12-09T18:27:16+00:00",
+      "hash": "1a22ce72069669b9dca070067c94a1108791fc224ebdb3337d9186e4a904f297",
+      "last_updated": "2026-12-14T18:28:11+00:00",
       "original_url": "https://learn.chatgpt.com/docs/remote-connections",
       "path": "/docs/remote-connections",
       "section": "docs",
@@ -1261,8 +1271,8 @@
       "title": "Remote connections"
     },
     "sandboxing.md": {
-      "hash": "c2284338f86ee5e0dd667d2b9cbe8dfd39b9b8b338ad532cf402adbb23ee024a",
-      "last_updated": "2026-11-03T18:07:57+00:00",
+      "hash": "cb19c311748bc0e743db5bfb850f7c6217e2d55dc95ec860e2420578e7f9b845",
+      "last_updated": "2026-12-14T18:28:11+00:00",
       "original_url": "https://learn.chatgpt.com/docs/sandboxing",
       "path": "/docs/sandboxing",
       "section": "docs",
@@ -1561,8 +1571,8 @@
       "title": "Improve the repository threat model"
     },
     "sign-in-with-chatgpt.md": {
-      "hash": "01b4d22c4ce5b2849edf4baa16dfd121f0a9014b8c21d759003a0975b787743f",
-      "last_updated": "2026-11-10T18:23:23+00:00",
+      "hash": "68b84cf914c5ce0b617eb62871f6fff134a97d16c02f564256627f5a4dde6b82",
+      "last_updated": "2026-12-14T18:28:22+00:00",
       "original_url": "https://learn.chatgpt.com/docs/sign-in-with-chatgpt",
       "path": "/docs/sign-in-with-chatgpt",
       "section": "docs",
@@ -1571,8 +1581,8 @@
       "title": "Sign in with ChatGPT"
     },
     "skills-and-plugins.md": {
-      "hash": "a225a983d82efabe9e1f39891822872e5730d1d7d27aadb6ba5eb68a20875510",
-      "last_updated": "2026-11-09T03:25:58+00:00",
+      "hash": "0746355a2c2eb468391edb4a72a4b91c7db2a1ed3fbb5ba5f9b830510337957a",
+      "last_updated": "2026-12-14T18:28:23+00:00",
       "original_url": "https://learn.chatgpt.com/docs/skills-and-plugins",
       "path": "/docs/skills-and-plugins",
       "section": "docs",
@@ -1761,8 +1771,8 @@
       "title": "Security"
     },
     "use-cases__collections__web-development.md": {
-      "hash": "749c2614e4237a7fde09e1fbf15edc0dd7b1e32422e9be5c64e55aa646e72b8f",
-      "last_updated": "2026-11-16T00:47:34+00:00",
+      "hash": "636f3e863646546f85346efa59216134e625765a000766fa47cdc299c44f867b",
+      "last_updated": "2026-12-14T18:28:42+00:00",
       "original_url": "https://learn.chatgpt.com/use-cases/collections/web-development",
       "path": "/use-cases/collections/web-development",
       "section": "use-cases",
@@ -2160,9 +2170,19 @@
       "status": "live",
       "title": "Turn user stories into UI mocks"
     },
+    "use-chatgpt-for-work.md": {
+      "hash": "0d4ad93156f9999abcaf566dfebae549374ddf5a55db3ded2d0e8d13e0a16f73",
+      "last_updated": "2026-12-14T18:28:25+00:00",
+      "original_url": "https://learn.chatgpt.com/docs/use-chatgpt-for-work",
+      "path": "/docs/use-chatgpt-for-work",
+      "section": "docs",
+      "source_url": "https://learn.chatgpt.com/docs/use-chatgpt-for-work.md",
+      "status": "live",
+      "title": "Use ChatGPT for work"
+    },
     "web-search.md": {
-      "hash": "17b5c963506741187c633d0bd3e3e2bf9a967cc6273ee8562baac1e5e6f883e0",
-      "last_updated": "2026-11-03T18:08:10+00:00",
+      "hash": "bab41cfd9554d3eddf8b3dc826ce52fd26ee31a2bf2935526521dc0f3acacbdb",
+      "last_updated": "2026-12-14T18:28:25+00:00",
       "original_url": "https://learn.chatgpt.com/docs/web-search",
       "path": "/docs/web-search",
       "section": "docs",
@@ -2171,8 +2191,8 @@
       "title": "Web search"
     },
     "webmcp.md": {
-      "hash": "7e6508a08126ed7d0474bb09124c057d32a6990591d9acdda68bef1879cfc5b1",
-      "last_updated": "2026-11-03T18:08:11+00:00",
+      "hash": "c02e929656333480db2d47979fccd103e1b323500ce8ea5e7110c4a904bb7396",
+      "last_updated": "2026-12-14T18:28:25+00:00",
       "original_url": "https://learn.chatgpt.com/docs/webmcp",
       "path": "/docs/webmcp",
       "section": "docs",
@@ -2181,8 +2201,8 @@
       "title": "Site tools"
     },
     "whats-new.md": {
-      "hash": "dd0b87f82140a3f2ebedcb8ae596761ddfa526323bec2f0a6e01d2c97547590f",
-      "last_updated": "2026-12-11T21:23:37+00:00",
+      "hash": "31df16ca4fd59e9eb6a97f874e0a96239a1b3a5ba76bb617a74f5c540b7c0b45",
+      "last_updated": "2026-12-14T18:28:26+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new",
       "path": "/docs/whats-new",
       "section": "docs",
@@ -2190,9 +2210,19 @@
       "status": "live",
       "title": "What's new"
     },
+    "whats-new__chat-and-work.md": {
+      "hash": "47bc16fc1154516b50f4aff903a826b8713e30c6baf11cdeb823f6f11ac75cd7",
+      "last_updated": "2026-12-14T18:28:26+00:00",
+      "original_url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
+      "path": "/docs/whats-new/chat-and-work",
+      "section": "docs",
+      "source_url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work.md",
+      "status": "live",
+      "title": "Chat and Work are now in one place"
+    },
     "whats-new__devday-2026.md": {
-      "hash": "ebe1874cfe5ccdf8fda3586f19e5f89007e639b22172adfb0f287b54fcd4612d",
-      "last_updated": "2026-11-03T18:08:12+00:00",
+      "hash": "a4b32560608e0d0635a81d5850faf8ee1c194e4e2f20bd315d8df7f19c0ad699",
+      "last_updated": "2026-12-14T18:28:26+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new/devday-2026",
       "path": "/docs/whats-new/devday-2026",
       "section": "docs",
@@ -2201,8 +2231,8 @@
       "title": "DevDay 2026"
     },
     "whats-new__gpt-62-astra-sol.md": {
-      "hash": "8097efafc43bcc08e974b65ee25053fa02073451bd7ad65611e40921d56867d2",
-      "last_updated": "2026-11-17T18:25:15+00:00",
+      "hash": "e405bf42984a5bf1d8e4db935ff8e38f48794349c96122c57c8eac8cf5d754a3",
+      "last_updated": "2026-12-14T18:28:27+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
       "path": "/docs/whats-new/gpt-62-astra-sol",
       "section": "docs",
@@ -2251,8 +2281,8 @@
       "title": "October 5\u20139, 2026"
     },
     "whats-new__september-28-october-2-2026.md": {
-      "hash": "5c6a970fc58607dcfcb3b8bb82ba16e89a0ae817afa64546c0f32a2b27186557",
-      "last_updated": "2026-11-03T18:08:13+00:00",
+      "hash": "71eefabe7bc167f90b979ba033a0d46fe0f69dd3cb3704a8f69ce4c74213f774",
+      "last_updated": "2026-12-14T18:28:28+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
       "path": "/docs/whats-new/september-28-october-2-2026",
       "section": "docs",
@@ -2291,8 +2321,8 @@
       "title": "WSL"
     },
     "working-with-agents.md": {
-      "hash": "f5a007e6850b9439428ddfc402e8848aa591d05bc946de8fda7ec990a0240c9d",
-      "last_updated": "2026-11-04T21:22:34+00:00",
+      "hash": "265feda65a8a4faef957cbb1905401abcf1f15ebbc088c310411b180f53f85fa",
+      "last_updated": "2026-12-14T18:28:29+00:00",
       "original_url": "https://learn.chatgpt.com/docs/working-with-agents",
       "path": "/docs/working-with-agents",
       "section": "docs",
@@ -2333,7 +2363,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-14T12:35:44+00:00",
+  "last_updated": "2026-12-14T18:29:06+00:00",
   "skipped": [
     {
       "path": "/docs",

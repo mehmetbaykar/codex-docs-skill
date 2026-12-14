@@ -93,7 +93,7 @@ keys in user-level config instead. Config [profile files](https://learn.chatgpt.
 
 For sandbox and approval keys (`approval_policy`, `sandbox_mode`, and `sandbox_workspace_write.*`), pair this reference with [Sandbox and approvals](https://learn.chatgpt.com/docs/agent-approvals-security#sandbox-and-approvals), [Protected paths in writable roots](https://learn.chatgpt.com/docs/agent-approvals-security#protected-paths-in-writable-roots), and [Network access](https://learn.chatgpt.com/docs/agent-approvals-security#network-access). For beta permission profiles, see [Permissions](https://learn.chatgpt.com/docs/permissions).
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 Remove the setting or choose a supported policy. Project entries with
 `trust_level = "untrusted"` in user-level `~/.codex/config.toml` remain supported. See
 [Migrate from the retired `untrusted` approval policy](https://learn.chatgpt.com/docs/agent-approvals-security#migrate-from-the-retired-untrusted-approval-policy)
@@ -561,7 +561,7 @@ from either one wins.
 - features.in_app_updates: Set to `false` in `requirements.toml` to disable in-app updates. Updates remain enabled by default when this requirement is omitted. (Type: boolean)
 - features.in_app_browser: Set to `false` in `requirements.toml` to disable the built-in browser pane that users open and control directly. (Type: boolean)
 - features.browser_annotation_api: Set to `false` to block website-provided annotation customizations in the built-in browser. Users can still annotate pages themselves. Set to `true` to allow customizations when the app and account support them. (Type: boolean)
-- features.in_app_chat: Set to `false` to hide ChatGPT and ChatGPT Work conversation screens and related cloud automation UI in the ChatGPT desktop app. This setting does not block ChatGPT Voice or stop existing cloud tasks. Setting it to `true` does not bypass account, workspace-permission, or rollout checks. (Type: boolean)
+- features.in_app_chat: Set to `false` to hide ChatGPT conversation screens (including the separate Work screen where available) and related cloud automation UI in the ChatGPT desktop app. This setting does not block ChatGPT Voice or stop existing cloud tasks. Setting it to `true` does not bypass account, workspace-permission, or rollout checks. (Type: boolean)
 - features.in_app_dictation: Set to `false` to disable in-app dictation in the desktop app. Setting it to `true` does not bypass other availability checks. (Type: boolean)
 - features.in_app_voice: Set to `false` to disable real-time Codex voice in the desktop app. Use `features.in_app_dictation` to manage dictation separately. (Type: boolean)
 - features.pets: Set to `false` to disable pets in the desktop app, including pet creation. (Type: boolean)
