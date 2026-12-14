@@ -8,7 +8,11 @@ path: /docs/whats-new
 
 For every versioned update, bug fix, and minor improvement, see the [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) and [API changelog](https://developers.openai.com/api/docs/changelog).
 
-## [December 14, 2026](https://learn.chatgpt.com/docs/whats-new/chat-and-work)
+## December 14, 2026
+
+### Control your Mac by voice with Skydive
+
+[Skydive](https://learn.chatgpt.com/docs/features/skydive) can start clicking, typing, and scrolling while you’re still talking. Keep speaking to steer it as it works.
 
 ### [Chat and Work are now in one place](https://learn.chatgpt.com/docs/whats-new/chat-and-work)
 
