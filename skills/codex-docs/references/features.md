@@ -32,6 +32,7 @@ Tools ChatGPT can use to understand, create, and take action.
 
 - [Browser](https://learn.chatgpt.com/docs/browser): Let ChatGPT browse websites and take action while you stay in control.
 - [Computer use](https://learn.chatgpt.com/docs/computer-use): Let ChatGPT interact with apps through the visual interface.
+- [Skydive](https://learn.chatgpt.com/docs/features/skydive): Control your Mac by voice and steer ChatGPT as it works.
 - [ChatGPT Voice](https://learn.chatgpt.com/docs/features/voice): Talk to ChatGPT or Codex in the desktop app.
 - [Composer Predictions](https://learn.chatgpt.com/docs/features/composer-predictions): Get suggestions for your next message in Codex.
 - [Plugins](https://learn.chatgpt.com/docs/plugins): Install reusable workflows, connected tools, and shared context.

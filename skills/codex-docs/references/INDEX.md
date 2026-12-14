@@ -59,6 +59,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Grok Build
 - `features` - [Features](https://learn.chatgpt.com/docs/features)
 - `features__codex-micro` - [Codex Micro](https://learn.chatgpt.com/docs/features/codex-micro)
 - `features__composer-predictions` - [Composer Predictions](https://learn.chatgpt.com/docs/features/composer-predictions)
+- `features__skydive` - [Skydive](https://learn.chatgpt.com/docs/features/skydive)
 - `features__voice` - [ChatGPT Voice](https://learn.chatgpt.com/docs/features/voice)
 - `get-started-with-chatgpt` - [Get started with ChatGPT](https://learn.chatgpt.com/docs/get-started-with-chatgpt)
 - `github-action` - [Codex GitHub Action](https://learn.chatgpt.com/docs/github-action)

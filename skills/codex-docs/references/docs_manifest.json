@@ -402,12 +402,12 @@
     "fetch_tool_version": "3.0",
     "pages_excluded": 79,
     "pages_failed": 0,
-    "pages_fetched_successfully": 192,
+    "pages_fetched_successfully": 193,
     "pages_skipped": 4,
     "pages_stale": 0,
     "raw_fallback_pages": 0,
     "stale_pages": [],
-    "total_pages_discovered": 275
+    "total_pages_discovered": 276
   },
   "files": {
     "administration.md": {
@@ -551,8 +551,8 @@
       "title": "Build plugins"
     },
     "build-skills.md": {
-      "hash": "a7a1e4074aeb122c753060e847ec2d492133ae65b26a6f6bd69fecaf7d564603",
-      "last_updated": "2026-12-14T18:27:53+00:00",
+      "hash": "9235599a931118d82798add67a8dbf1881daa06fe3167fb3d1a97f3f74c6ee36",
+      "last_updated": "2026-12-14T21:23:37+00:00",
       "original_url": "https://learn.chatgpt.com/docs/build-skills",
       "path": "/docs/build-skills",
       "section": "docs",
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "636a43457e320daccbbfe443f31fb0fb9f6dcc4e3852454f2d44271e9807a7d0",
-      "last_updated": "2026-12-14T18:27:53+00:00",
+      "hash": "d61ddac0f5846d65f743bd1815250106a7b59cf28f0adb2f46dde1ea92471a43",
+      "last_updated": "2026-12-14T21:23:37+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -911,8 +911,8 @@
       "title": "Feature Maturity"
     },
     "features.md": {
-      "hash": "c271a964f82c875831d75cc1b9e207116518f9d520233bbcaef349ee3129b04b",
-      "last_updated": "2026-12-14T18:28:03+00:00",
+      "hash": "33e4ed979efb7925a75d4485d9e20843870b1a5c82b88f42a73784b2819d8082",
+      "last_updated": "2026-12-14T21:23:47+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features",
       "path": "/docs/features",
       "section": "docs",
@@ -939,6 +939,16 @@
       "source_url": "https://learn.chatgpt.com/docs/features/composer-predictions.md",
       "status": "live",
       "title": "Composer Predictions"
+    },
+    "features__skydive.md": {
+      "hash": "f0046328c71f875ad74dbcdc6b5ef328796659a6fefa356f8da7a87369d6309d",
+      "last_updated": "2026-12-14T21:23:48+00:00",
+      "original_url": "https://learn.chatgpt.com/docs/features/skydive",
+      "path": "/docs/features/skydive",
+      "section": "docs",
+      "source_url": "https://learn.chatgpt.com/docs/features/skydive.md",
+      "status": "live",
+      "title": "Skydive"
     },
     "features__voice.md": {
       "hash": "732ac1d1cc19b3a94c579314b9c3a408052a175e89425b19c6334b4512688721",
@@ -1021,8 +1031,8 @@
       "title": "From concept art to editable SVGs and 3D scenes"
     },
     "hooks.md": {
-      "hash": "00426f30d1ea062d16b45c8e24ad2e2d176edc41c6c1f3d6aba1b87bd791d311",
-      "last_updated": "2026-11-17T15:22:17+00:00",
+      "hash": "7e0965a39836ebf4421b8fa1b17b1371541be4595abf2e148493a32c2af630b0",
+      "last_updated": "2026-12-14T21:23:49+00:00",
       "original_url": "https://learn.chatgpt.com/docs/hooks",
       "path": "/docs/hooks",
       "section": "docs",
@@ -2201,8 +2211,8 @@
       "title": "Site tools"
     },
     "whats-new.md": {
-      "hash": "31df16ca4fd59e9eb6a97f874e0a96239a1b3a5ba76bb617a74f5c540b7c0b45",
-      "last_updated": "2026-12-14T18:28:26+00:00",
+      "hash": "83c6b0cb18dcddbeea3e45e79feabd9dda3b217f52ab9e5e6d9447694ed4eed8",
+      "last_updated": "2026-12-14T21:24:09+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new",
       "path": "/docs/whats-new",
       "section": "docs",
@@ -2363,7 +2373,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-14T18:29:06+00:00",
+  "last_updated": "2026-12-14T21:24:52+00:00",
   "skipped": [
     {
       "path": "/docs",
