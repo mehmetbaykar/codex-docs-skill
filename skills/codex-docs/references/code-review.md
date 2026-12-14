@@ -192,7 +192,8 @@ Codex's built-in `/review` command reviews changes in your Git checkout, while
 the Code Review plugin works with pull requests.
 Choose your client for the steps that apply.
 
-In ChatGPT Work, upload the code you want reviewed or make it available through
+In ChatGPT, upload the code
+you want reviewed or make it available through
 an installed source [plugin](https://learn.chatgpt.com/docs/plugins). In your prompt, identify the pull
 request, branch, commit, files, and review criteria.
 

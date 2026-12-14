@@ -75,15 +75,15 @@ Compare education plans and configure access for your institution.
 - [Education plans](https://learn.chatgpt.com/docs/enterprise/education-plans): Compare plans, help members get access, and manage multiple workspaces.
 - [Higher education setup](https://learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions): Choose campus roles, compare recommended permissions, and verify access.
 
-## ChatGPT Work
+## ChatGPT
 
-Review the ChatGPT Work overview and administration reference.
+Review the ChatGPT task overview and administration reference.
 
 - [Overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview): Understand local and cloud execution, Local computer access with Work Cloud, network controls, and data boundaries.
 - [Cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security): Review hosted execution, connected accounts, access controls, retention, and audit visibility.
 - [Local security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security): Review local execution, device and browser access, managed policies, data handling, and audit limitations.
 - [Usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost): Understand shared credits, billing impact, spending controls, and adoption planning.
-- [Admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq): Review access, data, governance, usage, and incident controls for ChatGPT Work.
+- [Admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq): Review access, data, governance, usage, and incident controls for ChatGPT.
 
 ## Collaboration and sharing
 
@@ -105,7 +105,7 @@ Control plugin installation, bundled skills, connector-backed capabilities, and 
 Review workspace usage and adoption, and automate reporting.
 
 - [Workspace analytics](https://learn.chatgpt.com/docs/enterprise/workspace-analytics): Review workspace-level ChatGPT adoption and Codex usage.
-- [Usage Insights](https://learn.chatgpt.com/docs/enterprise/usage-insights): Explore usage across ChatGPT Work and Codex and assess workflow results with your team.
+- [Usage Insights](https://learn.chatgpt.com/docs/enterprise/usage-insights): Explore usage across ChatGPT and Codex and assess workflow results with your team.
 - [Analytics API](https://learn.chatgpt.com/docs/enterprise/analytics-api): Automate developer activity and code review reporting with the Codex Analytics API.
 
 ## Security and compliance

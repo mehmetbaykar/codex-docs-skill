@@ -1,12 +1,12 @@
 ---
-title: "Use ChatGPT Work and Codex with Amazon Bedrock"
+title: "Use ChatGPT and Codex with Amazon Bedrock"
 source: https://learn.chatgpt.com/docs/amazon-bedrock
 path: /docs/amazon-bedrock
 ---
 
-# Use ChatGPT Work and Codex with Amazon Bedrock
+# Use ChatGPT and Codex with Amazon Bedrock
 
-Configure local ChatGPT Work and Codex surfaces to use OpenAI models available
+Configure local tasks in ChatGPT and Codex to use OpenAI models available
 through Amazon Bedrock. In this setup, the local client sends model requests to
 Bedrock using AWS-managed authentication and access controls.
 
@@ -25,7 +25,7 @@ that offering, see the
 
 ## How it works
 
-When you configure a local ChatGPT Work or Codex surface with Amazon Bedrock as
+When you configure a local ChatGPT or Codex client with Amazon Bedrock as
 the model provider, the OpenAI-hosted Responses API isn't in the request path.
 The local client sends model requests to Amazon Bedrock, and Bedrock provides an
 OpenAI-compatible Responses API implementation for supported OpenAI models.
@@ -97,7 +97,7 @@ provider selects Mantle; `amazon-bedrock-runtime` selects Runtime.
 
 #### Configure AWS credentials
 
-Local ChatGPT Work and Codex surfaces support two Bedrock authentication paths.
+Local tasks in ChatGPT and Codex support two Bedrock authentication paths.
 They check them in this order:
 
 1. Bedrock API key.
@@ -204,8 +204,7 @@ Model availability varies by AWS Region. Refer to AWS [Regional availability by 
 - In Codex CLI, open `/status` and confirm the model provider matches your
   endpoint: `amazon-bedrock` for Mantle in-Region inference, or
   `amazon-bedrock-runtime` for Runtime Global or Geo cross-Region inference.
-- In the ChatGPT desktop app, select Work or Codex and start a new task after
-  restarting the app.
+- Restart the ChatGPT desktop app and start a new local task in ChatGPT or Codex.
 - In the IDE extension, start a new session after restarting the extension.
 - Confirm the selected model is available in the configured AWS Region and that
   the AWS identity has permission to access it.
@@ -316,8 +315,8 @@ For approved Daybreak Red access to GPT-5.6 Cyber, replace the model ID with
 
 ## Feature availability
 
-This configuration supports local ChatGPT Work and Codex workflows. Hosted
-ChatGPT Work on the web, Codex cloud, and features that depend on OpenAI-hosted
+This configuration supports local ChatGPT and Codex workflows. Hosted
+ChatGPT on the web, Codex cloud, and features that depend on OpenAI-hosted
 cloud services or cloud-managed discovery aren't currently
 available. Hosted web search is unavailable on Runtime; use
 [Mantle](#use-mantle-for-hosted-web-search) if you need it.
@@ -369,7 +368,7 @@ different authentication path.
 
 ## Support boundaries
 
-OpenAI Support can help with ChatGPT Work and Codex client setup,
+OpenAI Support can help with ChatGPT and Codex client setup,
 configuration, local CLI behavior, desktop app behavior, IDE extension behavior,
 and the local product experience.
 

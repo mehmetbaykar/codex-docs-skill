@@ -133,7 +133,7 @@ choose the narrowest scope that lets the task continue. Keep the project
 boundary as the default; use separate projects or worktrees instead of
 broadening access across unrelated repositories.
 
-ChatGPT Work runs code and shell commands in a managed, isolated environment.
+For cloud tasks, ChatGPT runs code and shell commands in a managed, isolated environment.
 Workspace policy and tool-specific controls determine which capabilities are
 available. When the setting is available, use **Settings > Data controls > Work
 network access** to manage network access for code and shell commands. Turn on
@@ -191,7 +191,7 @@ The common approval policies are:
   needs to go beyond that boundary.
 - `never`: The agent doesn't stop for approval prompts.
 
-Codex and ChatGPT Work no longer support `untrusted` as a selectable approval
+Codex and ChatGPT no longer support `untrusted` as a selectable approval
 policy. If an existing configuration uses that value, see [Migrate from the
 retired `untrusted` approval
 policy](https://learn.chatgpt.com/docs/agent-approvals-security#migrate-from-the-retired-untrusted-approval-policy).

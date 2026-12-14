@@ -26,7 +26,7 @@ To reset the selected machine's memory store, select **Delete Codex memories**
 and confirm. On the local machine, this also clears Computer History when that
 feature is available.
 
-Manage ChatGPT memory from **Settings > Personalization**. ChatGPT Work uses
+Manage ChatGPT memory from **Settings > Personalization**. On the web, ChatGPT uses
 the memory settings available to your account and workspace; it doesn't use a
 local Codex memory store or local memory controls.
 
