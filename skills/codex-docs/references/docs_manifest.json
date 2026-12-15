@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "397e701ac48595d1df11bdf61feb0f4081ab5e46001f75627d902efca76a3634",
-      "last_updated": "2026-12-15T06:38:45+00:00",
+      "hash": "1f3f1d1aa4f067a726e05b5d95f10ad6fdbef3dce90b60334b19dcbc0bf9eee2",
+      "last_updated": "2026-12-15T21:25:07+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -941,8 +941,8 @@
       "title": "Composer Predictions"
     },
     "features__skydive.md": {
-      "hash": "f0046328c71f875ad74dbcdc6b5ef328796659a6fefa356f8da7a87369d6309d",
-      "last_updated": "2026-12-14T21:23:48+00:00",
+      "hash": "d8a20510a5c5190908070172a50d21f8f2a32d8074042754a1bfddac290b2c36",
+      "last_updated": "2026-12-15T21:25:17+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features/skydive",
       "path": "/docs/features/skydive",
       "section": "docs",
@@ -2373,7 +2373,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-15T06:40:01+00:00",
+  "last_updated": "2026-12-15T21:26:13+00:00",
   "skipped": [
     {
       "path": "/docs",
