@@ -35,7 +35,7 @@ Dactyl
 </li>
 <li>
   [
-Devin*
+Devin
 ](https://app.devin.ai/login)
 </li>
 <li>
@@ -222,5 +222,3 @@ off ChatGPT plan usage for apps they've connected and used.
 ## For developers
 
 To add Sign in with ChatGPT to your app, start with the [Sign in with ChatGPT developer documentation](https://developers.openai.com/siwc).
-
-\* Devin does not support ChatGPT plan usage for ChatGPT Business plans.

@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "1f3f1d1aa4f067a726e05b5d95f10ad6fdbef3dce90b60334b19dcbc0bf9eee2",
-      "last_updated": "2026-12-15T03:30:03+00:00",
+      "hash": "397e701ac48595d1df11bdf61feb0f4081ab5e46001f75627d902efca76a3634",
+      "last_updated": "2026-12-15T06:38:45+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1581,8 +1581,8 @@
       "title": "Improve the repository threat model"
     },
     "sign-in-with-chatgpt.md": {
-      "hash": "68b84cf914c5ce0b617eb62871f6fff134a97d16c02f564256627f5a4dde6b82",
-      "last_updated": "2026-12-14T18:28:22+00:00",
+      "hash": "14acaacb2cd2d90c56cd51e58d9d6172eb7c24619e22846d66aff8440521713e",
+      "last_updated": "2026-12-15T06:39:13+00:00",
       "original_url": "https://learn.chatgpt.com/docs/sign-in-with-chatgpt",
       "path": "/docs/sign-in-with-chatgpt",
       "section": "docs",
@@ -2373,7 +2373,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-15T03:31:10+00:00",
+  "last_updated": "2026-12-15T06:40:01+00:00",
   "skipped": [
     {
       "path": "/docs",
