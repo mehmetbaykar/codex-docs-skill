@@ -2011,8 +2011,8 @@
       "title": "Add Mac telemetry"
     },
     "use-cases__manage-supply-chain-risk-in-cicd.md": {
-      "hash": "13ceaa124f571e4b22f4702fe4ec3649c797395ec16206276d003b020295e999",
-      "last_updated": "2026-11-03T18:08:37+00:00",
+      "hash": "8a72d2190ae6968da9e736a4b5098968ea1c1794bfe43eb3406bf66119942875",
+      "last_updated": "2026-12-15T00:49:43+00:00",
       "original_url": "https://learn.chatgpt.com/use-cases/manage-supply-chain-risk-in-cicd",
       "path": "/use-cases/manage-supply-chain-risk-in-cicd",
       "section": "use-cases",
@@ -2373,7 +2373,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-14T21:24:52+00:00",
+  "last_updated": "2026-12-15T00:49:58+00:00",
   "skipped": [
     {
       "path": "/docs",

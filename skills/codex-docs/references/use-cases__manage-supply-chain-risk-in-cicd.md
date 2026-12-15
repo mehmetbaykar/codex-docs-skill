@@ -8,7 +8,7 @@ path: /use-cases/manage-supply-chain-risk-in-cicd
 
 Investigate dependency alerts and check package updates for security risks.
 
-Assess how third-party dependencies affect your application’s security with Codex Security CLI. Triage and validate Dependabot alerts, and run security scans when packages are introduced or updated.
+Assess how third-party dependencies affect your application’s security with Codex Security CLI. Triage Dependabot alerts and scan pull requests for npm dependency changes.
 
 ## Recipe details
 
@@ -16,8 +16,8 @@ Assess how third-party dependencies affect your application’s security with Co
 name: Manage supply chain risk in the CI/CD
 tagline: Investigate dependency alerts and check package updates for security risks.
 summary: Assess how third-party dependencies affect your application’s security
-  with Codex Security CLI. Triage and validate Dependabot alerts, and run
-  security scans when packages are introduced or updated.
+  with Codex Security CLI. Triage Dependabot alerts and scan pull requests for
+  npm dependency changes.
 bestFor:
   - Application security teams deciding which dependency alerts require action.
   - Developers assessing newly introduced packages or dependency updates.
@@ -46,7 +46,9 @@ Codex will triage each of the Dependabot alerts and subsequently present a ledge
 
 ## Running scans when package versions change
 
-It is also possible to run security scans against the latest version of a dependency when the version is changed.
+This workflow runs the Codex Security CLI directly when a pull request changes `package.json` or `package-lock.json` in an npm project.
+
+If you use the [Codex Security GitHub Action](https://developers.openai.com/codex/security/cli/ci/github#choose-a-severity-policy), check both `scan-status` and `policy-status` to distinguish a completed scan with findings from a scan that couldn't finish.
 
 ```yaml
 name: Codex Security dependency scan
