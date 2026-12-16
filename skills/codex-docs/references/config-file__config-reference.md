@@ -37,11 +37,11 @@ For Work with local access and dots, supported Global policy applies to the shar
 #### Exposed in the Agent Security UI
 
 - Allowed approval policies
+- Allowed approval reviewers (`allowed_approvals_reviewers`)
 - Allowed web search modes
 
 #### Configured through TOML
 
-- `allowed_approvals_reviewers`
 - `auto_review`
 - `guardian_policy_config`
 - `apps`
@@ -118,7 +118,7 @@ Set `model` to one available to your signed-in account or workspace. See
 - approval_policy.granular.mcp_elicitations: When `true`, MCP elicitation prompts are allowed to surface instead of being auto-rejected. (Type: boolean)
 - approval_policy.granular.request_permissions: When `true`, prompts from the `request_permissions` tool are allowed to surface. (Type: boolean)
 - approval_policy.granular.skill_approval: When `true`, skill-script approval prompts are allowed to surface. (Type: boolean)
-- approvals_reviewer: Who reviews eligible approval prompts under `on-request` or granular approval policies. Defaults to `user`; `auto_review` uses the reviewer subagent. This setting doesn't change sandboxing or review actions already allowed inside the sandbox. (Type: user | auto_review)
+- approvals_reviewer: Who reviews eligible requests under `on-request` or granular policies. Use `user` for manual review or `auto_review` for automatic review. The CLI uses `user` unless configuration or policy overrides it. On desktop, Codex defaults to `auto_review` unless you've chosen a setting or a workspace approval policy applies. This setting doesn't change the sandbox. (Type: user | auto_review)
 - auto_review.policy: Markdown text that replaces the default Auto-review policy. Managed `guardian_policy_config` takes precedence. Blank values are ignored. (Type: string)
 - allow_login_shell: Allow shell-based tools to use login-shell semantics. Defaults to `true`; when `false`, `login = true` requests are rejected and omitted `login` defaults to non-login shells. (Type: boolean)
 - allow_symlinked_codex_home: On macOS, allow writable sandbox roots at or under `$CODEX_HOME` to follow symlinks. Codex reads this only from the execution host's `$CODEX_HOME/config.toml` at startup. Enabling it trusts targets outside that directory and targets that change between commands. It grants no additional writable roots. Defaults to `false`. (Type: boolean)
