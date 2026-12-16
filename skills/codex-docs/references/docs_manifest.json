@@ -421,8 +421,8 @@
       "title": "Administration"
     },
     "agent-approvals-security.md": {
-      "hash": "a85de0c4e7b9069c0f2074ca0b5bcf58bab2354c666943eb287464117006819c",
-      "last_updated": "2026-12-14T18:27:49+00:00",
+      "hash": "952ce176deb47b77ddcb14bbf0d3f118a9dac8ba7e9a530cf1fa5ee84117f048",
+      "last_updated": "2026-12-16T18:21:50+00:00",
       "original_url": "https://learn.chatgpt.com/docs/agent-approvals-security",
       "path": "/docs/agent-approvals-security",
       "section": "docs",
@@ -681,8 +681,8 @@
       "title": "Config basics"
     },
     "config-file__config-reference.md": {
-      "hash": "70e0f5bfd77711dc318ad2be104cb67c321100ff5ff954b12c0e1f2bb8200325",
-      "last_updated": "2026-12-14T18:27:57+00:00",
+      "hash": "a4b19f3adf2c122e620cd8d342d78a6b4ddceff3202ede17c7c3d826b7af5179",
+      "last_updated": "2026-12-16T18:21:57+00:00",
       "original_url": "https://learn.chatgpt.com/docs/config-file/config-reference",
       "path": "/docs/config-file/config-reference",
       "section": "docs",
@@ -691,8 +691,8 @@
       "title": "Configuration Reference"
     },
     "config-file__config-sample.md": {
-      "hash": "b650aa0fad5dca9cb59a76260c26d60557095db99c32ce0d6648a32d87b707cc",
-      "last_updated": "2026-11-24T18:24:02+00:00",
+      "hash": "cf3ef821b452b5d61c673a67da50b7d7c3719c90c91cd4a1d89fe9d09c031a41",
+      "last_updated": "2026-12-16T18:21:58+00:00",
       "original_url": "https://learn.chatgpt.com/docs/config-file/config-sample",
       "path": "/docs/config-file/config-sample",
       "section": "docs",
@@ -1171,8 +1171,8 @@
       "title": "Open Source"
     },
     "permission-modes.md": {
-      "hash": "3977ed68bc8de2f822b3d67bea2990bcd74ab4f29cacac554964f53f93078c80",
-      "last_updated": "2026-11-19T00:42:01+00:00",
+      "hash": "dbc4b4bdd882eec15d518723d2d3bee64c44044ac53301fee9dfa15a731e2fb0",
+      "last_updated": "2026-12-16T18:22:08+00:00",
       "original_url": "https://learn.chatgpt.com/docs/permission-modes",
       "path": "/docs/permission-modes",
       "section": "docs",
@@ -1281,8 +1281,8 @@
       "title": "Remote connections"
     },
     "sandboxing.md": {
-      "hash": "cb19c311748bc0e743db5bfb850f7c6217e2d55dc95ec860e2420578e7f9b845",
-      "last_updated": "2026-12-14T18:28:11+00:00",
+      "hash": "b5ec2a01998f779926b0992484e83d75db2fd8ee24dc5c4bf3a400972368304b",
+      "last_updated": "2026-12-16T18:22:11+00:00",
       "original_url": "https://learn.chatgpt.com/docs/sandboxing",
       "path": "/docs/sandboxing",
       "section": "docs",
@@ -1291,8 +1291,8 @@
       "title": "Sandbox"
     },
     "sandboxing__auto-review.md": {
-      "hash": "01b81d79d9f719d9e87d5d5638279a7f0e815a480f07dae81adf1cf4d275d3a7",
-      "last_updated": "2026-11-11T00:41:08+00:00",
+      "hash": "fbd9239d3f84d0d8bd799aa5adf0cf469105c407981fedb52e0c3fc15a777a33",
+      "last_updated": "2026-12-16T18:22:11+00:00",
       "original_url": "https://learn.chatgpt.com/docs/sandboxing/auto-review",
       "path": "/docs/sandboxing/auto-review",
       "section": "docs",
@@ -2301,8 +2301,8 @@
       "title": "September 28\u2013October 2, 2026"
     },
     "windows__windows-app.md": {
-      "hash": "ca44fb70b900ff40d502478dead4e4fee8d22cfd35ce06e563d5553d6fa449b9",
-      "last_updated": "2026-11-03T18:08:13+00:00",
+      "hash": "d82209e682c2a6532e916e8609dfbc02135f7220734e3b8bd34330f5a2bf60e1",
+      "last_updated": "2026-12-16T18:22:23+00:00",
       "original_url": "https://learn.chatgpt.com/docs/windows/windows-app",
       "path": "/docs/windows/windows-app",
       "section": "docs",
@@ -2373,7 +2373,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-16T15:23:10+00:00",
+  "last_updated": "2026-12-16T18:23:00+00:00",
   "skipped": [
     {
       "path": "/docs",
