@@ -8,6 +8,12 @@ path: /docs/changelog
 
 > Rendered from the changelog RSS feed: https://learn.chatgpt.com/docs/changelog/rss.xml
 
+## Codex CLI Release: 0.178.0 (2026-12-15)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-483942721
+
+0.178.0
+
 ## Chat and Work are now in one place (2026-12-14)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work
