@@ -511,8 +511,8 @@
       "title": "ChatGPT desktop app"
     },
     "auth.md": {
-      "hash": "61252c89e34ff3dc0acdbf5bd40f6f744ff863d4aa84cb5013eeca67aa1b3f03",
-      "last_updated": "2026-11-03T18:07:29+00:00",
+      "hash": "7fa47599cd7f8c8eb1086b29f8b0bb100b5377ee50ec2ac2c7d6f62b485f1601",
+      "last_updated": "2026-12-17T21:21:50+00:00",
       "original_url": "https://learn.chatgpt.com/docs/auth",
       "path": "/docs/auth",
       "section": "docs",
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "fba2a5d10cdf76ad0eb261aa68a7027830f790f32d9548e92bd135b9a9643a1e",
-      "last_updated": "2026-12-17T18:22:07+00:00",
+      "hash": "b0997b435bfabf422f3eeca0c254c4831e3a9b3625dc95a20337415701ddd31e",
+      "last_updated": "2026-12-17T21:21:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -681,8 +681,8 @@
       "title": "Config basics"
     },
     "config-file__config-reference.md": {
-      "hash": "a4b19f3adf2c122e620cd8d342d78a6b4ddceff3202ede17c7c3d826b7af5179",
-      "last_updated": "2026-12-16T18:21:57+00:00",
+      "hash": "55a2981bd5a123de063c57609ad34252554adc634aa1556c2ed9fa0658fc1521",
+      "last_updated": "2026-12-17T21:21:56+00:00",
       "original_url": "https://learn.chatgpt.com/docs/config-file/config-reference",
       "path": "/docs/config-file/config-reference",
       "section": "docs",
@@ -961,8 +961,8 @@
       "title": "ChatGPT Voice"
     },
     "get-started-with-chatgpt.md": {
-      "hash": "c7ab12cb44b0544c139583c824d9e9fc9ba327801e4abc157272259b3c8240ec",
-      "last_updated": "2026-12-14T18:28:04+00:00",
+      "hash": "fa47f2a2a0d886e58424d2481714ceaa6fbd66a8ef5cbfedf302d84591f830f6",
+      "last_updated": "2026-12-17T21:22:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/get-started-with-chatgpt",
       "path": "/docs/get-started-with-chatgpt",
       "section": "docs",
@@ -1591,8 +1591,8 @@
       "title": "Sign in with ChatGPT"
     },
     "skills-and-plugins.md": {
-      "hash": "0746355a2c2eb468391edb4a72a4b91c7db2a1ed3fbb5ba5f9b830510337957a",
-      "last_updated": "2026-12-14T18:28:23+00:00",
+      "hash": "142bbc25c6c9c2983fad44ce87e54809213a15d20c77a2e522d4d62961c1574f",
+      "last_updated": "2026-12-17T21:22:24+00:00",
       "original_url": "https://learn.chatgpt.com/docs/skills-and-plugins",
       "path": "/docs/skills-and-plugins",
       "section": "docs",
@@ -2331,8 +2331,8 @@
       "title": "WSL"
     },
     "working-with-agents.md": {
-      "hash": "265feda65a8a4faef957cbb1905401abcf1f15ebbc088c310411b180f53f85fa",
-      "last_updated": "2026-12-14T18:28:29+00:00",
+      "hash": "fa3d6ee8e5deb28ce23274b7233b636002b5e03c674e8d1f2677807edd5cf387",
+      "last_updated": "2026-12-17T21:22:30+00:00",
       "original_url": "https://learn.chatgpt.com/docs/working-with-agents",
       "path": "/docs/working-with-agents",
       "section": "docs",
@@ -2373,7 +2373,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-17T18:23:29+00:00",
+  "last_updated": "2026-12-17T21:23:16+00:00",
   "skipped": [
     {
       "path": "/docs",
