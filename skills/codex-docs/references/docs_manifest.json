@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "ddeae5cbd8cc044dc49a54c113418392eb12e0bcc38c6163484c7555992ac5b0",
-      "last_updated": "2026-12-18T09:22:49+00:00",
+      "hash": "76b77637490f9c9fbb41c907cd2338ca55194ad675bab63faaf58013e14d2477",
+      "last_updated": "2026-12-18T21:21:45+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -2221,8 +2221,8 @@
       "title": "Site tools"
     },
     "whats-new.md": {
-      "hash": "293853afcd2c14931b8bb906c3ef4487784d6e579a260fee6586740f0987902b",
-      "last_updated": "2026-12-18T03:23:35+00:00",
+      "hash": "d510f79ad138afd6f4c26c3e7d8df3ed6c480768eb39a43152d1fe3724808fab",
+      "last_updated": "2026-12-18T21:22:21+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new",
       "path": "/docs/whats-new",
       "section": "docs",
@@ -2383,7 +2383,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-18T18:25:18+00:00",
+  "last_updated": "2026-12-18T21:23:12+00:00",
   "skipped": [
     {
       "path": "/docs",
