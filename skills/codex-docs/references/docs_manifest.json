@@ -2221,8 +2221,8 @@
       "title": "Site tools"
     },
     "whats-new.md": {
-      "hash": "83c6b0cb18dcddbeea3e45e79feabd9dda3b217f52ab9e5e6d9447694ed4eed8",
-      "last_updated": "2026-12-14T21:24:09+00:00",
+      "hash": "293853afcd2c14931b8bb906c3ef4487784d6e579a260fee6586740f0987902b",
+      "last_updated": "2026-12-18T03:23:35+00:00",
       "original_url": "https://learn.chatgpt.com/docs/whats-new",
       "path": "/docs/whats-new",
       "section": "docs",
@@ -2383,7 +2383,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-18T00:38:54+00:00",
+  "last_updated": "2026-12-18T03:24:13+00:00",
   "skipped": [
     {
       "path": "/docs",
