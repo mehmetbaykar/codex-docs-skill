@@ -531,8 +531,8 @@
       "title": "Scheduled tasks"
     },
     "browser.md": {
-      "hash": "0f71d8d907e65994eee9a2af8754ecff1f6d5eb41cb2d6f7fcacaa85c20b4d75",
-      "last_updated": "2026-12-14T18:27:53+00:00",
+      "hash": "ec0a7ba4e3b7e0715ae9ddaa3afb1242a96dd577d47cff302031fc8c92e725e0",
+      "last_updated": "2026-12-18T18:23:52+00:00",
       "original_url": "https://learn.chatgpt.com/docs/browser",
       "path": "/docs/browser",
       "section": "docs",
@@ -911,8 +911,8 @@
       "title": "Feature Maturity"
     },
     "features.md": {
-      "hash": "33e4ed979efb7925a75d4485d9e20843870b1a5c82b88f42a73784b2819d8082",
-      "last_updated": "2026-12-14T21:23:47+00:00",
+      "hash": "d99706b7993447b82c65711e7c500940be5292235dd8fd832735d0ff19627541",
+      "last_updated": "2026-12-18T18:24:04+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features",
       "path": "/docs/features",
       "section": "docs",
@@ -941,8 +941,8 @@
       "title": "Composer Predictions"
     },
     "features__skydive.md": {
-      "hash": "d8a20510a5c5190908070172a50d21f8f2a32d8074042754a1bfddac290b2c36",
-      "last_updated": "2026-12-15T21:25:17+00:00",
+      "hash": "3efe7241c4a7e4551885f6f8b46eeb2661bb4d369164897f7b50a4eec323d765",
+      "last_updated": "2026-12-18T18:24:05+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features/skydive",
       "path": "/docs/features/skydive",
       "section": "docs",
@@ -2383,7 +2383,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-18T09:24:03+00:00",
+  "last_updated": "2026-12-18T18:25:18+00:00",
   "skipped": [
     {
       "path": "/docs",
