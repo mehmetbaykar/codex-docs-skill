@@ -402,12 +402,12 @@
     "fetch_tool_version": "3.0",
     "pages_excluded": 79,
     "pages_failed": 0,
-    "pages_fetched_successfully": 193,
+    "pages_fetched_successfully": 194,
     "pages_skipped": 4,
     "pages_stale": 0,
     "raw_fallback_pages": 0,
     "stale_pages": [],
-    "total_pages_discovered": 276
+    "total_pages_discovered": 277
   },
   "files": {
     "administration.md": {
@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "b0997b435bfabf422f3eeca0c254c4831e3a9b3625dc95a20337415701ddd31e",
-      "last_updated": "2026-12-17T21:21:51+00:00",
+      "hash": "968f15b1afaf3080b7efcf74b6d991e140cf68432072a5f8108c701ee73fe6fe",
+      "last_updated": "2026-12-18T00:37:29+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -1311,8 +1311,8 @@
       "title": "Security"
     },
     "security.md": {
-      "hash": "c7ba5669be7599671230121970c817d983e2c66856640d8b4cd680e41afd8b88",
-      "last_updated": "2026-11-16T21:22:22+00:00",
+      "hash": "8a740a668e818d34379531793c8c1ba0269dfcdf5acbafbf58f7d0dd2a6f64e5",
+      "last_updated": "2026-12-18T00:37:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security",
       "path": "/docs/security",
       "section": "docs",
@@ -1389,6 +1389,16 @@
       "source_url": "https://learn.chatgpt.com/docs/security/cli/reference.md",
       "status": "live",
       "title": "Codex Security CLI reference"
+    },
+    "security__daybreak-red-team.md": {
+      "hash": "c9385eac9dd5c4d1c1e8b3d9939f8b624d1293688f9b6ecc7d51b006143b3a58",
+      "last_updated": "2026-12-18T00:37:55+00:00",
+      "original_url": "https://learn.chatgpt.com/docs/security/daybreak-red-team",
+      "path": "/docs/security/daybreak-red-team",
+      "section": "docs",
+      "source_url": "https://learn.chatgpt.com/docs/security/daybreak-red-team.md",
+      "status": "live",
+      "title": "Get started with Daybreak Red Team"
     },
     "security__faq.md": {
       "hash": "59ddb99ac2879d16fd94aaf8365ec11134d672adbf7e342ba8026a28e728f8d3",
@@ -2373,7 +2383,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-17T21:23:16+00:00",
+  "last_updated": "2026-12-18T00:38:54+00:00",
   "skipped": [
     {
       "path": "/docs",
