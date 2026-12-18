@@ -100,6 +100,7 @@ Invoke this skill with a topic: `/codex-docs hooks` in Claude Code or Grok Build
 - `security__cli__ci__gitlab` - [Run Codex Security in GitLab CI/CD](https://learn.chatgpt.com/docs/security/cli/ci/gitlab)
 - `security__cli__faq` - [Codex Security CLI FAQ](https://learn.chatgpt.com/docs/security/cli/faq)
 - `security__cli__reference` - [Codex Security CLI reference](https://learn.chatgpt.com/docs/security/cli/reference)
+- `security__daybreak-red-team` - [Get started with Daybreak Red Team](https://learn.chatgpt.com/docs/security/daybreak-red-team)
 - `security__faq` - [Daybreak Defense Factory FAQ](https://learn.chatgpt.com/docs/security/faq)
 - `security__findings-and-fixes` - [Review findings and fixes in Daybreak](https://learn.chatgpt.com/docs/security/findings-and-fixes)
 - `security__notifications` - [Daybreak notifications](https://learn.chatgpt.com/docs/security/notifications)
