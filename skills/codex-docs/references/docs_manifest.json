@@ -561,8 +561,8 @@
       "title": "Build skills"
     },
     "changelog.md": {
-      "hash": "646ef5aa081f05e41ea7b5604a6b5e3bb6971d7d25db2b5b2ed89b044242f03b",
-      "last_updated": "2026-12-22T15:23:09+00:00",
+      "hash": "ddeae5cbd8cc044dc49a54c113418392eb12e0bcc38c6163484c7555992ac5b0",
+      "last_updated": "2026-12-22T21:21:29+00:00",
       "original_url": "https://learn.chatgpt.com/docs/changelog",
       "path": "/docs/changelog",
       "section": "docs",
@@ -911,8 +911,8 @@
       "title": "Feature Maturity"
     },
     "features.md": {
-      "hash": "d99706b7993447b82c65711e7c500940be5292235dd8fd832735d0ff19627541",
-      "last_updated": "2026-12-18T18:24:04+00:00",
+      "hash": "52d853f0e4ebc83d4ff8ec27bde41d02e256c0e6f62e205d8478d32ab53fb0b9",
+      "last_updated": "2026-12-22T21:21:39+00:00",
       "original_url": "https://learn.chatgpt.com/docs/features",
       "path": "/docs/features",
       "section": "docs",
@@ -1391,8 +1391,8 @@
       "title": "Codex Security CLI reference"
     },
     "security__daybreak-red-team.md": {
-      "hash": "c9385eac9dd5c4d1c1e8b3d9939f8b624d1293688f9b6ecc7d51b006143b3a58",
-      "last_updated": "2026-12-18T00:37:55+00:00",
+      "hash": "fb22216e5cc67c9d8ea4696414137646d3c99dca9f6c4706a79062132c240aa3",
+      "last_updated": "2026-12-22T21:21:51+00:00",
       "original_url": "https://learn.chatgpt.com/docs/security/daybreak-red-team",
       "path": "/docs/security/daybreak-red-team",
       "section": "docs",
@@ -2383,7 +2383,7 @@
       "/guides/*"
     ]
   },
-  "last_updated": "2026-12-22T15:24:35+00:00",
+  "last_updated": "2026-12-22T21:22:43+00:00",
   "skipped": [
     {
       "path": "/docs",
