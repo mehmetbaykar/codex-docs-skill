@@ -62,6 +62,7 @@ Set up your dot and manage its ongoing work.
 - [Overview](https://learn.chatgpt.com/docs/dots): Understand your dot and its connections.
 - [Getting started](https://learn.chatgpt.com/docs/dots/getting-started): Create your dot and give it a responsibility.
 - [Messaging](https://learn.chatgpt.com/docs/dots/channels): Contact your dot in ChatGPT and connected channels.
+- [Meetings](https://learn.chatgpt.com/docs/dots/meetings): Take notes and ask your dot questions privately.
 - [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory): Understand scheduled work, context, and research.
 - [Computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps): Connect tools and inspect computer work.
 - [Controls](https://learn.chatgpt.com/docs/dots/controls): Review activity, manage rules, and stop work.
