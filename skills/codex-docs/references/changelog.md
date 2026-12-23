@@ -8,24 +8,6 @@ path: /docs/changelog
 
 > Rendered from the changelog RSS feed: https://learn.chatgpt.com/docs/changelog/rss.xml
 
-## Codex CLI Release: 0.180.0 (2026-12-23)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-493867928
-
-0.180.0
-
-## Codex CLI Release: 0.179.0 (2026-12-17)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-487135826
-
-0.179.0
-
-## Codex CLI Release: 0.178.0 (2026-12-15)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-483942721
-
-0.178.0
-
 ## Chat and Work are now in one place (2026-12-14)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work
@@ -37,36 +19,6 @@ Chat and Work are now in one place
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-12-14-skydive
 
 Skydive in the ChatGPT desktop app for Mac
-
-## Codex CLI Release: 0.177.4 (2026-12-12)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-479869332
-
-0.177.4
-
-## Codex CLI Release: 0.177.3 (2026-12-11)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-478976751
-
-0.177.3
-
-## Codex CLI Release: 0.177.1 (2026-12-11)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-477730322
-
-0.177.1
-
-## Codex CLI Release: 0.176.1 (2026-12-11)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-477686533
-
-0.176.1
-
-## Codex CLI Release: 0.177.0 (2026-12-11)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-477503919
-
-0.177.0
 
 ## Codex app (2026-12-10)
 
@@ -80,12 +32,6 @@ Codex app
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.175.0 (2026-12-09)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-474571381
-
-0.175.0
-
 ## Codex app (2026-12-08)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-12-08-app
@@ -98,23 +44,11 @@ Codex app
 
 Codex app
 
-## Codex CLI Release: 0.174.0 (2026-12-04)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-468588976
-
-0.174.0
-
 ## Retiring GPT-5.6 Sol and Terra in Codex (2026-12-02)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement
 
 Retiring GPT-5.6 Sol and Terra in Codex
-
-## Codex CLI Release: 0.173.0 (2026-12-02)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-465721177
-
-0.173.0
 
 ## Codex app (2026-12-01)
 
@@ -134,23 +68,11 @@ ChatGPT for iOS
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.172.0 (2026-11-24)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-456141969
-
-0.172.0
-
 ## Codex app (2026-11-23)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-11-23-app
 
 Codex app
-
-## Codex CLI Release: 0.171.0 (2026-11-20)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-452122665
-
-0.171.0
 
 ## Codex app (2026-11-19)
 
@@ -164,47 +86,17 @@ Codex app
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.170.0 (2026-11-18)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-449494076
-
-0.170.0
-
 ## GPT-6.2 Astra and GPT-6.2 Sol in Work and Codex (2026-11-17)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-gpt-62-astra
 
 GPT-6.2 Astra and GPT-6.2 Sol in Work and Codex
 
-## Codex CLI Release: 0.169.1 (2026-11-17)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-449266447
-
-0.169.1
-
-## Codex CLI Release: 0.169.0 (2026-11-13)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-443990865
-
-0.169.0
-
-## Codex CLI Release: 0.168.0 (2026-11-13)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-443793906
-
-0.168.0
-
 ## Codex app (2026-11-12)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-11-12-app
 
 Codex app
-
-## Codex CLI Release: 0.167.2 (2026-11-11)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-442267349
-
-0.167.2
 
 ## Codex app (2026-11-10)
 
@@ -217,18 +109,6 @@ Codex app
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-11-10-mobile
 
 ChatGPT for iOS
-
-## Codex CLI Release: 0.167.1 (2026-11-10)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-440934118
-
-0.167.1
-
-## Codex CLI Release: 0.167.0 (2026-11-06)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-435979892
-
-0.167.0
 
 ## Codex app (2026-11-05)
 
@@ -254,12 +134,6 @@ ChatGPT for iOS
 
 Codex app
 
-## Codex CLI Release: 0.166.0 (2026-10-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-428320524
-
-0.166.0
-
 ## Codex app (2026-10-27)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-10-27-app
@@ -271,12 +145,6 @@ Codex app
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-10-27-mobile
 
 ChatGPT for iOS
-
-## Codex CLI Release: 0.165.0 (2026-10-27)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-425927431
-
-0.165.0
 
 ## GPT-6.1 Terra in Work and Codex (2026-10-26)
 
@@ -338,12 +206,6 @@ ChatGPT for iOS
 
 Composer predictions in Codex
 
-## Codex CLI Release: 0.162.1 (2026-10-09)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-408271623
-
-0.162.1
-
 ## Codex app (2026-10-08)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-10-08-app
@@ -355,12 +217,6 @@ Codex app
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-10-08-gpt-61-sol-ultrafast
 
 GPT-6.1 Sol Ultrafast in Codex and ChatGPT Work
-
-## Codex CLI Release: 0.162.0 (2026-10-08)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-407151970
-
-0.162.0
 
 ## Codex app (2026-10-07)
 
@@ -374,18 +230,6 @@ Codex app
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.161.0 (2026-10-07)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-405921402
-
-0.161.0
-
-## Codex CLI Release: 0.160.1 (2026-10-05)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-404001397
-
-0.160.1
-
 ## ChatGPT for iOS (2026-10-02)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-10-02-mobile
@@ -397,18 +241,6 @@ ChatGPT for iOS
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-10-01-app
 
 Codex app
-
-## Codex CLI Release: 0.160.0 (2026-10-01)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-401312540
-
-0.160.0
-
-## Codex CLI Release: 0.159.3 (2026-09-30)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-400492869
-
-0.159.3
 
 ## Codex app (2026-09-29)
 
@@ -422,59 +254,17 @@ Codex app
 
 GPT-6.1 Sol in Codex and ChatGPT Work
 
-## Codex CLI Release: 0.159.2 (2026-09-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-399607589
-
-0.159.2
-
-## Codex CLI Release: 0.159.1 (2026-09-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-399499631
-
-0.159.1
-
-## Codex CLI Release: 0.159.0 (2026-09-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-398926954
-
-0.159.0
-
-## Codex CLI Release: 0.158.0 (2026-09-28)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-397962047
-
-0.158.0
-
-## Codex CLI Release: 0.157.1 (2026-09-26)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-397006677
-
-0.157.1
-
 ## macOS security update (2026-09-25)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-09-25-app
 
 macOS security update
 
-## Codex CLI Release: 0.157.0 (2026-09-25)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-396234532
-
-0.157.0
-
 ## ChatGPT for iOS (2026-09-23)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile
 
 ChatGPT for iOS
-
-## Codex CLI Release: 0.156.1 (2026-09-23)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-394258789
-
-0.156.1
 
 ## Codex app (2026-09-22)
 
