@@ -500,23 +500,11 @@ GPT-6 Sol and Luna in Codex and ChatGPT Work
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.155.1 (2026-09-18)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-391752266
-
-0.155.1
-
 ## Codex app (2026-09-17)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-09-17-app
 
 Codex app
-
-## Codex CLI Release: 0.155.0 (2026-09-17)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-391114314
-
-0.155.0
 
 ## Codex app (2026-09-16)
 
@@ -565,36 +553,6 @@ ChatGPT for iOS
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-09-05
 
 Codex MCP server removed
-
-## Codex CLI Release: 0.153.4 (2026-09-04)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-383061770
-
-0.153.4
-
-## Codex CLI Release: 0.153.3 (2026-09-04)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-382954374
-
-0.153.3
-
-## Codex CLI Release: 0.153.2 (2026-09-03)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-382394608
-
-0.153.2
-
-## Codex CLI Release: 0.153.1 (2026-09-03)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-382330424
-
-0.153.1
-
-## Codex CLI Release: 0.153.0 (2026-09-03)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-381669913
-
-0.153.0
 
 ## Codex app (2026-09-02)
 
