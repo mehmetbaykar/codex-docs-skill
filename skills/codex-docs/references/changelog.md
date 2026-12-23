@@ -8,6 +8,12 @@ path: /docs/changelog
 
 > Rendered from the changelog RSS feed: https://learn.chatgpt.com/docs/changelog/rss.xml
 
+## Codex CLI Release: 0.180.0 (2026-12-23)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-493867928
+
+0.180.0
+
 ## Codex CLI Release: 0.179.0 (2026-12-17)
 
 - Source: https://developers.openai.com/codex/changelog/#github-release-487135826
@@ -602,41 +608,17 @@ Codex app
 
 ChatGPT for iOS
 
-## Codex CLI Release: 0.152.1 (2026-09-01)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-380862087
-
-0.152.1
-
-## Codex CLI Release: 0.152.0 (2026-09-01)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-380164108
-
-0.152.0
-
 ## Codex app (2026-08-31)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-31-app
 
 Codex app
 
-## Codex CLI Release: 0.151.0 (2026-08-29)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-378941035
-
-0.151.0
-
 ## Codex app (2026-08-27)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-27-app
 
 Codex app
-
-## Codex CLI Release: 0.150.1 (2026-08-27)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-377521340
-
-0.150.1
 
 ## ChatGPT for iOS (2026-08-26)
 
@@ -667,12 +649,6 @@ Run ChatGPT scheduled tasks from supported app activity instead of polling.
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-08-24
 
 Codex MCP server command deprecated
-
-## Codex CLI Release: 0.149.1 (2026-08-24)
-
-- Source: https://developers.openai.com/codex/changelog/#github-release-375371090
-
-0.149.1
 
 ## Codex and ChatGPT updates (2026-08-20)
 
