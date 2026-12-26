@@ -458,11 +458,23 @@ GPT-6.1 Sol in Codex and ChatGPT Work
 
 macOS security update
 
+## Codex CLI Release: 0.157.0 (2026-09-25)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-396234532
+
+0.157.0
+
 ## ChatGPT for iOS (2026-09-23)
 
 - Source: https://developers.openai.com/codex/changelog/#codex-2026-09-23-mobile
 
 ChatGPT for iOS
+
+## Codex CLI Release: 0.156.1 (2026-09-23)
+
+- Source: https://developers.openai.com/codex/changelog/#github-release-394258789
+
+0.156.1
 
 ## Codex app (2026-09-22)
 
