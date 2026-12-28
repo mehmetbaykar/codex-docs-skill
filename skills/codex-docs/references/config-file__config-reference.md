@@ -8,8 +8,6 @@ path: /docs/config-file/config-reference
 
 Use this page as a searchable reference for Codex configuration files. For conceptual guidance and examples, start with [Config basics](https://learn.chatgpt.com/docs/config-file/config-basic) and [Advanced Config](https://learn.chatgpt.com/docs/config-file/config-advanced).
 
-<a id="settings-for-synced-chatgpt-work"></a>
-
 ## Settings for Local computer access with Work Cloud
 
 With Local computer access with Work Cloud enabled, OpenAI's cloud coordinates the task while supported tools run in the cloud or on a connected computer. Requirements set limits; configuration values provide defaults.
@@ -25,10 +23,6 @@ Use the policy API to manage Global settings. To manage Local or Codex Cloud set
 | Managed hooks                                                       | Where enabled, admin-defined MCP hooks that run on the cloud coordinator (orchestrator) for supported lifecycle and tool events. | Before relying on these hooks, test the callback connection, confirm the events it receives, and check how failures affect the task. MCP hooks do not provide a complete Compliance API audit trail. Command, local-config, and plugin hooks are unsupported with cloud orchestration, even when tools execute locally. Existing supported hooks still apply to local-only Work and Codex threads where orchestration and execution are both local. |
 | Proxy listener addresses, ports, and process settings               | Not portable environment policy                                                                                                  | Managed HTTP/SOCKS listener ports and non-loopback proxy listeners are unsupported by the cloud runtime; socket-rule support depends on the execution path. Custom proxy configuration is separate from supported destination restrictions.                                                                                                                                                                                                         |
 | App-only settings and ordinary local defaults                       | Not necessarily consumed by cloud coordination                                                                                   | App-enforced controls can remain effective even when Local computer access with Work Cloud does not consume them. Cloud delivery and cloud-browser behavior need separate validation.                                                                                                                                                                                                                                                               |
-
-<a id="agent-security-requirements-used-by-work-cloud"></a>
-
-<a id="agent-security-requirements-for-synced-work"></a>
 
 ### Agent Security requirements for Local computer access with Work Cloud
 
@@ -50,10 +44,6 @@ For Work with local access and dots, supported Global policy applies to the shar
 - `rules`
 
 These orchestrator requirements stay in Global. They do not configure shared cloud capability permissions or make local execution settings portable to Work cloud containers or dots cloud computers.
-
-<a id="work-sync-compatibility-limits"></a>
-
-<a id="local-computer-access-compatibility-limits"></a>
 
 ### Local computer access with Work Cloud compatibility limits
 

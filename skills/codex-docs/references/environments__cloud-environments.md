@@ -93,10 +93,6 @@ Saving stores configuration; some settings apply to the active setup
 immediately. Publishing captures the prepared filesystem for new tasks.
 Sharing controls who can use the environment.
 
-<a id="default-universal-image"></a>
-<a id="automatic-setup"></a>
-<a id="manual-setup"></a>
-
 ## Customize installation and startup
 
 Codex identifies runtimes, package versions, tools, and services from your
@@ -118,8 +114,6 @@ dependencies, and your app's dependencies.
 
 > Illustration: Cloud environment setup conversation beside repository, script, network, secret, variable, privacy, and Advanced controls, with Save draft and Publish actions
 
-<a id="container-caching"></a>
-
 ## Reuse and update saved state
 
 - **New task in a published environment:** starts from the environment's prepared filesystem.
@@ -137,10 +131,6 @@ new task to use the update; existing tasks retain their own state.
 
 Commit important work or save the output you need. Saved state doesn't replace
 source control.
-
-<a id="give-setup-access-to-private-dependencies"></a>
-<a id="prepare-access-to-dependencies-and-services"></a>
-<a id="environment-variables-and-secrets"></a>
 
 ## Configure environment variables and network secrets
 
@@ -191,8 +181,6 @@ Only requested values reach a task. A value for a specific environment takes
 precedence over a general default. Personal network secrets use the environment's
 allowed destinations and substitute placeholders in the same way.
 
-<a id="share-an-environment-with-your-workspace"></a>
-
 ## Share within an Enterprise workspace
 
 Share a prepared setup so colleagues can start their own tasks from it:
@@ -225,8 +213,6 @@ requirements for agent behavior, managed execution networking, and supported
 tool use. These requirements apply alongside the domain settings saved with
 each environment. See Agent Security for Global policies and supported Codex
 Cloud overrides.
-
-<a id="internet-access-and-network-proxy"></a>
 
 ## Connect to services
 
@@ -296,8 +282,6 @@ Use `git clone` with an HTTPS URL instead of `gh repo clone`. You can use
 `gh` to view pull requests and issues in a selected repository, but `gh`
 can't search across repositories.
 
-<a id="connect-to-private-services-with-tailscale"></a>
-
 ## Private networking (VPN)
 
 Give cloud tasks access to services on your private network through a VPN
@@ -349,10 +333,6 @@ configuration. Start a new task and test access. Detaching the VPN from a draft
 doesn't revoke existing connections; replace or terminate the affected environment
 to revoke access.
 
-<a id="connect-a-cloud-identity"></a>
-<a id="configure-an-aws-role-connection"></a>
-<a id="attach-an-azure-connection"></a>
-
 ## Access cloud resources with OIDC
 
 OpenID Connect (OIDC) lets a task obtain short-lived credentials for cloud
@@ -377,8 +357,6 @@ destinations separately in the network policy.
 Save attachment or alias changes to apply them during setup; publish or
 republish to use them in new tasks. Editing a shared identity connection can
 affect other environments that use it.
-
-<a id="oidc-compatibility"></a>
 
 ### OIDC compatibility by provider
 
@@ -418,9 +396,6 @@ applies to the operations and clients listed here.
 | Container Registry image pulls           | Not yet supported | Image pulls are not yet supported.                       |
 | Container Registry image pushes          | Not yet supported | Image pushes are unavailable.                            |
 
-<a id="how-codex-cloud-tasks-run"></a>
-<a id="how-codex-cloud-chats-run"></a>
-
 ## Run and return to a task
 
 Describe your goal in the chat. Codex can edit files, run commands, and
@@ -455,8 +430,6 @@ select **Set up SSH** next to **SSH** in the desktop app. Choose a profile
 name and select **Create and copy command**. Codex adds a profile to your
 local SSH configuration. Run the copied command in your terminal or select
 the profile in your editor. Turning off SSH access may leave existing connections active.
-
-<a id="start-work-from-a-team-conversation"></a>
 
 ### Start tasks from Slack or Microsoft Teams
 

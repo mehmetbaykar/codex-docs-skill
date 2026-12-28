@@ -120,8 +120,6 @@ that matters to the current task. Review the request before allowing access.
 Browsing history can include internal URLs, search terms, and other sensitive
 information, so allow it only when the task requires that context.
 
-<a id="browser-use"></a>
-
 ## Computer Use in the browser
 
 In the desktop app, Computer Use lets ChatGPT or Codex operate the
@@ -246,8 +244,6 @@ network traffic, then identify the bottleneck.
 
 > Illustration: ChatGPT desktop app Browser settings showing Developer mode with full CDP access enabled
 
-<a id="web-use-chatgpt-work-to-get-things-done-across-the-web"></a>
-
 ## Complete tasks on the web
 
 ChatGPT can complete tasks across websites, including sites where you need to sign in.
@@ -269,8 +265,6 @@ You control which websites ChatGPT can access, and it is trained to ask for conf
 Website sign-in is available on web and mobile on Plus, Pro, and Business plans.
 
 Availability depends on rollout. Website sign-in isn't available for Enterprise or Edu workspaces.
-
-<a id="web-how-chatgpt-works-computer-works"></a>
 
 ## How the cloud browser works
 
@@ -308,12 +302,6 @@ Use the sign-in form provided by ChatGPT. Don't send passwords in the chat.
 
 If offered, select **Sign in on web page instead** to sign in directly in the cloud browser. The task pauses while you sign in. Select **I'm done** to return control to ChatGPT, or skip or cancel the request.
 
-<a id="start-a-browser-task"></a>
-<a id="start-browser-work"></a>
-<a id="web-start-browser-work"></a>
-
-<a id="web-how-to-get-started-with-a-task-in-chatgpt-work"></a>
-
 ## Start a browser task
 
 1. Start a chat on the web or in the ChatGPT mobile app.
@@ -326,9 +314,6 @@ If offered, select **Sign in on web page instead** to sign in directly in the cl
 You don't need to select the browser separately. ChatGPT decides when to use it based on your request.
 
 Some websites block access. If that happens, ChatGPT will let you know and, when possible, try another way to complete the task.
-
-<a id="website-permissions-and-confirmations"></a>
-<a id="web-website-permissions-and-confirmations"></a>
 
 ## Security and user controls
 
@@ -345,9 +330,6 @@ You can also allow or block individual websites to override your default permiss
 Before ChatGPT asks you to sign in to any website, an additional review model checks the sign-in request and where your information will be entered for signs of phishing or deception. We test the agent against risks including prompt injection, phishing, and unintended actions.
 
 For full transparency, you'll see the website's address and a preview of its sign-in form, and you can inspect the live website before continuing. Credentials entered through the secure sign-in form go directly to the browser and are not visible to the model.
-
-<a id="browser-data"></a>
-<a id="web-browser-data"></a>
 
 ## Privacy and browser data
 

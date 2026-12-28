@@ -59,8 +59,6 @@ wired connection.
 For hardware diagrams, see the [Work Louder Codex Micro setup
 guide](https://worklouder.cc/openai-micro-setup).
 
-<a id="read-and-switch-tasks-with-agent-keys"></a>
-
 ## Read and switch chats with Agent Keys
 
 Each of the six frosted Agent Keys can follow a chat and light up to show its

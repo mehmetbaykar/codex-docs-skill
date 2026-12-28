@@ -35,9 +35,6 @@ asks you to connect your account before continuing:
 2. Connect Slack for the same workspace where you made the request.
 3. Return to the original Slack thread and mention `@ChatGPT` to retry.
 
-<a id="start-a-task"></a>
-<a id="start-a-chat"></a>
-
 ## Start a request
 
 1. In a channel where the app is enabled, mention `@ChatGPT` and describe the
@@ -61,8 +58,6 @@ Then follow up in that thread:
 
 Use an enabled public or private channel in your workspace. Slack Connect
 channels shared with another organization aren't supported by this flow.
-
-<a id="how-codex-chooses-an-environment-and-repo"></a>
 
 ## Run repository work in Codex Cloud
 
@@ -94,8 +89,6 @@ If no eligible shared environment is available, resolve the environment or
 access issue before retrying. For service access, see
 [Connect to services](https://learn.chatgpt.com/docs/environments/cloud-environments#connect-to-services)
 and [Environment variables and network secrets](https://learn.chatgpt.com/docs/environments/cloud-environments#configure-environment-variables-and-network-secrets).
-
-<a id="enterprise-data-controls"></a>
 
 ## Review approvals and results
 

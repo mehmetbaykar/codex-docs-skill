@@ -35,8 +35,6 @@ You can enable reviews before running a repository scan.
 
 > Illustration: PR review setup with reporting-api selected and the Enable PR reviews button.
 
-<a id="configure-security-review"></a>
-
 ## Configure Codex Security Review
 
 Repository settings apply to all pull requests selected by the **Review** policy.
@@ -83,8 +81,6 @@ including on public repositories or pull requests from contributors outside
 your workspace. The reporting threshold controls
 what Codex posts to GitHub. The full Codex Security Review report remains in
 Codex.
-
-<a id="request-a-security-review"></a>
 
 ## Request a Codex Security Review
 

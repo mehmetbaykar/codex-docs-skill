@@ -294,8 +294,6 @@ Use the sandbox helper to run a command under the same policies Codex uses inter
 
 #### macOS seatbelt
 
-<a id="linux-landlock"></a>
-
 #### Linux sandbox
 
 #### Windows
@@ -606,10 +604,6 @@ Expected: Codex updates the relevant memory settings for future sessions.
 Expected: Codex inserts the selected skill context so the next request follows
 that skill's instructions.
 
-<a id="import-claude-code-configuration-with-import"></a>
-<a id="import-claude-code-setup-with-import"></a>
-<a id="cli-import-claude-code-setup-with-import"></a>
-
 ### Import Claude Code or Cursor setup with `/import`
 
 1. Type `/import`.
@@ -622,9 +616,6 @@ the daemon or server. Wait until the current task finishes before starting an im
 
 For the desktop app workflow and supported artifact types, see [Import from
 another agent](https://learn.chatgpt.com/docs/import).
-
-<a id="clear-the-terminal-and-start-a-new-chat-with-clear"></a>
-<a id="clear-the-terminal-and-start-a-new-task-with-clear"></a>
 
 ### Clear the terminal and start a new chat with `/clear`
 
@@ -854,8 +845,6 @@ and files Git hasn't started tracking, so you can decide what to keep.
 
 Expected: Codex adds the file to the chat, ensuring follow-up turns reference it directly.
 
-<a id="start-a-new-conversation-with-new"></a>
-
 ### Start a new chat with `/new`
 
 1. Type `/new` and press Enter.
@@ -868,17 +857,12 @@ To name the new chat as you create it, run `/new bug bash`.
 
 Unlike `/clear`, `/new` doesn't clear the current terminal view first.
 
-<a id="rename-the-current-chat-with-rename"></a>
-<a id="rename-the-current-task-with-rename"></a>
-
 ### Rename the current chat with `/rename`
 
 1. Type `/rename <name>`, or type `/rename` to open the naming prompt.
 2. Enter a short name that will help you find the chat later.
 
 Expected: Codex updates the saved chat name without changing its transcript.
-
-<a id="resume-a-saved-conversation-with-resume"></a>
 
 ### Resume a saved chat with `/resume`
 
@@ -894,8 +878,6 @@ up where you left off, keeping the original history intact.
 To preview the selected chat, press `Ctrl`+` T ` in the picker.
 Click a thread link in the preview to read the linked chat's transcript.
 Clicking a thread link in an open chat switches to the linked chat.
-
-<a id="fork-the-current-conversation-with-fork"></a>
 
 ### Fork the current chat with `/fork`
 
@@ -916,8 +898,6 @@ desktop app. If the app isn't installed or running, Codex shows an error asking
 you to install or launch it.
 
 Expected: The desktop app opens the same saved chat so you can continue there.
-
-<a id="start-a-side-conversation-with-side"></a>
 
 ### Start a side chat with `/side`
 
@@ -1006,8 +986,6 @@ experimental Cloud connection. Enable `features.tui_multi_backend`, then use the
 host shortcut shown in a new chat’s composer to switch from Local to Cloud before
 sending your first prompt. In Cloud chats, you can send images, select a model
 and reasoning effort for the next turn, and archive or restore chats.
-
-<a id="switch-agent-threads-with-agent"></a>
 
 ### Switch agent threads with `/subagents`
 

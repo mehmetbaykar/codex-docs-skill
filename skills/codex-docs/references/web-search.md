@@ -12,8 +12,6 @@ untrusted input.
 In the ChatGPT desktop app, ask for current information in a chat. ChatGPT records
 search activity with the other tool calls in the transcript.
 
-<a id="app-research-a-topic-in-work"></a>
-
 ## Research a topic with deep research
 
 Use the Deep research plugin in the desktop app for an investigation across
@@ -31,8 +29,6 @@ Plugin availability depends on your account and workspace settings.
 In ChatGPT web, ask for current information or sources. Search results and
 citations appear in the chat when ChatGPT uses web search. Workspace
 settings can limit whether search is available.
-
-<a id="web-research-a-topic-in-work"></a>
 
 ## Research a topic with deep research
 

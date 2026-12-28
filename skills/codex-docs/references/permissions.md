@@ -461,8 +461,6 @@ for admin-enforced filesystem and network constraints.
 
 ## Scope and enforcement
 
-<a id="synced-work-and-environment-policy"></a>
-
 ### Local computer access with Work Cloud and environment policy
 
 Review the policy for each environment where Local computer access with Work Cloud runs:

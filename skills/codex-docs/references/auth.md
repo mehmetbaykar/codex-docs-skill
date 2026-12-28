@@ -12,8 +12,6 @@ Direct Bedrock access uses the
 
 ## OpenAI authentication
 
-<a id="sign-in-with-chatgpt"></a>
-
 Codex supports two ways for a person to sign in when using OpenAI models:
 
 - Sign in with ChatGPT for subscription access
@@ -70,8 +68,6 @@ authentication path when no valid session is available.
 
 On the signed-out screen, select **Sign in with ChatGPT**, then complete the
 browser flow.
-
-<a id="sign-in-with-an-api-key"></a>
 
 ### Sign in with an API key
 
@@ -167,8 +163,6 @@ If you log in using an email and password, you must set up MFA on your account b
 
 If your account supports more than one login method and one of them is email and password, you must set up MFA before accessing Codex, even if you sign in another way.
 
-<a id="login-caching"></a>
-
 ## Login caching
 
 When you sign in to the ChatGPT desktop app, Codex CLI, or IDE extension using either ChatGPT or an API key, your login details are cached and reused. The CLI and extension share the same cached login details. If you log out from either one, you'll need to sign in again the next time you start the CLI or extension.
@@ -176,9 +170,6 @@ When you sign in to the ChatGPT desktop app, Codex CLI, or IDE extension using e
 Codex caches login details locally in a plaintext file at `~/.codex/auth.json` or in your OS-specific credential store.
 
 For sign in with ChatGPT sessions, Codex refreshes tokens automatically during use before they expire, so active sessions usually continue without requiring another browser login.
-
-<a id="credential-storage"></a>
-<a id="enforce-a-login-method-or-workspace"></a>
 
 ## Credential storage
 

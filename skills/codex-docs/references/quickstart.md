@@ -21,8 +21,6 @@ see [Use ChatGPT for work](https://learn.chatgpt.com/docs/use-chatgpt-for-work).
 The models and tools you see in the message box depend on your plan and
 workspace settings.
 
-{/* prettier-ignore */}
-
 The ChatGPT desktop app is available for macOS, Windows, and Linux. Use it for
 projects, local files, longer tasks, and quick chats. For supported Linux
 distributions and package installation, see the

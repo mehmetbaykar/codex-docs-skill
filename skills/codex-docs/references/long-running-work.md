@@ -87,12 +87,6 @@ progress row lets you pause, resume, edit, or clear the goal while ChatGPT works
 
 > Illustration: ChatGPT desktop app goal progress controls above the composer
 
-<a id="start-a-goal"></a>
-<a id="define-what-done-means"></a>
-<a id="steer-a-running-goal"></a>
-<a id="run-goals-in-parallel"></a>
-<a id="related-docs"></a>
-
 ## Start a goal
 
 Type `/goal` in the ChatGPT desktop app, Codex CLI, or the IDE extension. The
@@ -130,8 +124,6 @@ runs to add context or adjust constraints.
 Use a side chat when you want a status recap or an explanation without
 interrupting the main chat. Pause the goal before you expect to lose
 connectivity, then resume it when you're ready for ChatGPT to continue.
-
-<a id="steer-a-running-task"></a>
 
 ## Steer running work
 

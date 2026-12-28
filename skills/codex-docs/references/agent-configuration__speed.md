@@ -42,17 +42,7 @@ usage rates, see
 
 With ChatGPT sign-in, you can also use Fast in the Codex CLI and IDE extension.
 
-<a
-id="astra-ultrafast"
-className="block scroll-mt-[var(--docs-scroll-offset)]"
-></a>
-
 ## Ultrafast mode
-
-<a
-id="gpt-62-speed-options"
-className="block scroll-mt-[var(--docs-scroll-offset)]"
-></a>
 
 On GPT-6.2 Astra and supported versions of GPT-6.2 Sol, Ultrafast generates
 tokens at up to 4.5 times the speed of Standard on the same model. For Sol,
@@ -75,8 +65,6 @@ for included usage, purchased credits, and eligible pay-as-you-go rates.
 GPT-6 Astra and GPT-6.1 Sol also support Ultrafast on Pro $500 and eligible
 Enterprise and Edu plans. In Codex, GPT-6 Astra generates tokens at up to
 eight times its Standard speed with Ultrafast.
-
-<a id="availability-and-billing-details"></a>
 
 ### Ultrafast plan and workspace requirements
 

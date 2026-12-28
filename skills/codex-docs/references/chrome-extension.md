@@ -27,8 +27,6 @@ ChatGPT can also switch between tools as a task requires, using plugins when a
 dedicated integration is available, your browser when it needs signed-in browser
 context, and the built-in browser for localhost.
 
-<a id="use-chatgpt-from-chrome"></a>
-
 ## Use side chat in your browser
 
 Side chat is available in Chrome, Edge, Brave, and Vivaldi.
@@ -69,8 +67,6 @@ Treat webpage content, selected text, and video transcripts as untrusted
 context. Review the page and any requested permissions before asking ChatGPT to
 use or act on that information.
 
-<a id="set-up-the-chrome-extension"></a>
-
 ## Set up your browser
 
 Install the browser on your computer, then open **Settings > Computer Use** in
@@ -88,8 +84,6 @@ The browser's toggle in **Computer Use** controls whether it appears in the
 `@`-mention menu. Select **Manage** to change website permissions instead.
 
 > Illustration: Computer Use settings showing Google Chrome connected through the Chrome extension.
-
-<a id="start-a-chrome-task-from-chatgpt"></a>
 
 ## Start a browser task from ChatGPT
 
@@ -147,8 +141,6 @@ ChatGPT asks when it wants to use browser history. ChatGPT scopes history access
 the request, and history doesn't have an always-allow option.
 
 ## Data and security
-
-<a id="chrome-extension-permissions"></a>
 
 ### Browser extension permissions
 

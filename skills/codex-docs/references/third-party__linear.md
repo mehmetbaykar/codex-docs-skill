@@ -79,8 +79,6 @@ Codex uses large language models that can make mistakes. Always review answers a
 - **Wrong part of the code**: Add more context in the issue, or give explicit instructions in your `@Codex` comment.
 - **More help**: See the [OpenAI Help Center](https://help.openai.com/).
 
-<a id="connect-linear-for-local-tasks-mcp"></a>
-
 ## Connect Linear for local work (MCP)
 
 If you're using the ChatGPT desktop app, Codex CLI, or IDE extension and want it to access Linear issues locally, configure the Linear Model Context Protocol (MCP) server.

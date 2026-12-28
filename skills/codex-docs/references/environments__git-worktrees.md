@@ -75,10 +75,6 @@ You can open your IDE to the worktree using the "Open" button in the header, use
 
 Remember, if you create a branch on a worktree, you can't check it out in any other worktree, including your local checkout.
 
-<a id="option-2-handing-a-thread-off-to-local"></a>
-<a id="option-2-handing-a-chat-off-to-local"></a>
-<a id="option-2-handing-a-task-off-to-local"></a>
-
 ### Option 2: Handing a chat off to Local
 
 If you want to bring a chat into the foreground, select **Hand off** in the chat header and move it to **Local**.
@@ -96,8 +92,6 @@ You can also go the other direction. If you're already working in Local and want
 Since Handoff uses Git operations, any files that are part of your `.gitignore` file won't move with the chat unless Codex copies them into a local managed worktree with `.worktreeinclude`.
 
 ## Advanced details
-
-<a id="codex-managed-and-permanent-worktrees"></a>
 
 ### Codex-managed worktrees
 
@@ -168,14 +162,10 @@ Yes. Codex creates managed worktrees under `$CODEX_HOME/worktrees` by
 default. To choose another location, open **Settings > Worktrees** and change
 **Worktree root**.
 
-<a id="can-i-move-a-chat-between-local-and-worktree"></a>
-
 Yes. Use **Hand off** in the chat header to move a chat between your local
 checkout and a worktree. Codex handles the Git operations needed to move the
 chat safely between environments. If you hand a chat back to a worktree later,
 Codex returns it to the same associated worktree.
-
-<a id="what-happens-to-chats-if-a-worktree-is-deleted"></a>
 
 Chats can remain in your history even if the underlying worktree directory is
 deleted. For Codex-managed worktrees, Codex saves a snapshot before deleting

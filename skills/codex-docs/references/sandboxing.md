@@ -104,8 +104,6 @@ the AppArmor unprivileged user namespace restriction with:
 sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
 ```
 
-<a id="synced-chatgpt-work"></a>
-
 #### Local computer access with Work Cloud
 
 For tasks using Local computer access with Work Cloud, OpenAI's cloud coordinates the conversation. Sandbox restrictions depend on where each step runs:
@@ -160,8 +158,6 @@ Depending on your configuration, the menu can include **Ask for approval**,
 custom permissions profiles.
 
 > Illustration: Codex approval mode selector in the IDE extension
-
-<a id="configure-defaults"></a>
 
 ## Configure defaults
 

@@ -69,8 +69,6 @@ Select the `campaign.yaml` link in Codex’s response to open the campaign defin
 - Under `target_http`, `default: deny` applies to requests that don’t match an `allow` rule. Here, a single rule with `methods: ["*"]` and `path_prefixes: [/]` permits every HTTP method on every path of the target.
 - `max_requests` and `max_duration` match the request and time limits you agreed to.
 
-{/* TODO: Publish a companion guide to the Daybreak Red Team campaign configuration schema and link it here. Cover targets, request rules, limits, and source files. */}
-
 In the billing example, `seed_paths` tells Daybreak to start at `/invoices`. It can follow the workflow to other endpoints, such as `/exports`, as it tests whether Alice and Bob can access each other’s invoices.
 
 > Illustration: The campaign allows all HTTP methods on every path of api.example.com, with a limit of 500 requests in 30 minutes.

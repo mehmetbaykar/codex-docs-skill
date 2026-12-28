@@ -44,8 +44,6 @@ A skill is a directory with a `SKILL.md` file plus optional scripts and referenc
   - agents/
     - openai.yaml: Optional: appearance and dependencies
 
-<a id="how-codex-uses-skills"></a>
-
 ## How ChatGPT and Codex use skills
 
 ChatGPT and Codex can activate skills in two ways:
@@ -115,8 +113,6 @@ Skill instructions for ChatGPT or Codex to follow.
 ```
 
 Codex detects skill changes automatically. If an update doesn't appear, restart Codex.
-
-<a id="where-to-save-skills"></a>
 
 ## Where Codex loads local skills
 

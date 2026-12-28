@@ -48,8 +48,6 @@ also requires `bedrock:InvokeModel` on the account's default project. See AWS's 
 
 ## Set up Codex with Amazon Bedrock
 
-<a id="configure-the-provider"></a>
-
 ### Choose Amazon Bedrock as your provider
 
 If Codex already uses your AWS credentials for Bedrock, [verify your connection](#verify-your-connection). For first-time setup or a signed-out CLI session:
@@ -91,10 +89,6 @@ For hosted web search in Codex, use [Bedrock
 Mantle](#use-mantle-for-hosted-web-search) (`amazon-bedrock`). The Codex
 Runtime provider (`amazon-bedrock-runtime`) doesn't support hosted web search.
 
-<a id="authentication-options"></a>
-
-<a id="authenticate-to-amazon-bedrock"></a>
-
 #### Configure AWS credentials
 
 Local tasks in ChatGPT and Codex support two Bedrock authentication paths.
@@ -102,8 +96,6 @@ They check them in this order:
 
 1. Bedrock API key.
 2. AWS SDK credential chain.
-
-<a id="option-1-bedrock-api-key"></a>
 
 ##### Bedrock API key
 
@@ -122,8 +114,6 @@ $env:AWS_BEARER_TOKEN_BEDROCK = "<your-bedrock-api-key>"
 $env:AWS_REGION = "us-east-2"
 ```
 
-<a id="option-2-aws-sdk-credentials"></a>
-
 ##### Shared AWS configuration files
 
 Configure the shared AWS `config` and `credentials` files:
@@ -131,8 +121,6 @@ Configure the shared AWS `config` and `credentials` files:
 ```shell
 aws configure
 ```
-
-<a id="environment-variables"></a>
 
 ##### AWS access keys
 
@@ -196,8 +184,6 @@ configuration file. The built-in provider supplies its own model catalog.
 When switching endpoints, change the provider and any explicit model ID together.
 
 Model availability varies by AWS Region. Refer to AWS [Regional availability by models](https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html#model-regions-openai).
-
-<a id="verify-setup"></a>
 
 ### Verify your connection
 

@@ -79,8 +79,6 @@ Select one finding from a scan whose target is a Git revision
 (`git_revision`). Commit-diff scans don't qualify. Have the package name,
 ecosystem, and affected versions ready.
 
-<a id="review-the-proposed-write"></a>
-
 ## Review the issue or advisory
 
 1. Check the source scan, selected findings, and signed-in account. Confirm
@@ -94,8 +92,6 @@ ecosystem, and affected versions ready.
    Remove credentials, private evidence, and unnecessary exploit details.
 4. Approve the preview in the Codex conversation before Codex creates or
    updates an item. If the preview changes, review and approve it again.
-
-<a id="verify-the-tracked-item"></a>
 
 Save the issue ID or link the tracker returns, even if Codex can't reopen the
 issue. For a new advisory, Codex checks that the draft matches what you

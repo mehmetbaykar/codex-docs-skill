@@ -16,8 +16,6 @@ Use environments to control what Codex installs and runs during cloud chats. For
 
 Configure environments in [Codex settings](https://chatgpt.com/codex/settings/environments).
 
-<a id="how-codex-cloud-tasks-run"></a>
-
 ## How Codex cloud chats run
 
 When you submit a task:

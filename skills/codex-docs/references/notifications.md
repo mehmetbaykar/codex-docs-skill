@@ -28,8 +28,6 @@ Use the view's options to choose which chats appear. Depending on your current
 surface, the options can include **Work**, **Chat**, **Pinned**, and
 **Scheduled**. You can also select **Mark all as read** to clear unread items.
 
-<a id="follow-task-activity-with-a-pet"></a>
-
 ### Follow chat activity with a pet
 
 In the ChatGPT desktop app, a floating pet is another way to follow chat
@@ -52,8 +50,6 @@ For terminal and external notifications, see
 [Notifications](https://learn.chatgpt.com/docs/config-file/config-advanced#notifications) in the
 advanced configuration guide. You can choose when the TUI emits a notification
 and whether Codex runs an external program when a turn completes.
-
-<a id="follow-task-activity-in-the-ide"></a>
 
 ## Follow chat activity in the IDE
 

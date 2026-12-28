@@ -38,8 +38,6 @@ To connect Codex to a project on an SSH host, see
 
 > Illustration: Mobile connection setup screen in the ChatGPT mobile app
 
-<a id="before-you-set-up-remote"></a>
-
 ## Before you set up mobile access
 
 Remote access supports hosts running the ChatGPT desktop app on macOS and
@@ -61,8 +59,6 @@ Make sure you have:
 
 If you use Codex through a ChatGPT workspace, your admin may need to enable
 Remote Control access before you can connect from your phone.
-
-<a id="set-up-remote"></a>
 
 ## Set up mobile access
 
@@ -227,10 +223,6 @@ OpenSSH, and ignores pattern-only hosts.
    choose a remote project folder.
 
 > Illustration: Connections SSH list with three remote hosts.
-
-<a id="hand-off-a-thread-between-hosts"></a>
-<a id="hand-off-a-chat-between-hosts"></a>
-<a id="hand-off-a-task-between-hosts"></a>
 
 ## Hand off a chat between hosts
 

@@ -71,8 +71,6 @@ allowance and reset times.
 
 ## Included usage
 
-<a id="what-are-the-usage-limits-for-my-plan"></a>
-
 The number of messages you can send depends on the model used, size and
 complexity of your tasks, and whether you run them locally or in the cloud.
 Small scripts or routine functions may consume only a fraction of your
@@ -211,8 +209,6 @@ for supported models, plan eligibility, and administrator controls.
 
 ## Token rates
 
-<a id="what-are-tokens-and-credits"></a>
-
 Tokens are small units of information that ChatGPT reads and writes. Your
 prompt, files, chat history, tool results, and ChatGPT's response all
 use tokens.
@@ -339,8 +335,6 @@ can purchase additional workspace credits to continue working.
 
 All users may also run extra local chats using an API key, with usage charged at
 [standard API rates](https://platform.openai.com/docs/pricing).
-
-<a id="image-generation-usage-limits"></a>
 
 ### How does image generation count toward usage limits?
 

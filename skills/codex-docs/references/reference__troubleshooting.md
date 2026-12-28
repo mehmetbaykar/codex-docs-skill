@@ -30,9 +30,6 @@ project using the **Add new project** button next to **Chats** or using
 
 `Cmd`+`O`.
 
-<a id="find-archived-threads"></a>
-<a id="find-archived-tasks"></a>
-
 ### Find archived chats
 
 Archived chats can be found in [Settings](codex://settings). When you unarchive
@@ -55,8 +52,6 @@ the same workspace, and keep it online and connected. If you started a turn
 while the computer was offline, it may be running in a cloud container without
 access to those files.
 
-<a id="a-turn-stopped-after-local-computer-access-was-turned-off"></a>
-
 ### A turn stopped after Local computer access with Work Cloud was turned off
 
 If you still have Work access, send a new message in the existing cloud
@@ -65,9 +60,6 @@ conversation. The new turn can use Work Cloud, but it cannot use local files.
 ### Automated policy updates are missing
 
 Use the policy API to manage Global settings. To manage Local or Codex Cloud settings, use the Agent Security UI. Existing Global API workflows remain available after migration. Test your scripts and Terraform integrations, and confirm that policy assignments and ordering are unchanged.
-
-<a id="only-some-threads-appear-in-the-sidebar"></a>
-<a id="only-some-tasks-appear-in-the-sidebar"></a>
 
 ### Only some chats appear in the sidebar
 
@@ -99,8 +91,6 @@ Depending on your task, Codex may need to navigate the file system. Certain
 directories on macOS, including Music, Downloads, or Desktop, require
 additional approval from the user. If Codex needs to read your home directory,
 macOS prompts you to approve access to those folders.
-
-<a id="automations-create-many-worktrees"></a>
 
 ### Scheduled tasks create many worktrees
 

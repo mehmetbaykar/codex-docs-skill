@@ -41,8 +41,6 @@ The IDE extension treats the folder or workspace open in your IDE as the local
 project. In a multi-root workspace, select the workspace root for the chat. The
 extension doesn't expose the ChatGPT Projects view from the web or desktop app.
 
-<a id="work-in-a-project"></a>
-
 ## Work in a project
 
 The **Projects** view brings ChatGPT projects and local projects into one place.
@@ -83,11 +81,6 @@ The current selection and open files provide context for the current turn. Keep
 durable project guidance in `AGENTS.md` or checked-in documentation so it is
 available to future chats.
 
-<a id="manage-project-threads"></a>
-<a id="organize-projects-and-chats"></a>
-
-<a id="organize-projects-and-tasks"></a>
-
 ## Organize projects and chats
 
 Keep active work visible and move finished work out of the way:
@@ -109,8 +102,6 @@ Pinning doesn't add context or change what ChatGPT can access. It only changes
 where the project or chat appears in the sidebar.
 
 Restore archived chats from **Settings > Archived chats**.
-
-<a id="organize-projects-and-tasks-1"></a>
 
 ## Organize projects and chats
 
@@ -163,8 +154,6 @@ protected only by that PIN.
 See [Using locked chats](https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt)
 for availability, sharing, files, memory, and PIN settings.
 
-<a id="use-local-projects-for-folders-and-codebases"></a>
-
 ## Use local projects for folders and codebases
 
 To use an approved project folder while you [continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices),
@@ -208,18 +197,12 @@ attached.
 Projects and worktrees organize work, but the [sandbox](https://learn.chatgpt.com/docs/sandboxing)
 enforces what local commands can read, change, or access over the network.
 
-<a id="start-without-a-project"></a>
-
-<a id="start-a-task-without-a-project"></a>
-
 ## Start a chat without a project
 
 In Codex, select **New chat** beside **Recents** to start without a project.
 Use this for self-contained work that doesn't need shared project files,
 instructions, or folder access. Create a project first when several chats will
 depend on the same context.
-
-<a id="start-a-task-without-a-project-1"></a>
 
 ## Start a chat without a project
 
@@ -229,12 +212,6 @@ files, instructions, or sources.
 If the work grows, move it into a project and use clear chat names for each
 outcome. A project can hold parallel chats for research, drafting, review, and
 follow-up without mixing every message into one context.
-
-<a id="start-a-chat"></a>
-<a id="start-a-standalone-chat"></a>
-
-<a id="use-quick-chat-for-a-quick-conversation"></a>
-<a id="use-quick-chat-for-a-quick-question"></a>
 
 ## Ask a quick question in ChatGPT
 

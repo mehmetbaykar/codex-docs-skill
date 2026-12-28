@@ -94,12 +94,6 @@ GPT-6.3 Astra. On Plus, the Astra options are **Light** and **Medium**.
 The models and settings you see depend on your plan, workspace, and rollout.
 You can adjust the effort again before sending a follow-up.
 
-<a id="recommended-models"></a>
-<a id="other-models"></a>
-<a id="deprecated-codex-models"></a>
-<a id="configure-your-default-local-model"></a>
-<a id="choose-a-model-for-cloud-tasks"></a>
-
 ## Recommended models
 
 If [GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) appears in your model picker,
@@ -112,18 +106,7 @@ computer use. Luna suits focused, repeatable tasks.
 
 For more about model availability, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) in the Help Center.
 
-<a id="app-compare-models"></a>
-
-<a id="gpt-61-sol"></a>
-<a id="gpt-6.1-sol"></a>
-
 ### Additional models
-
-<a
-id="gpt-61-terra"
-data-codex-legacy-anchor
-className="block scroll-mt-24"
-></a>
 
 To increase the context window for GPT-6.3 Astra or GPT-6.2 Sol in Codex,
 set `model_context_window` in
@@ -132,14 +115,6 @@ The setting supports up to 872,000 tokens for either model.
 
 See [supported plans and clients](https://learn.chatgpt.com/docs/pricing#feature-availability),
 [credit rates](https://learn.chatgpt.com/docs/pricing#token-rates), and [ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
-
-<a id="choosing-sol-terra-and-luna"></a>
-
-<a id="choosing-astra-sol-and-luna"></a>
-<a id="app-choosing-astra-sol-and-luna"></a>
-<a id="web-choosing-astra-sol-and-luna"></a>
-<a id="cli-choosing-astra-sol-and-luna"></a>
-<a id="ide-choosing-astra-sol-and-luna"></a>
 
 ## Choosing a model
 

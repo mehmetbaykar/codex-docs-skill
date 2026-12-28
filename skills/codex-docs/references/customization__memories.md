@@ -43,13 +43,6 @@ CLI.
 feature that turns activity across allowed apps and websites into memories and
 a timeline that ChatGPT and Codex can reference.
 
-<a id="how-memories-work"></a>
-<a id="memory-storage"></a>
-<a id="control-memories-per-thread"></a>
-<a id="control-memories-per-chat"></a>
-<a id="control-memories-per-task"></a>
-<a id="review-memories"></a>
-
 ## How local Codex memories work
 
 After you enable memories, Codex can turn useful context from eligible prior
@@ -86,8 +79,6 @@ Treat these files as generated state. You can inspect them when troubleshooting
 or before sharing your Codex home directory, but don't rely on editing them by
 hand as your primary control surface.
 
-<a id="control-local-memories-per-task"></a>
-
 ## Control local memories per chat
 
 In the ChatGPT desktop app and Codex TUI, use `/memories` to control memory behavior for
@@ -102,9 +93,6 @@ Chat-level choices don't change your global memory settings.
 Don't store secrets in memories. Codex redacts secrets from generated memory
 fields, but you should still review memory files before sharing your Codex home
 directory or generated memory artifacts.
-
-<a id="enable-memories"></a>
-<a id="configuration"></a>
 
 ## Configure local memories
 

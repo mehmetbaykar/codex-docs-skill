@@ -120,8 +120,6 @@ ChatGPT web uses remote MCP tools through plugins. If you already have a server,
 
 Choose your surface to see its setup and configuration options.
 
-<a id="supported-mcp-features"></a>
-
 The ChatGPT desktop app, Codex CLI, and IDE extension support MCP servers and
 share MCP configuration for the same Codex host.
 
@@ -229,8 +227,6 @@ for a searchable list of every supported MCP option.
 
 Configure each MCP server with a `[mcp_servers.<server-name>]` table in the configuration file.
 
-<a id="stdio-servers"></a>
-
 #### STDIO servers
 
 - `command` (required): The command that starts the server.
@@ -248,8 +244,6 @@ env_vars = ["LOCAL_TOKEN", { name = "REMOTE_TOKEN", source = "remote" }]
 String entries and `source = "local"` read from Codex's local environment.
 `source = "remote"` reads from the remote executor environment and requires
 remote MCP stdio.
-
-<a id="streamable-http-servers"></a>
 
 #### Streamable HTTP servers
 

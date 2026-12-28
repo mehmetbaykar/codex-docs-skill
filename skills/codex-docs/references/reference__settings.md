@@ -64,8 +64,6 @@ visible without a pet.
 See [Pets](https://learn.chatgpt.com/docs/pets?surface=app) to start chats, use voice, follow
 activity, or create your own pet.
 
-<a id="browser-use"></a>
-
 ## Browser
 
 Use these settings to install or enable the bundled Browser plugin, set up the
@@ -101,16 +99,10 @@ In **Personalization**, turn on **Enable Codex memories**, where available, to
 carry useful context from past chats into future work. See [Memories](https://learn.chatgpt.com/docs/customization/memories)
 for setup, storage, and controls for individual chats.
 
-<a id="archived-tasks"></a>
-
 ## Archived chats
 
 The **Archived chats** section lists archived chats with dates and project
 context. Use **Unarchive** to restore a chat.
-
-<a id="keep-an-app-task-near-your-work"></a>
-<a id="keep-an-app-chat-near-your-work"></a>
-<a id="keep-a-task-near-your-work"></a>
 
 ## Keep a chat near your work
 

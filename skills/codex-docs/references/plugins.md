@@ -25,9 +25,9 @@ Plugins marked **Desktop only** require the ChatGPT desktop app. You can discove
 but you must open the ChatGPT desktop app to install and use them. They aren't
 available on mobile.
 
-{"For help installing and using plugins, see "}
-[{"Plugins in ChatGPT and Codex"}](https://help.openai.com/articles/20001256)
-{" in the Help Center."}
+For help installing and using plugins, see
+[Plugins in ChatGPT and Codex](https://help.openai.com/articles/20001256)
+ in the Help Center.
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
 can use plugins in ChatGPT or Codex. Installed plugins can
@@ -40,8 +40,6 @@ service before its tools become available.
 In Codex CLI, enter `/plugins` to open the plugin browser. Install a plugin from
 a configured marketplace, then start a new session before using its bundled
 skills or tools.
-
-<a id="plugin-directory-in-the-ide-extension"></a>
 
 ### Use plugins from a supported surface
 
@@ -124,8 +122,6 @@ If a plugin is missing or a tool can't complete the task, review these settings.
 
 ## Use and install plugins
 
-<a id="plugin-directory-in-the-codex-app"></a>
-
 ### Universal plugin directory
 
 ChatGPT and Codex use the same public plugin catalog. On the web or in the
@@ -185,8 +181,6 @@ Type `@` to invoke the plugin or one of its bundled skills explicitly.
 Use this when you want to be specific about which plugin or skill ChatGPT
 should use. See [Skills & Plugins](https://learn.chatgpt.com/docs/skills-and-plugins).
 
-<a id="bring-your-own-plugins-in-sites"></a>
-
 ### Plugins in Sites
 
 Use plugins in Sites to build a Site that uses each
@@ -233,8 +227,6 @@ web or mobile, Codex CLI, or the IDE extension.
 In managed workspaces, administrators can disable Apple Messages through the
 existing Computer Use control.
 
-<a id="plugin-directory-in-codex-cli"></a>
-
 ### Plugin browser in Codex CLI
 
 In Codex CLI, run the following command to open the plugin browser:
@@ -248,8 +240,6 @@ The CLI plugin browser groups plugins by marketplace. Use the marketplace tabs
 to switch sources, open a plugin to inspect details, install or uninstall
 marketplace entries, and press `Space` on an installed plugin to turn it
 on or off.
-
-<a id="api-key-availability"></a>
 
 ### API key availability
 

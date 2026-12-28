@@ -18,8 +18,6 @@ configurations and instructions for different tasks.
 
 ChatGPT exposes subagent workflows and activity to eligible accounts.
 
-<a id="custom-agents"></a>
-
 Current Codex releases enable subagent workflows by default. Subagent activity
 appears in the ChatGPT desktop app, Codex CLI, and the IDE extension.
 

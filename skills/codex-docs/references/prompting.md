@@ -6,8 +6,6 @@ path: /docs/prompting
 
 # Prompting
 
-<a id="prompts"></a>
-
 ## Prompting overview
 
 Prompting is how you tell ChatGPT what you want to know, make, or change. A prompt
@@ -40,8 +38,6 @@ Put the decisions and next steps first.
 This prompt explains what to create and who will read it. Describe a process when
 the process itself matters. Otherwise, leave ChatGPT room to search, compare
 information, and adjust its approach.
-
-<a id="context"></a>
 
 ## Add useful context
 
@@ -187,11 +183,6 @@ so you can review and edit it before sending the prompt.
 
 > Illustration: Voice dictation indicator in the composer with a transcribed prompt
 
-<a id="threads"></a>
-<a id="chats"></a>
-
-<a id="prompting-examples-for-chat"></a>
-
 ## Ask for a quick answer
 
 Use **Instant** for questions, ideas, drafts, and everyday decisions. Start with the
@@ -226,11 +217,6 @@ Plan five weekday dinners that take less than 30 minutes. Avoid peanuts, reuse
 ingredients across meals, and finish with one consolidated shopping list.
 ```
 
-<a id="prompting-for-work"></a>
-<a id="prompting-in-work-mode"></a>
-
-<a id="prompting-for-chatgpt-work"></a>
-
 ## Give ChatGPT a multi-step task
 
 Consider a higher [reasoning setting](https://learn.chatgpt.com/docs/get-started-with-chatgpt#choose-how-you-want-to-work)
@@ -240,11 +226,6 @@ sequence of steps, or produce a file you want to use.
 Describe the result you need, provide the source material, name
 the audience, and explain how you'll review the work. Ask ChatGPT to plan,
 gather the needed information, create files, and check them before it finishes.
-
-<a id="use-work-efficiently"></a>
-<a id="use-work-mode-efficiently"></a>
-
-<a id="use-chatgpt-work-efficiently"></a>
 
 ### Scope the task
 
@@ -297,8 +278,6 @@ reliable, [schedule a task inside that chat](https://learn.chatgpt.com/docs/auto
 Create a standalone scheduled task instead when each scheduled run should start
 a new chat.
 
-<a id="use-editor-context"></a>
-
 ## Prompting Codex
 
 Use Codex when you want ChatGPT to work with code, a codebase, or developer tools.
@@ -309,8 +288,6 @@ change.
 Start with [GPT-6.2 Sol](https://learn.chatgpt.com/docs/models?surface=app#app-gpt-62-sol) for everyday coding.
 For a bug that spans several services, try [GPT-6.3 Astra](https://learn.chatgpt.com/docs/models?surface=app#app-gpt-63-astra)
 and ask it to trace the failure, fix it, and verify the result.
-
-<a id="goal-mode"></a>
 
 For a multi-step task, enter `/plan` in the app composer when you want Codex to
 investigate and propose an approach before editing. When [Goal mode](https://learn.chatgpt.com/docs/long-running-work)

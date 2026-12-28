@@ -184,8 +184,6 @@ changes and rerun the relevant tests before pushing a fix.
 Available diagnostics depend on the check provider. For third-party CI,
 Codex can use the status and output reported to GitHub.
 
-<a id="start-a-review"></a>
-
 ## Review local changes
 
 Codex's built-in `/review` command reviews changes in your Git checkout, while

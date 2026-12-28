@@ -10,8 +10,6 @@ Use these options when you need more control over providers, policies, and integ
 
 For background on project guidance, reusable capabilities, custom slash commands, subagent workflows, and integrations, see [Customization](https://learn.chatgpt.com/docs/customization/overview). For configuration keys, see [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference).
 
-<a id="applying-these-examples-to-synced-work"></a>
-
 ## Applying these examples to Local computer access with Work Cloud
 
 These examples describe Codex configuration. Check the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) before adapting them for Local computer access with Work Cloud.

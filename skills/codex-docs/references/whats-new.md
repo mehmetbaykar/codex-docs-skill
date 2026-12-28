@@ -127,8 +127,6 @@ available on Pro $500 and eligible Enterprise and Edu plans.
 
 ## [DevDay 2026](https://learn.chatgpt.com/docs/whats-new/devday-2026)
 
-<a id="devday-roundup-title" />
-
 ### Meet your dot
 
 Give your dot ongoing responsibility. Dots keep making progress between conversations and are rolling out gradually to eligible accounts.
@@ -925,8 +923,6 @@ links to newly created tasks. Read the
 
 ## July 6–10, 2026
 
-<a id="take-on-ambitious-work-with-chatgpt-work"></a>
-
 ### Take on ambitious work in ChatGPT
 
 [ChatGPT Work](https://learn.chatgpt.com/docs/use-chatgpt-for-work) in ChatGPT can gather context from
@@ -988,8 +984,6 @@ the EEA, the United Kingdom, and Switzerland, and requires Computer Use.
 
 [Watch: Record & Replay in Codex](https://www.youtube.com/watch?v=ZK3JhU73W18)
 
-<a id="continue-a-task-on-another-host"></a>
-
 ### Continue a chat on another host
 
 [Chat handoff](https://learn.chatgpt.com/docs/remote-connections#hand-off-a-chat-between-hosts)
@@ -1045,8 +1039,6 @@ New migration flows can import supported setup from other coding agents during
 onboarding. The Codex app also added `/init` for creating project instructions,
 plus improved plugin management, browser diagnostics, and completed-chat
 summaries.
-
-<a id="set-up-codex-tasks-from-ios"></a>
 
 ### Set up Codex chats from iOS
 
@@ -1246,8 +1238,6 @@ verification part of the same task as the code change.
 
 [Watch: Codex for (almost) everything](https://www.youtube.com/watch?v=Lm7-yFZ5fZQ)
 
-<a id="start-with-a-task-and-keep-it-moving"></a>
-
 ### Start with a chat and keep it moving
 
 [Standalone chats](https://learn.chatgpt.com/docs/projects#start-without-a-project) made it
@@ -1350,8 +1340,6 @@ available for developers who preferred a Linux environment.
 > Illustration: Codex app running natively on Windows
 
 [Watch: The Codex app is now on Windows](https://www.youtube.com/watch?v=8hNcRChDrNk)
-
-<a id="move-tasks-between-local-and-worktree"></a>
 
 ### Move chats between Local and Worktree
 

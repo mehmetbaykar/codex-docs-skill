@@ -18,8 +18,6 @@ A plugin is a reusable package that helps ChatGPT do a task. It can include apps
 
 > Illustration: A plugin can contain apps, skills, or both. Apps connect your tools. Skills guide the work.
 
-{/* prettier-ignore */}
-
 [Apps](https://help.openai.com/en/articles/11487775) connect ChatGPT to other services. [Skills](https://learn.chatgpt.com/docs/skills-and-plugins#use-skills-for-repeatable-work) provide instructions for a task, such as summarizing a document in a consistent format.
 
 - **Find a document (app):** Search a connected service for a file you have access to.

@@ -40,25 +40,6 @@ ChatGPT web or the desktop app to create and manage scheduled tasks. The IDE
 extension can help you prepare and test a prompt, skill, or workspace change
 first.
 
-<a id="managing-tasks"></a>
-<a id="ask-codex-to-create-or-update-automations"></a>
-<a id="ask-chatgpt-to-create-or-update-scheduled-tasks"></a>
-<a id="thread-automations"></a>
-<a id="scheduled-tasks-in-threads"></a>
-<a id="scheduled-tasks-in-chats"></a>
-<a id="schedule-work-from-a-task"></a>
-<a id="schedule-a-task-inside-a-chat"></a>
-<a id="test-automations"></a>
-<a id="test-scheduled-tasks"></a>
-<a id="worktree-cleanup-for-automations"></a>
-<a id="worktree-cleanup-for-scheduled-tasks"></a>
-<a id="permissions-and-security-model"></a>
-<a id="examples"></a>
-<a id="automatically-create-new-skills"></a>
-<a id="stay-up-to-date-with-your-project"></a>
-<a id="combining-automations-with-skills-to-fix-your-own-bugs"></a>
-<a id="combining-scheduled-tasks-with-skills-to-fix-your-own-bugs"></a>
-
 ## Manage scheduled tasks on the web
 
 Open **Scheduled** to review task status and recent runs. Use a standalone scheduled task

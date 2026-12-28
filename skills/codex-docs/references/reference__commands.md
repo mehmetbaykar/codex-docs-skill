@@ -256,8 +256,6 @@ under **Settings > Appshots**.
 On Linux, experimental native Wayland can affect shortcut support. See the
 [Linux desktop app guide](https://learn.chatgpt.com/docs/linux/linux-app#wayland-support).
 
-<a id="search-past-tasks-and-find-in-a-task"></a>
-
 ## Search past chats and find in a chat
 
 Use **Search chats** to reopen a past chat. Search chats doesn't have a default
@@ -296,8 +294,6 @@ Use these canonical forms when you create links. The sections below list the ful
 | `codex://plugins/<plugin-name>?marketplacePath=<absolute-marketplace-path>` | A local plugin detail page from a local marketplace.    |
 | `codex://pets/install?name=<pet-name>&imageUrl=<https-image-url>`           | The pet install flow.                                   |
 
-<a id="tasks"></a>
-
 ### Chats
 
 Use these links when you need to open an existing local chat or start a new one.
@@ -318,8 +314,6 @@ For `codex://threads/new` or `codex://new`, add any of these query parameters as
 | `originUrl=<git-remote-url>` | No       | Matches one of your current workspace roots by Git remote URL. If `path` is also present, Codex resolves `path` first.                                        |
 
 Example: [Show me some fun stats about how I've been using Codex](codex://threads/new?prompt=Show%20me%20some%20fun%20stats%20about%20how%20I%27ve%20been%20using%20Codex)
-
-<a id="start-a-task-with-a-plugin"></a>
 
 #### Start a chat with a plugin
 
