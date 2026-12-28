@@ -26,15 +26,21 @@ CHATGPT_ONLY_PATHS = (
     "/docs/appshots",
     "/docs/artifacts-viewer",
     "/docs/dots",
+    "/docs/features/skydive",
+    "/docs/get-started-with-chatgpt",
     "/docs/get-started-with-work",
     "/docs/image-generation",
+    "/docs/migrate-custom-gpts",
     "/docs/personalize",
     "/docs/pets",
+    "/docs/sign-in-with-chatgpt",
     "/docs/sites",
     "/docs/space",
     "/docs/use-chatgpt",
+    "/docs/use-chatgpt-for-work",
     "/docs/visualizations",
     "/docs/web",
+    "/docs/whats-new/november-2-6-2026",
 )
 CHATGPT_ONLY_PREFIXES = (
     "/docs/dots/",
@@ -164,7 +170,6 @@ PRODUCT = Product(
             path_prefix="/docs",
             fetch="markdown",
             mdx=True,
-            root_filename="codex",
         ),
         Section(
             key="use-cases",
@@ -187,10 +192,13 @@ PRODUCT = Product(
     alternate_hosts=("developers.openai.com",),
     excluded_prefixes=("/docs/enterprise/", *CHATGPT_ONLY_PREFIXES),
     excluded_paths=(
-        # Aggregate exports rather than individual documentation pages.
+        # Aggregate exports and gallery index pages without .md twins, plus a dead sitemap entry.
         "/docs/codex-manual",
         "/docs/llms-full",
+        "/docs/screenshot-review",
         "/docs/videos",
+        "/use-cases/all",
+        "/use-cases/collections",
         *CHATGPT_ONLY_PATHS,
     ),
     map_path=map_legacy_path,

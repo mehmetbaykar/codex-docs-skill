@@ -19,7 +19,6 @@ def page_for(path: str) -> dm.Page:
 @pytest.mark.parametrize(
     ("url", "expected"),
     [
-        (f"{BASE}/docs", "/docs"),
         (f"{BASE}/docs/hooks", "/docs/hooks"),
         (f"{BASE}/docs/cli/features", "/docs/cli/features"),
         (f"{BASE}/docs/app", "/docs/app"),
@@ -36,11 +35,15 @@ def test_keeps_codex_pages(url: str, expected: str) -> None:
 @pytest.mark.parametrize(
     "url",
     [
+        f"{BASE}/docs",
         f"{BASE}/docs/enterprise/admin",
+        f"{BASE}/docs/screenshot-review",
         f"{BASE}/docs/videos",
         f"{BASE}/docs/codex-manual",
         f"{BASE}/docs/llms-full.txt",
         f"{BASE}/use-cases",
+        f"{BASE}/use-cases/all",
+        f"{BASE}/use-cases/collections",
         f"{BASE}/pricing",
         "https://example.com/docs/hooks",
         f"{BASE}/docs/hooks?surface=cli",
@@ -55,11 +58,17 @@ def test_drops_out_of_scope_urls(url: str) -> None:
     [
         "/docs/dots",
         "/docs/dots/channels",
+        "/docs/features/skydive",
+        "/docs/get-started-with-chatgpt",
+        "/docs/migrate-custom-gpts",
         "/docs/space/pages",
         "/docs/sites/creating-a-site",
         "/docs/pets",
         "/docs/image-generation",
+        "/docs/sign-in-with-chatgpt",
+        "/docs/use-chatgpt-for-work",
         "/docs/whats-new/dots-october-28-2026",
+        "/docs/whats-new/november-2-6-2026",
     ],
 )
 def test_drops_chatgpt_only_sections(path: str) -> None:
@@ -79,7 +88,6 @@ def test_llms_query_variants_collapse_to_one_page() -> None:
     [
         ("/docs/hooks", "hooks.md"),
         ("/docs/cli/features", "cli__features.md"),
-        ("/docs", "codex.md"),
         ("/use-cases/agent-friendly-clis", "use-cases__agent-friendly-clis.md"),
         ("/guides/best-practices", "guides__best-practices.md"),
     ],

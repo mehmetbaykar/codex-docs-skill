@@ -2,7 +2,7 @@
 
 An unofficial mirror of the [OpenAI Codex documentation](https://learn.chatgpt.com/docs), recipes, and guides, packaged as an [Agent Skill](https://agentskills.io) so coding agents read the docs locally instead of searching the web. A GitHub Action refreshes the mirror every 3 hours.
 
-The skill lives in `skills/codex-docs/`. The repository is also a plugin, `codex-docs`, for Claude Code, Codex, and Cursor.
+The skill lives in `skills/codex-docs/`. The repository is also a plugin, `codex-docs`, for Claude Code, Codex, and Grok Build.
 
 ## Install
 
@@ -11,14 +11,14 @@ The skill lives in `skills/codex-docs/`. The repository is also a plugin, `codex
 | Any agent that reads Agent Skills | `npx skills add mehmetbaykar/codex-docs-skill` |
 | Claude Code | `/plugin marketplace add mehmetbaykar/codex-docs-skill`, then `/plugin install codex-docs@codex-docs-skill` |
 | Codex | `codex plugin marketplace add mehmetbaykar/codex-docs-skill`, then `codex plugin add codex-docs@codex-docs-skill` |
-| Cursor | In **Customize**, choose **From GitHub Repository** and enter `https://github.com/mehmetbaykar/codex-docs-skill`, then install `codex-docs` |
+| Grok Build | In **Customize**, choose **From GitHub Repository** and enter `https://github.com/mehmetbaykar/codex-docs-skill`, then install `codex-docs` |
 
 ## Use
 
 Ask a Codex question and the agent picks up the skill on its own, or call it with a topic:
 
 - Codex: `$codex-docs hooks`
-- Claude Code and Cursor: `/codex-docs hooks` (as a Claude Code plugin, also `/codex-docs:codex-docs hooks`)
+- Claude Code and Grok Build: `/codex-docs hooks` (as a Claude Code plugin, also `/codex-docs:codex-docs hooks`)
 
 With no topic, the skill shows what the mirror covers. [`skills/codex-docs/SKILL.md`](skills/codex-docs/SKILL.md) holds the instructions the agent follows.
 
@@ -29,7 +29,7 @@ With no topic, the skill shows what the mirror covers. [`skills/codex-docs/SKILL
 | `npx skills` | `npx skills update codex-docs` |
 | Claude Code plugin | `claude plugin marketplace update codex-docs-skill`, then `claude plugin update codex-docs@codex-docs-skill` |
 | Codex plugin | `codex plugin marketplace upgrade` |
-| Cursor plugin | Import the repository again from **Customize**; team marketplaces can turn on **Enable Auto Refresh** |
+| Grok Build plugin | Import the repository again from **Customize**; team marketplaces can turn on **Enable Auto Refresh** |
 
 Every refresh sets the plugin version to the time of the mirror's last change (`2026.1103.1534` is November 3, 15:34 UTC), so plugin managers see each update.
 
@@ -41,7 +41,7 @@ The fetcher reads https://learn.chatgpt.com/sitemap-index.xml and https://learn.
 - **Recipes** under `/use-cases`. The gallery mixes ChatGPT and Codex recipes; a recipe stays when its name, tagline, or summary mentions Codex, or, when neither product is named there, when its body mentions Codex more than ChatGPT.
 - **Guides** under `/guides`, converted from HTML.
 
-learn.chatgpt.com hosts the combined ChatGPT and Codex docs, so pages about ChatGPT-only features (dots, Space, Sites, pets, image generation, visualizations, personalization, appshots, file artifacts, ChatGPT Work, and ChatGPT on the web) are left out. Pages about the ChatGPT desktop app that Codex runs in stay in. `/docs/enterprise/*`, `/docs/videos`, and the aggregate exports (`/docs/codex-manual`, `/docs/llms-full`) are left out too. Legacy `/codex/*` links are rewritten to their current `/docs/*` location.
+learn.chatgpt.com hosts the combined ChatGPT and Codex docs, so pages about ChatGPT-only features (dots, Space, Sites, Skydive, pets, image generation, visualizations, personalization, appshots, file artifacts, custom GPT migration, Sign in with ChatGPT, ChatGPT Work, and ChatGPT on the web) are left out. Pages about the ChatGPT desktop app that Codex runs in stay in. `/docs/enterprise/*`, `/docs/videos`, gallery index pages without Markdown endpoints (`/docs`, `/use-cases/all`, `/use-cases/collections`), and the aggregate exports (`/docs/codex-manual`, `/docs/llms-full`) are left out too. Legacy `/codex/*` links are rewritten to their current `/docs/*` location.
 
 [`references/INDEX.md`](skills/codex-docs/references/INDEX.md) lists every page by section. [`references/docs_manifest.json`](skills/codex-docs/references/docs_manifest.json) records each page's upstream URL, content hash, and `live` or `stale` status, plus the recipes that were left out and why.
 
@@ -69,9 +69,9 @@ python3 -m venv .venv
 
 ```text
 .
-├── plugin.json                          # Agent Plugins manifest (Codex, Cursor)
+├── plugin.json                          # Agent Plugins manifest (Codex, Grok Build)
 ├── .claude-plugin/                      # Claude Code plugin and marketplace (Codex and npx skills read these too)
-├── .cursor-plugin/                      # Cursor plugin and marketplace
+├── .cursor-plugin/                      # Grok Build plugin and marketplace
 ├── skills/codex-docs/
 │   ├── SKILL.md                         # instructions the agent follows
 │   ├── agents/openai.yaml               # Codex and ChatGPT app metadata

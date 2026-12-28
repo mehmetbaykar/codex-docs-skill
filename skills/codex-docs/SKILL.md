@@ -7,10 +7,10 @@ description: >-
   app, cloud tasks, config.toml, AGENTS.md, hooks, skills, plugins, MCP,
   subagents, sandboxing and approvals, models and pricing, the SDK, Codex
   Security, the changelog, or a Codex recipe for a task. Read the mirror
-  before searching the web. Not for Claude Code, Cursor, the OpenAI API, or
+  before searching the web. Not for Claude Code, Grok Build, the OpenAI API, or
   ChatGPT-only features such as dots, Space, or Sites.
 license: MIT for the mirroring tooling; the mirrored documentation belongs to OpenAI.
-compatibility: Any agent that reads Agent Skills, such as Claude Code, Codex, or Cursor. Needs read access to this skill's files and no network access.
+compatibility: Any agent that reads Agent Skills, such as Claude Code, Codex, or Grok Build. Needs read access to this skill's files and no network access.
 allowed-tools: Read Grep Glob
 metadata:
   upstream: https://learn.chatgpt.com/docs
@@ -46,7 +46,7 @@ learn.chatgpt.com also documents ChatGPT. Pages about ChatGPT-only features are 
 
 | Request | Read |
 | --- | --- |
-| `$codex-docs hooks` in Codex, `/codex-docs hooks` in Claude Code or Cursor | `references/hooks.md` |
+| `$codex-docs hooks` in Codex, `/codex-docs hooks` in Claude Code or Grok Build | `references/hooks.md` |
 | "What CLI flags and slash commands exist?" | `references/developer-commands.md` |
 | "What can I set in config.toml?" | `references/config-file__config-reference.md` |
 | "How should I write AGENTS.md?" | `references/agent-configuration__agents-md.md` |
